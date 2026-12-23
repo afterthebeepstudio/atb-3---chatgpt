@@ -1,0 +1,1034 @@
+:root {
+  --red: #ad3825;
+  --red-deep: #8c2c1d;
+  --cream: #fff7d6;
+  --ink: #27231f;
+  --paper: #f7f4ef;
+  --stone: #efe8dc;
+  --line: #d8d1c8;
+  --white: #fffdf8;
+  --font-sans: "DM Sans", sans-serif;
+  --font-serif: "Fraunces", serif;
+  --font-zh: "Noto Sans TC", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(173, 56, 37, 0.05), transparent 28%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans), sans-serif;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -40px;
+  background: var(--ink);
+  color: white;
+  padding: 8px 12px;
+  z-index: 40;
+}
+
+.skip:focus {
+  top: 12px;
+}
+
+.nav {
+  min-height: 84px;
+  padding: 12px 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: rgba(247, 244, 239, 0.92);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid #e5e0d9;
+}
+
+.brand img {
+  width: auto;
+  height: 58px;
+}
+
+.nav nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.nav-cta,
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav-cta,
+.btn.dark {
+  background: var(--ink);
+  color: white;
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+}
+
+.btn.light {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.menu {
+  display: none;
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nav-tools {
+  display: none;
+  align-items: center;
+  gap: 10px;
+}
+
+.lang-switch-bar {
+  display: none;
+}
+
+.lang-switch-menu {
+  display: inline-flex;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--white);
+  flex-shrink: 0;
+}
+
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  min-height: 36px;
+}
+
+.lang-switch button.active {
+  background: var(--ink);
+  color: white;
+}
+
+html[data-lang="zh"] body,
+html[data-lang="zh"] h1,
+html[data-lang="zh"] h2,
+html[data-lang="zh"] h3,
+html[data-lang="zh"] .hero h1,
+html[data-lang="zh"] .section-intro h2,
+html[data-lang="zh"] .statement h2,
+html[data-lang="zh"] .brands h2,
+html[data-lang="zh"] .weddings h2,
+html[data-lang="zh"] .inquire h2,
+html[data-lang="zh"] .cta h2,
+html[data-lang="zh"] .faq h2,
+html[data-lang="zh"] .meet h2,
+html[data-lang="zh"] .hero h1 em,
+html[data-lang="zh"] .section-intro h2 em,
+html[data-lang="zh"] .statement h2 em,
+html[data-lang="zh"] .brands h2 em,
+html[data-lang="zh"] .weddings h2 em,
+html[data-lang="zh"] .inquire h2 em,
+html[data-lang="zh"] .cta h2 em,
+html[data-lang="zh"] .faq h2 em,
+html[data-lang="zh"] .meet h2 em,
+html[data-lang="zh"] .steps h3,
+html[data-lang="zh"] .cards h3,
+html[data-lang="zh"] .package-row h3,
+html[data-lang="zh"] .aside-card h3,
+html[data-lang="zh"] .quote-range {
+  font-family: var(--font-zh), var(--font-sans), sans-serif;
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+html[data-lang="zh"] .hero h1,
+html[data-lang="zh"] .section-intro h2,
+html[data-lang="zh"] .statement h2,
+html[data-lang="zh"] .brands h2,
+html[data-lang="zh"] .weddings h2,
+html[data-lang="zh"] .inquire h2,
+html[data-lang="zh"] .cta h2,
+html[data-lang="zh"] .faq h2,
+html[data-lang="zh"] .meet h2 {
+  line-height: 1.18;
+}
+
+html[data-lang="zh"] .eyebrow,
+html[data-lang="zh"] .marquee,
+html[data-lang="zh"] .package-head {
+  letter-spacing: 0.08em;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+.hero h1,
+.section-intro h2,
+.statement h2,
+.brands h2,
+.weddings h2,
+.inquire h2,
+.cta h2,
+.faq h2,
+.meet h2 {
+  font-family: var(--font-sans), sans-serif;
+  letter-spacing: -0.045em;
+  line-height: 0.96;
+}
+
+.hero h1 em,
+.section-intro h2 em,
+.statement h2 em,
+.brands h2 em,
+.weddings h2 em,
+.inquire h2 em,
+.cta h2 em,
+.faq h2 em,
+.meet h2 em {
+  font-family: var(--font-serif), serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.hero {
+  min-height: calc(100vh - 84px);
+  padding: 8vw 7vw 10vw;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 5vw;
+  align-items: center;
+  background:
+    linear-gradient(180deg, rgba(255, 247, 214, 0.2), transparent 40%),
+    var(--cream);
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7.2vw, 92px);
+  margin: 18px 0 22px;
+}
+
+section[id],
+.inquire,
+.packages,
+.faq,
+.how,
+.meet,
+.experiences,
+.brands,
+.weddings {
+  scroll-margin-top: 96px;
+}
+
+.hero-copy,
+.lede {
+  font-size: clamp(17px, 2vw, 20px);
+  max-width: 640px;
+}
+
+.exclusivity {
+  max-width: 640px;
+  margin: 18px 0 0;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.hero-machine {
+  margin: 0;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+}
+
+.hero-machine img {
+  width: auto;
+  max-width: min(420px, 100%);
+  max-height: min(74vh, 780px);
+  height: auto;
+  object-fit: contain;
+  border-radius: 28px;
+  background: var(--white);
+  box-shadow: 18px 22px 0 rgba(39, 35, 31, 0.12);
+  transform: rotate(2deg);
+}
+
+.hero-machine figcaption {
+  max-width: 28em;
+  text-align: center;
+  font-size: 13px;
+  color: #5c564e;
+}
+
+.meet {
+  padding: 10vw 7vw;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 5vw;
+  align-items: center;
+  background: var(--white);
+}
+
+.meet-photo {
+  margin: 0;
+}
+
+.meet-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 28px;
+  box-shadow: 16px 18px 0 rgba(39, 35, 31, 0.1);
+}
+
+.meet h2 {
+  font-size: clamp(36px, 5vw, 64px);
+}
+
+.meet .lede {
+  margin-top: 20px;
+}
+
+.steps-line {
+  margin: 22px 0 0;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.meet .meet-steps {
+  margin-top: 28px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+.statement,
+.how,
+.experiences,
+.packages,
+.faq,
+.inquire {
+  padding: 12vw 7vw;
+}
+
+.statement {
+  text-align: center;
+}
+
+.statement h2,
+.section-intro h2,
+.brands h2,
+.weddings h2,
+.inquire h2,
+.cta h2,
+.faq h2,
+.meet h2 {
+  font-size: clamp(36px, 5.4vw, 68px);
+}
+
+.statement p:last-child {
+  max-width: 560px;
+  margin: 22px auto 0;
+  font-size: 18px;
+}
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  background: var(--red);
+  color: var(--cream);
+  padding: 18px 0;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.section-intro {
+  max-width: 760px;
+  margin-bottom: 42px;
+}
+
+.section-intro .lede,
+.brands .lede,
+.weddings .lede,
+.inquire .lede {
+  margin-top: 20px;
+}
+
+.steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.steps li {
+  border-top: 2px solid var(--ink);
+  padding: 22px 0 0;
+}
+
+.steps b {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+.steps h3 {
+  font-size: 28px;
+  margin: 10px 0;
+  font-family: var(--font-serif), serif;
+  font-weight: 500;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--ink);
+  margin: 0 -7vw -12vw;
+}
+
+.cards a {
+  background: var(--paper);
+  padding: 42px 36px 48px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cards span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.cards h3 {
+  font-size: 32px;
+  margin: 18px 0 12px;
+  font-family: var(--font-serif), serif;
+  font-weight: 500;
+}
+
+.cards p {
+  margin: 0;
+  flex: 1;
+}
+
+.cards b {
+  margin-top: 36px;
+}
+
+.toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.toggle button {
+  border: 1px solid var(--ink);
+  background: transparent;
+  border-radius: 999px;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.toggle button.active {
+  background: var(--ink);
+  color: white;
+}
+
+.package-table {
+  display: grid;
+  gap: 28px;
+  border-top: 1px solid var(--ink);
+  padding-top: 28px;
+}
+
+.package-head,
+.package-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.92fr) 1.2fr 0.48fr;
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+
+.package-head {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.package-photo {
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--stone);
+}
+
+.package-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.package-row h3 {
+  font-size: 28px;
+  font-family: var(--font-serif), serif;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.package-blurb {
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.package-row p {
+  margin: 0 0 8px;
+  max-width: 62ch;
+}
+
+.package-range {
+  color: #5c564e;
+  font-size: 14px;
+}
+
+.package-price {
+  font-weight: 700;
+  font-size: 18px;
+  text-align: right;
+  margin: 0;
+}
+
+.package-price-inline {
+  display: none;
+  text-align: left;
+  margin: 0 0 10px;
+}
+
+.package-cta-wrap {
+  margin: 32px 0 0;
+}
+
+.brands,
+.weddings {
+  padding: 12vw 7vw;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 5vw;
+  align-items: center;
+}
+
+.brands {
+  background: var(--red);
+  color: var(--cream);
+}
+
+.aside-card {
+  border-radius: 24px;
+  padding: 32px;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.aside-card h3 {
+  font-family: var(--font-serif), var(--font-zh), serif;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0 0 14px;
+}
+
+.cream-card {
+  background: var(--cream);
+  color: var(--ink);
+  transform: rotate(2deg);
+  box-shadow: 16px 18px 0 rgba(39, 35, 31, 0.12);
+}
+
+.ink-card {
+  background: var(--ink);
+  color: var(--cream);
+  transform: rotate(-2deg);
+}
+
+.ink-card .eyebrow,
+.zh {
+  font-family: var(--font-zh), var(--font-sans), sans-serif;
+}
+
+.brands .lede,
+.brands li {
+  max-width: 720px;
+}
+
+.brand-points {
+  padding: 0;
+  margin: 28px 0 36px;
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+.brand-points li {
+  padding-left: 18px;
+  border-left: 2px solid var(--cream);
+}
+
+.weddings {
+  background: var(--stone);
+}
+
+.zh-sub,
+.zh-inline,
+.zh-note,
+.toggle-row small {
+  font-family: var(--font-zh), var(--font-sans), sans-serif;
+}
+
+.zh-sub {
+  font-size: clamp(20px, 2.6vw, 26px);
+  margin: 22px 0 0;
+  max-width: 28em;
+}
+
+.perfect-for {
+  max-width: 640px;
+}
+
+.coverage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0 32px;
+}
+
+.coverage span {
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.inquire {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 6vw;
+  background: var(--cream);
+}
+
+.inquire-notes {
+  padding-left: 18px;
+}
+
+.quote-form {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 28px;
+  display: grid;
+  gap: 16px;
+  box-shadow: 12px 14px 0 rgba(39, 35, 31, 0.06);
+}
+
+.quote-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.toggle-row {
+  display: flex !important;
+  grid-template-columns: auto 1fr;
+  align-items: flex-start;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.toggle-row input {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+}
+
+.toggle-row small {
+  display: block;
+  font-weight: 500;
+  color: #5c564e;
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  height: 0;
+  overflow: hidden;
+}
+
+.form-error {
+  color: var(--red-deep);
+  margin: 0;
+}
+
+.quote-result {
+  background: var(--cream);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.quote-range {
+  font-family: var(--font-serif), serif;
+  font-size: clamp(32px, 5vw, 44px);
+  margin: 0 0 8px;
+  letter-spacing: -0.03em;
+}
+
+.quote-result h3 {
+  margin-bottom: 8px;
+}
+
+.quote-result ul {
+  padding-left: 18px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 18px 0;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.faq-item i {
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.faq-item p {
+  margin: 0 0 18px;
+  max-width: 72ch;
+}
+
+.cta {
+  padding: 12vw 7vw;
+  background: var(--red);
+  color: var(--cream);
+}
+
+.cta h2 {
+  margin-bottom: 28px;
+}
+
+footer {
+  background: var(--ink);
+  color: #eee;
+  padding: 56px 6vw;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr 1fr;
+  gap: 36px;
+  font-size: 14px;
+}
+
+footer img {
+  width: 148px;
+  height: auto;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-site {
+  margin-top: 16px;
+  opacity: 0.7;
+}
+
+.footer-houyat {
+  margin-top: 10px;
+  opacity: 0.62;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .nav nav {
+    display: none;
+  }
+
+  .nav nav.open {
+    display: flex;
+    position: absolute;
+    top: 84px;
+    left: 0;
+    right: 0;
+    background: var(--paper);
+    padding: 18px 7vw 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav-tools {
+    display: flex;
+  }
+
+  .lang-switch-bar {
+    display: inline-flex;
+  }
+
+  .menu {
+    display: inline-flex;
+  }
+
+  .hero,
+  .inquire,
+  .steps,
+  .meet-steps,
+  .cards,
+  footer,
+  .package-head,
+  .package-row,
+  .field-grid,
+  .brands,
+  .weddings,
+  .meet {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-machine img {
+    transform: none;
+    width: min(360px, 100%);
+    max-width: 100%;
+    max-height: none;
+  }
+
+  .meet .meet-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 12vw 6vw 16vw;
+  }
+
+  .package-head {
+    display: none;
+  }
+
+  .package-price-col {
+    display: none;
+  }
+
+  .package-price-inline {
+    display: block;
+  }
+
+  .cards {
+    margin: 0 -6vw -12vw;
+  }
+
+  .cards a {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .nav {
+    gap: 8px;
+    padding: 10px 4vw;
+  }
+
+  .brand img {
+    height: 44px;
+  }
+
+  .lang-switch button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .actions,
+  .quote-form {
+    width: 100%;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .statement,
+  .how,
+  .meet,
+  .experiences,
+  .packages,
+  .faq,
+  .inquire,
+  .brands,
+  .weddings,
+  .cta {
+    padding: 16vw 6vw;
+  }
+
+  .meet .meet-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-form {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee span {
+    animation: none;
+    padding-left: 0;
+  }
+}

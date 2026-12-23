@@ -1,0 +1,4550 @@
+{
+  "generated": "2026-12-23",
+  "count": 108,
+  "statusLabel": "Checked Dec 2026",
+  "styleTagLegend": [
+    {
+      "id": "korean-japanese-natural",
+      "group": "hair-makeup",
+      "en": "Korean/Japanese Natural",
+      "zh": "韓系／日系自然妝",
+      "hans": "韩系／日系自然妆",
+      "tag": "Korean/Japanese Natural",
+      "descEn": "Light skin, soft brows, and a fresh finish that still photographs clearly.",
+      "descZh": "薄透底妝、柔和眉形，妝感清新，鏡頭下仍然清楚。",
+      "descHans": "轻薄底妆、柔和眉形，妆感清新，镜头下仍然清楚。"
+    },
+    {
+      "id": "asian-bridal-qipao",
+      "group": "hair-makeup",
+      "en": "Asian Bridal / Qipao & Kwa",
+      "zh": "中式新娘／旗袍裙褂妝",
+      "hans": "中式新娘／旗袍裙褂妆",
+      "tag": "Asian Bridal / Qipao & Kwa",
+      "descEn": "Bridal makeup planned around qipao, kwa, and tea-ceremony photos, with a polished but wearable finish.",
+      "descZh": "配合旗袍、裙褂和敬茶相片的新娘妝，精緻而日常都戴得住。",
+      "descHans": "配合旗袍、裙褂和敬茶照片的新娘妆，精致而日常都撑得住。"
+    },
+    {
+      "id": "western-soft-glam",
+      "group": "hair-makeup",
+      "en": "Western Soft Glam",
+      "zh": "西式輕華麗妝",
+      "hans": "西式轻华丽妆",
+      "tag": "Western Soft Glam",
+      "descEn": "Defined eyes and a soft glam finish for a gown, chapel, or evening banquet.",
+      "descZh": "眼妝較清晰，輕華麗妝感，適合婚紗、禮堂或晚上婚宴。",
+      "descHans": "眼妆较清晰，轻华丽妆感，适合婚纱、礼堂或晚上婚宴。"
+    },
+    {
+      "id": "light-thai-soft-glam",
+      "group": "hair-makeup",
+      "en": "Light Thai Soft Glam",
+      "zh": "輕泰式柔霧妝",
+      "hans": "轻泰式柔雾妆",
+      "tag": "Light Thai Soft Glam",
+      "descEn": "Soft contour, lifted eyes, and a dewy finish without a heavy stage look.",
+      "descZh": "柔和修容、眼形提升，妝面帶光澤，不會濃成舞台妝。",
+      "descHans": "柔和修容、眼形提升，妆面带光泽，不会浓成舞台妆。"
+    },
+    {
+      "id": "editorial-documentary",
+      "group": "photo-video",
+      "en": "Editorial / Documentary",
+      "zh": "雜誌感／紀實",
+      "hans": "杂志感／纪实",
+      "tag": "Editorial / Documentary",
+      "descEn": "Candid coverage and composed portraits that follow the day as it happens.",
+      "descZh": "自然紀實，加上有構圖的人像，跟住當日流程拍攝。",
+      "descHans": "自然纪实，加上有构图的人像，跟着当日流程拍摄。"
+    },
+    {
+      "id": "cinematic-film",
+      "group": "photo-video",
+      "en": "Cinematic Film",
+      "zh": "電影感影片",
+      "hans": "电影感影片",
+      "tag": "Cinematic Film",
+      "descEn": "Film-like colour, movement, and a story cut for photo or video.",
+      "descZh": "電影感色調、動態和故事剪接，適用於相片或影片。",
+      "descHans": "电影感色调、动态和故事剪辑，适用于照片或影片。"
+    },
+    {
+      "id": "traditional-banquet",
+      "group": "photo-video",
+      "en": "Traditional Banquet",
+      "zh": "傳統婚宴",
+      "hans": "传统婚宴",
+      "tag": "Traditional Banquet",
+      "descEn": "Coverage built around tea ceremony, door games, and a Chinese banquet.",
+      "descZh": "圍繞敬茶、玩新郎和中式婚宴的拍攝。",
+      "descHans": "围绕敬茶、堵门游戏和中式婚宴的拍摄。"
+    },
+    {
+      "id": "city-hall-micro",
+      "group": "photo-video",
+      "en": "City Hall / Micro-Wedding",
+      "zh": "市政府／輕婚禮",
+      "hans": "市政府／轻婚礼",
+      "tag": "City Hall / Micro-Wedding",
+      "descEn": "Shorter coverage for a City Hall, chapel, or small family celebration.",
+      "descZh": "適合市政府、禮堂或小型家庭慶祝的較短拍攝。",
+      "descHans": "适合市政府、礼堂或小型家庭庆祝的较短拍摄。"
+    },
+    {
+      "id": "traditional-cantonese-banquet",
+      "group": "venues",
+      "en": "Traditional Cantonese Banquet",
+      "zh": "傳統廣東婚宴",
+      "hans": "传统广东婚宴",
+      "tag": "Traditional Cantonese Banquet",
+      "descEn": "Chinese banquet halls and restaurants set up for a wedding dinner.",
+      "descZh": "適合婚宴的中式酒樓及酒家。",
+      "descHans": "适合婚宴的中式酒楼及酒家。"
+    },
+    {
+      "id": "heritage-estate-western",
+      "group": "venues",
+      "en": "Heritage / Estate Western",
+      "zh": "古蹟／莊園西式場地",
+      "hans": "古迹／庄园西式场地",
+      "tag": "Heritage / Estate Western",
+      "descEn": "A historic house, woodland, or estate setting rather than a banquet hall.",
+      "descZh": "古蹟、林地或莊園場地，並非酒樓宴會廳。",
+      "descHans": "古迹、林地或庄园场地，并非酒楼宴会厅。"
+    },
+    {
+      "id": "hotel-ballroom",
+      "group": "venues",
+      "en": "Hotel Ballroom",
+      "zh": "酒店宴會廳",
+      "hans": "酒店宴会厅",
+      "tag": "Hotel Ballroom",
+      "descEn": "A hotel ballroom or similar formal indoor reception room.",
+      "descZh": "酒店宴會廳或相近的正式室內接待場地。",
+      "descHans": "酒店宴会厅或相近的正式室内接待场地。"
+    },
+    {
+      "id": "dim-sum-micro",
+      "group": "venues",
+      "en": "Dim Sum / Micro-Wedding",
+      "zh": "點心／輕婚禮",
+      "hans": "点心／轻婚礼",
+      "tag": "Dim Sum / Micro-Wedding",
+      "descEn": "A private room, studio, chapel package, or small lunch for a short wedding day.",
+      "descZh": "私人廂房、工作室、禮堂套餐，或適合短流程的小型午宴。",
+      "descHans": "私人包厢、工作室、礼堂套餐，或适合短流程的小型午宴。"
+    }
+  ],
+  "categoryBudgetContext": {
+    "currency": "CAD",
+    "asOf": "2026-12",
+    "noteEn": "Typical GTA 2026 Range (Est. — final quote depends on date, guest count & add-ons). Figures below are market estimates from public 2026 guides, not quotes from the vendors listed here. Most published prices are before 13% HST.",
+    "noteZh": "GTA 2026 參考價位區間（實際以商戶報價為準）。以下為公開 2026 年指南中的市場估算，並非本目錄商戶報價。大部分公開價錢未計 13% 銷售稅。",
+    "categories": [
+      {
+        "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+        "lowCad": "About $50–$150 per person, food only, mid-range catering",
+        "midCad": "About $150–$300 per person for venue and catering together",
+        "highCad": "Premium about $150–$250 and luxury $250–$350+ per person, food only",
+        "lowZh": "每位約 $50–$150，只計食物，中檔到會",
+        "midZh": "場地連到會每位約 $150–$300",
+        "highZh": "高級每位約 $150–$250，豪華每位 $250–$350 以上，只計食物",
+        "noteEn": "Banquet halls often add a 15–20% service charge, and that service charge is itself subject to 13% HST. Drinks, corkage and decor minimums can sit outside the per-person price. A full GTA wedding is often about $35,000–$75,000 all-in.",
+        "noteZh": "宴會廳常另收 15–20% 服務費，而服務費本身亦要付 13% 銷售稅。飲品、開瓶費及佈置最低消費可能不包在每位價錢內。大多倫多整場婚禮全包常見約 $35,000–$75,000。",
+        "lowHans": "每位约 $50–$150，只计食物，中档到会",
+        "midHans": "场地连到会每位约 $150–$300",
+        "highHans": "高级每位约 $150–$250，豪华每位 $250–$350 以上，只计食物",
+        "noteHans": "宴会厅常另收 15–20% 服务费，而服务费本身亦要付 13% 销售税。饮品、开瓶费及布置最低消费可能不包在每位价格内。大多伦多整场婚礼全包常见约 $35,000–$75,000。"
+      },
+      {
+        "category": "Officiants (證婚人)",
+        "lowCad": "About $300–$350",
+        "midCad": "About $500",
+        "highCad": "Custom or combined officiant-plus-MC packages above that",
+        "lowZh": "約 $300–$350",
+        "midZh": "約 $500",
+        "highZh": "度身訂製，或證婚連司儀套餐，高於上述價錢",
+        "noteEn": "A simple legal signing can start around $300–$325 plus HST. A marriage licence is a separate government fee. Cantonese or bilingual ceremonies may be quoted differently from a short signing.",
+        "noteZh": "簡單合法簽署可由約 $300–$325 加 銷售稅 起。結婚證書屬另一項政府費用。廣東話或雙語儀式的報價，可能與簡短簽署不同。",
+        "lowHans": "约 $300–$350",
+        "midHans": "约 $500",
+        "highHans": "度身订造，或证婚连主持人套餐，高于上述价格",
+        "noteHans": "简单合法签署可由约 $300–$325 加 销售税 起。结婚证书属另一项政府费用。粤语或双语仪式的报价，可能与简短签署不同。"
+      },
+      {
+        "category": "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "lowCad": "About $600",
+        "midCad": "About $750–$1,200",
+        "highCad": "About $1,500",
+        "lowZh": "約 $600",
+        "midZh": "約 $750–$1,200",
+        "highZh": "約 $1,500",
+        "noteEn": "A wedding MC is often about $600–$1,500. Price moves with hours, bilingual hosting, games, and whether the MC also officiates or DJs.",
+        "noteZh": "婚禮司儀常見約 $600–$1,500。價錢視乎時數、雙語主持、遊戲，以及司儀是否同時證婚或兼任 音樂主持。",
+        "lowHans": "约 $600",
+        "midHans": "约 $750–$1,200",
+        "highHans": "约 $1,500",
+        "noteHans": "婚礼主持人常见约 $600–$1,500。价格取决于时数、双语主持、游戏，以及主持人是否同时证婚或兼任 音乐主持。"
+      },
+      {
+        "category": "Dai Kam Jie & Tea Ceremony (大妗姐 / 敬茶)",
+        "lowCad": "From about CAD $699 for a 3-hour professional Dai Kam service",
+        "midCad": "Depends on experience and how many rituals are included",
+        "highCad": "Higher when the booking covers more rituals, travel or a longer day",
+        "lowZh": "專業大妗姐三小時服務約由 $699 加元起",
+        "midZh": "視乎經驗及包括多少項儀式",
+        "highZh": "儀式較多、需要交通或工作時間較長時較高",
+        "noteEn": "Fête Chinoise (May 2026) says a professional Dai Kam's 3-hour service starts from CAD $699, and couples often book about six months ahead. Hong Kong prices in HKD are not GTA prices.",
+        "noteZh": "《華彩中國》雜誌（2026 年 5 月）指專業大妗姐三小時服務由 $699 加元 起，新人多數提前約六個月預約。香港以港幣列出的價錢並非大多倫多價錢。",
+        "lowHans": "专业大妗姐三小时服务约由 $699 加元起",
+        "midHans": "取决于经验，以及包括多少项仪式",
+        "highHans": "仪式较多、需要交通或工作时间较长时较高",
+        "noteHans": "《华彩中国》杂志（2026 年 5 月）指专业大妗姐三小时服务由 $699 加元 起，新人多数提前约六个月预约。香港以港币列出的价格并非大多伦多价格。"
+      },
+      {
+        "category": "Wedding Planners & Coordinators (婚禮統籌)",
+        "lowCad": "Day-of coordination about $1,200–$3,500",
+        "midCad": "Partial planning about $2,000–$6,000",
+        "highCad": "Full planning from about $4,500, and up to $25,000+",
+        "lowZh": "當日統籌約 $1,200–$3,500",
+        "midZh": "部分策劃約 $2,000–$6,000",
+        "highZh": "全程策劃約由 $4,500 起，最高可達 $25,000 以上",
+        "noteEn": "Scope is the main cost driver: day-of, month-of, partial or full planning. Cultural weddings with a tea ceremony and banquet can need more coordination hours. Listed Chinese-wedding planners in the GTA have published starts from about $1,280 to full planning from about $8,000.",
+        "noteZh": "主要視乎服務範圍：當日統籌、婚禮前一個月、部分或全程策劃。有敬茶及婚宴的文化婚禮，可能需要更多統籌時間。大多倫多中式婚禮統籌的公開起步價約 $1,280，全程策劃約 $8,000 起。",
+        "lowHans": "当日统筹约 $1,200–$3,500",
+        "midHans": "部分策划约 $2,000–$6,000",
+        "highHans": "全程策划约由 $4,500 起，最高可达 $25,000 以上",
+        "noteHans": "主要取决于服务范围：当日统筹、婚礼前一个月、部分或全程策划。有敬茶及婚宴的文化婚礼，可能需要更多统筹时间。大多伦多中式婚礼统筹的公开起步价约 $1,280，全程策划约 $8,000 起。"
+      },
+      {
+        "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+        "lowCad": "Photography about $2,800; videography about $1,900",
+        "midCad": "Photography about $3,000–$6,000; videography about $2,500–$5,500",
+        "highCad": "Photography $6,000+; videography about $5,400+",
+        "lowZh": "攝影約 $2,800；影片約 $1,900",
+        "midZh": "攝影約 $3,000–$6,000；影片約 $2,500–$5,500",
+        "highZh": "攝影 $6,000 以上；影片約 $5,400 以上",
+        "noteEn": "Hours, second shooter, albums, same-day edits and coverage of a morning tea ceremony plus an evening banquet all change the price. Ask whether tea ceremony and banquet are included.",
+        "noteZh": "拍攝時數、第二攝影師、相簿、即日剪輯，以及早上敬茶加晚上婚宴，都會影響價錢。宜問清楚是否包括敬茶及婚宴。",
+        "lowHans": "摄影约 $2,800；摄录约 $1,900",
+        "midHans": "摄影约 $3,000–$6,000；摄录约 $2,500–$5,500",
+        "highHans": "摄影 $6,000 以上；摄录约 $5,400 以上",
+        "noteHans": "拍摄时数、第二摄影师、相簿、即日剪辑，以及早上敬茶加晚上婚宴，都会影响价格。宜问清楚是否包括敬茶及婚宴。"
+      },
+      {
+        "category": "Bridal Hair & Makeup (新娘化妝)",
+        "lowCad": "Bride day-of about $220–$300",
+        "midCad": "Bride day-of about $300–$500; trial often around $350",
+        "highCad": "More looks, early call times, and hair and makeup for the wedding party",
+        "lowZh": "新娘當日約 $220–$300",
+        "midZh": "新娘當日約 $300–$500；試妝多數約 $350",
+        "highZh": "造型較多、清晨開工，以及親友化妝髮型",
+        "noteEn": "A trial is often charged separately, around $350. Party hair and makeup is often around $150 per person. Outfit changes for a tea ceremony, kwa and evening gown can add looks and time.",
+        "noteZh": "試妝多數另計，約 $350。親友化妝髮型每人約 $150。敬茶、裙褂及晚裝若要轉造型，可能增加造型次數及時間。",
+        "lowHans": "新娘当日约 $220–$300",
+        "midHans": "新娘当日约 $300–$500；试妆多数约 $350",
+        "highHans": "造型较多、清晨开工，以及亲友跟妆",
+        "noteHans": "试妆多数另计，约 $350。亲友跟妆每人约 $150。敬茶、裙褂及晚装若要转造型，可能增加造型次数及时间。"
+      },
+      {
+        "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+        "lowCad": "General kwa guide about $300–$600; wedding qipao about $100–$250",
+        "midCad": "Kwa about $600–$1,500; qipao about $250–$500",
+        "highCad": "Kwa about $1,500–$5,000+; qipao about $500–$1,500+",
+        "lowZh": "一般裙褂指南約 $300–$600；婚禮旗袍約 $100–$250",
+        "midZh": "裙褂約 $600–$1,500；旗袍約 $250–$500",
+        "highZh": "裙褂約 $1,500–$5,000 以上；旗袍約 $500–$1,500 以上",
+        "noteEn": "These kwa and qipao bands come from a general buying guide, not confirmed GTA shop prices, and the currency was not clearly CAD. Renting a kwa is usually cheaper than buying. Custom tailoring, embroidery and alterations add cost.",
+        "noteZh": "以上裙褂及旗袍範圍來自一般購買指南，並非已確認的大多倫多店舖價錢，而且貨幣未清楚標明為加元。租裙褂通常比購買便宜。訂製、刺繡及修改會增加費用。",
+        "lowHans": "一般裙褂指南约 $300–$600；婚礼旗袍约 $100–$250",
+        "midHans": "裙褂约 $600–$1,500；旗袍约 $250–$500",
+        "highHans": "裙褂约 $1,500–$5,000 以上；旗袍约 $500–$1,500 以上",
+        "noteHans": "以上裙褂及旗袍范围来自一般购买指南，并非已确认的大多伦多店铺价格，而且货币未清楚标明为加元。租裙褂通常比购买便宜。订造、刺绣及修改会增加费用。"
+      },
+      {
+        "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+        "lowCad": "Bridal bouquet about $250–$350",
+        "midCad": "A medium wedding in fresh flowers about $3,000–$6,000+",
+        "highCad": "Ceremony arch about $800–$2,500+, plus larger stage and banquet installs",
+        "lowZh": "新娘花球約 $250–$350",
+        "midZh": "中型婚禮鮮花約 $3,000–$6,000 以上",
+        "highZh": "儀式拱門約 $800–$2,500 以上，另加較大型舞台及婚宴佈置",
+        "noteEn": "Delivery and setup are often 15–25% extra. Silk rental pieces can start much lower than fresh flowers. Chinese tea ceremony backdrops and banquet stage decor are usually quoted separately.",
+        "noteZh": "送貨及佈置常另加 15–25%。絲花租借單品可以比鮮花便宜很多。中式敬茶背景及婚宴舞台佈置通常另行報價。",
+        "lowHans": "新娘花球约 $250–$350",
+        "midHans": "中型婚礼鲜花约 $3,000–$6,000 以上",
+        "highHans": "仪式拱门约 $800–$2,500 以上，另加较大型舞台及婚宴布置",
+        "noteHans": "送货及布置常另加 15–25%。丝花租借单品可以比鲜花便宜很多。中式敬茶背景及婚宴舞台布置通常另行报价。"
+      },
+      {
+        "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+        "lowCad": "Small 1–2 tier wedding cake about $318–$410",
+        "midCad": "Medium cake about $445–$650; about $8–$15 per serving",
+        "highCad": "Large 3–4 tier about $700–$925; statement cakes about $1,380–$1,734",
+        "lowZh": "小型一至兩層結婚蛋糕約 $318–$410",
+        "midZh": "中型蛋糕約 $445–$650；每件約 $8–$15",
+        "highZh": "大型三至四層約 $700–$925；特色蛋糕約 $1,380–$1,734",
+        "noteEn": "These are Toronto wedding-cake size bands, not Chinese wedding pastry box prices. Chinese wedding pastry boxes, wife cakes and pastry gift sets were not found with a reliable public GTA price list, so ask each bakery for a box quote, minimum order and pickup date.",
+        "noteZh": "以上是多倫多結婚蛋糕按尺寸的範圍，並非嫁喜禮餅盒價錢。未找到可靠的大多倫多公開禮餅盒價目，宜向餅店查詢禮盒報價、最低訂購量及取貨日期。",
+        "lowHans": "小型一至两层结婚蛋糕约 $318–$410",
+        "midHans": "中型蛋糕约 $445–$650；每件约 $8–$15",
+        "highHans": "大型三至四层约 $700–$925；特色蛋糕约 $1,380–$1,734",
+        "noteHans": "以上是多伦多结婚蛋糕按尺寸的范围，并非嫁喜礼饼盒价格。未找到可靠的大多伦多公开礼饼盒价目，宜向饼店查询礼盒报价、最低订购量及取货日期。"
+      },
+      {
+        "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+        "lowCad": "DJ about $600–$1,400 for the first 4 hours",
+        "midCad": "Full-night DJ about $1,500–$2,000; DJ packages sometimes listed up to about $3,500",
+        "highCad": "Photo booth about $500–$1,800; phone guestbooks from about $275–$375 + HST",
+        "lowZh": "音樂主持首四小時約 $600–$1,400",
+        "midZh": "全晚音樂主持約 $1,500–$2,000；套餐有時列至約 $3,500",
+        "highZh": "即影即有約 $500–$1,800；電話留言簿約由 $275–$375 起，另加銷售稅",
+        "noteEn": "Hours, MC duties, lighting and bilingual hosting change DJ pricing. Guestbook prices are rental prices plus 13% HST where stated.",
+        "noteZh": "時數、司儀工作、燈光及雙語主持都會影響 音樂主持 價錢。留言簿價錢為租借價，列明時另加 13% 銷售稅。",
+        "lowHans": "音乐主持首四小时约 $600–$1,400",
+        "midHans": "全晚音乐主持约 $1,500–$2,000；套餐有时列至约 $3,500",
+        "highHans": "拍立得约 $500–$1,800；电话留言簿约由 $275–$375 起，另加销售税",
+        "noteHans": "时数、主持人工作、灯光及双语主持都会影响 音乐主持 价格。留言簿价格为租借价，列明时另加 13% 销售税。"
+      },
+      {
+        "category": "過大禮 & Chinese Wedding Essentials (過大禮 / 喜帖 / 傳統禮品)",
+        "lowCad": "No reliable public GTA price list found for a full betrothal gift set",
+        "midCad": "Quote depends on dried seafood, gifts, decor rental and invitations",
+        "highCad": "Premium gift sets and jewellery are quoted individually",
+        "lowZh": "未找到可靠的大多倫多全套過大禮公開價目",
+        "midZh": "報價視乎海味、禮品、佈置租借及喜帖",
+        "highZh": "高級禮盒及首飾逐項報價",
+        "noteEn": "Do not treat Hong Kong betrothal gift package prices as GTA CAD prices. Cost depends on what the families exchange, whether decor is rented, and invitation quantity. Chinese invitation printing has appeared as low as about $2 per set with a minimum order, but that is one old listing and should be reconfirmed.",
+        "noteZh": "不要把香港過大禮套裝價錢當作大多倫多加元價錢。費用視乎雙方交換的禮品、是否租借佈置，以及喜帖數量。中式喜帖印刷曾見每套約 $2 並設最低訂購量，但屬較舊資料，應再確認。",
+        "lowHans": "未找到可靠的大多伦多全套过大礼公开价目",
+        "midHans": "报价取决于海味、礼品、布置租借及喜帖",
+        "highHans": "高级礼盒及首饰逐项报价",
+        "noteHans": "不要把香港过大礼套装价格当作大多伦多加元价格。费用取决于双方交换的礼品、是否租借布置，以及喜帖数量。中式喜帖印刷曾见每套约 $2 并设最低订购量，但属较旧资料，应再确认。"
+      }
+    ],
+    "noteHans": "大多伦多 2026 参考价位区间（实际以商家报价为准）。以下为公开 2026 年指南中的市场估算，并非本目录商家报价。大部分公开价格未计 13% 销售税。"
+  },
+  "vendors": [
+    {
+      "id": "golden-palace-banquet-hall",
+      "name": "Golden Palace Banquet Hall 金廷宴",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese banquet hall",
+        "Dim sum"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Chinese banquet hall & dim sum",
+        "Site cites chefs with Hong Kong and Guangzhou style experience",
+        "Guest testimonial describes a wedding banquet"
+      ],
+      "summaryEn": "Chinese banquet hall and dim sum in Markham. The site cites chefs with Hong Kong and Guangzhou style experience, and a guest testimonial describes a wedding banquet.",
+      "summaryZh": "萬錦中式酒樓及點心，網站提到廚師有香港及廣州菜經驗，並有客人分享婚宴評價。",
+      "styleTags": [
+        "Traditional Cantonese Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴"
+      ],
+      "website": "https://www.goldenpalacemarkham.ca",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.goldenpalacemarkham.ca",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Golden Palace Banquet Hall 金廷宴",
+      "summaryHans": "万锦中式酒楼及点心，网站提到厨师有香港及广州菜经验，并有客人分享婚宴评价。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "casa-victoria-fine-dining-and-banquet",
+      "name": "Casa Victoria Fine Dining and Banquet 紫爵金宴",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese banquet hall",
+        "Cantonese cuisine"
+      ],
+      "city": "Unionville / Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Fine Cantonese cuisine and dim sum",
+        "Hosts wedding banquets",
+        "Tagvenue lists banqueting hall: 220 seats / 350 standing"
+      ],
+      "summaryEn": "Cantonese fine dining and dim sum in Unionville / Markham that hosts wedding banquets. A venue listing gives the banquet hall as 220 seats.",
+      "summaryZh": "位於聯合村／萬錦的粵菜及點心酒樓，接待婚宴；場地資料列宴會廳約 220 個座位。",
+      "styleTags": [
+        "Traditional Cantonese Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴"
+      ],
+      "website": "https://www.casavictoria.ca",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.casavictoria.ca",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Casa Victoria Fine Dining and Banquet 紫爵金宴",
+      "summaryHans": "位于联合村／万锦的粤菜及点心酒楼，接待婚宴；场地资料列宴会厅约 220 个座位。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "crown-prince-fine-dining-banquet",
+      "name": "Crown Prince Fine Dining & Banquet 紫京盛宴",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese banquet hall"
+      ],
+      "city": "North York",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Website lists 婚宴 Wedding Party enquiry line 416-490-8893",
+        "© 2026 on official site"
+      ],
+      "summaryEn": "North York banquet restaurant. The official site lists a wedding-party enquiry line and shows © 2026.",
+      "summaryZh": "北約克宴會酒樓，官網列有婚宴查詢電話，網站顯示 © 2026。",
+      "styleTags": [
+        "Traditional Cantonese Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴"
+      ],
+      "website": "https://crown-prince.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://crown-prince.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Crown Prince Fine Dining & Banquet 紫京盛宴",
+      "summaryHans": "北约克宴会酒楼，官网列有婚宴查询电话，网站显示 © 2026。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "casa-imperial",
+      "name": "Casa Imperial 名門匯",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese banquet",
+        "Cantonese cuisine",
+        "Hong Kong-style dim sum"
+      ],
+      "city": "Scarborough (4125 Steeles Ave E)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Classic Cantonese cuisine and Hong Kong-style dim sum",
+        "Can host wedding banquets upon request",
+        "In a historic 1850 castle-style mansion"
+      ],
+      "summaryEn": "Classic Cantonese cuisine and Hong Kong-style dim sum in a historic mansion in Scarborough. Wedding banquets on request.",
+      "summaryZh": "士嘉堡歷史建築內的傳統粵菜及港式點心，可按要求舉辦婚宴。",
+      "styleTags": [
+        "Traditional Cantonese Banquet",
+        "Heritage / Estate Western"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴",
+        "古蹟／莊園西式場地"
+      ],
+      "website": "https://casaimperial.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://casaimperial.ca/about/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Casa Imperial 名门汇",
+      "summaryHans": "士嘉堡历史建筑内的传统粤菜及港式点心，可按要求举办婚宴。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴",
+        "古迹／庄园西式场地"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "casa-deluz-banquet-hall",
+      "name": "Casa Deluz Banquet Hall 豪門宴",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese banquet hall",
+        "Cantonese cuisine"
+      ],
+      "city": "Scarborough (1571 Sandhurst Circle)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Cantonese and Chinese cuisine, dim sum, banquet menu",
+        "Bilingual English/Chinese website"
+      ],
+      "summaryEn": "Scarborough banquet hall serving Cantonese and Chinese cuisine and dim sum, with a banquet menu. Bilingual English/Chinese website.",
+      "summaryZh": "士嘉堡宴會廳，供應粵菜、中菜、點心及宴會餐單，網站中英雙語。",
+      "styleTags": [
+        "Traditional Cantonese Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴"
+      ],
+      "website": "https://www.casadeluzbanquethall.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.casadeluzbanquethall.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Casa Deluz Banquet Hall 豪门宴",
+      "summaryHans": "士嘉堡宴会厅，供应粤菜、中菜、点心及宴会餐单，网站中英双语。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "new-century-restaurant",
+      "name": "New Century Restaurant 新世紀皇宮",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese restaurant",
+        "Banquet / wedding"
+      ],
+      "city": "Markham (398 Ferrier St)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Site header lists Wedding",
+        "Chiuchow–Cantonese fusion, dim sum, VIP rooms"
+      ],
+      "summaryEn": "Markham restaurant whose site header lists weddings. Chiuchow–Cantonese fusion, dim sum and VIP rooms.",
+      "summaryZh": "萬錦餐廳，網站列有婚禮項目，供應潮粵菜、點心及貴賓房。",
+      "styleTags": [
+        "Traditional Cantonese Banquet",
+        "Dim Sum / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴",
+        "點心／輕婚禮"
+      ],
+      "website": "https://gonewcentury.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://gonewcentury.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "New Century Restaurant 新世纪皇宫",
+      "summaryHans": "万锦餐厅，网站列有婚礼项目，供应潮粤菜、点心及贵宾房。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴",
+        "点心／轻婚礼"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "pearl-harbourfront-chinese-cuisine",
+      "name": "Pearl Harbourfront Chinese Cuisine",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese restaurant",
+        "Wedding & event venue"
+      ],
+      "city": "Toronto (Queen's Quay Terminal)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Events page: venue for weddings, up to 250 seated guests",
+        "Waterfront views; open daily 11am–9pm"
+      ],
+      "summaryEn": "Waterfront Chinese restaurant on Queen's Quay. Events page offers weddings for up to 250 seated guests.",
+      "summaryZh": "皇后碼頭海旁中菜館，活動頁提供婚禮場地，最多約 250 位坐席賓客。",
+      "styleTags": [
+        "Traditional Cantonese Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統廣東婚宴"
+      ],
+      "website": "https://pearlharbourfront.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://pearlharbourfront.ca/event/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Pearl Harbourfront Chinese Cuisine",
+      "summaryHans": "皇后码头海旁中菜馆，活动页提供婚礼场地，最多约 250 位坐席宾客。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统广东婚宴"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "lai-wah-heen",
+      "name": "Lai Wah Heen 麗華軒",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Cantonese restaurant",
+        "Private dining / intimate receptions"
+      ],
+      "city": "Downtown Toronto (108 Chestnut St)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Modern Cantonese cuisine & HK-style dim sum",
+        "Private dining rooms: up to 25 seated (Sol) – suited to intimate celebrations"
+      ],
+      "summaryEn": "Modern Cantonese restaurant downtown with private rooms up to about 25 seated, suited to intimate celebrations.",
+      "summaryZh": "市中心新派粵菜，設私人房間，最多約 25 位坐席，適合小型慶祝。",
+      "styleTags": [
+        "Dim Sum / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "點心／輕婚禮"
+      ],
+      "website": "https://www.laiwahheen.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://laiwahheen.com/events/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Lai Wah Heen 丽华轩",
+      "summaryHans": "市中心新派粤菜，设私人房间，最多约 25 位坐席，适合小型庆祝。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "点心／轻婚礼"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "the-avenue-banquet-hall",
+      "name": "The Avenue Banquet Hall",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Banquet hall"
+      ],
+      "city": "Vaughan (1600 Steeles Ave W)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "All-inclusive wedding package listed for up to 150 guests (price not shown)",
+      "startingPriceNoteZh": "列有最多 150 位的全包婚禮套餐（未顯示價錢）",
+      "highlights": [
+        "Separate ceremony room and private bridal suite",
+        "150–385 guests (WeddingWire)",
+        "Listed by Bellamy Loft among Chinese wedding venues (2021); not confirmed Chinese-specialist"
+      ],
+      "summaryEn": "Vaughan banquet hall with a ceremony room and bridal suite, about 150–385 guests. An all-inclusive wedding package is listed without a price. Not confirmed as a Chinese-specialist venue.",
+      "summaryZh": "旺市宴會廳，設儀式房及新娘房，約 150–385 位賓客。列有全包婚禮套餐但未公開價錢。未確認為中式專門場地。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=the-avenue-banquet-hall",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "The Avenue Banquet Hall",
+      "summaryHans": "旺市宴会厅，设仪式房及新娘房，约 150–385 位宾客。列有全包婚礼套餐但未公开价格。未确认为中式专门场地。",
+      "startingPriceNoteHans": "列有最多 150 位的全包婚礼套餐（未显示价格）",
+      "styleTagsHans": [],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "rovey-chinese-catering-private-dinner",
+      "name": "Rovey Chinese Catering & Private Dinner 粵私房",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Chinese wedding catering",
+        "Banquet menu planning"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Chinese wedding catering with banquet menu planning",
+        "Helps with venue recommendations, seating, budget and agenda"
+      ],
+      "summaryEn": "Markham Chinese wedding catering with banquet menu planning, plus help with venue ideas, seating, budget and agenda.",
+      "summaryZh": "萬錦中式婚宴到會，協助宴會餐單、場地建議、座位、預算及流程。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=rovey-chinese-catering-and-private-dinner",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Rovey Chinese Catering & Private Dinner 粤私房",
+      "summaryHans": "万锦中式婚宴到会，协助宴会餐单、场地建议、座位、预算及流程。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "mc-hollie-events-weddings-mc-hollie",
+      "name": "MC Hollie Events & Weddings (MC Hollie)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "DJ",
+        "Photo booth",
+        "Day-of coordination"
+      ],
+      "city": "Toronto (serves GTA & beyond)",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin",
+        "Bahasa"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Registered marriage officiant and professional MC",
+        "Cantonese, Mandarin, and English",
+        "Instagram: @promchollie",
+        "RedNote ID: promchollie"
+      ],
+      "summaryEn": "Toronto and GTA Cantonese wedding MC and officiant. Works in Cantonese, Mandarin, and English. Instagram @promchollie. RedNote ID: promchollie.",
+      "summaryZh": "多倫多及大多倫多廣東話婚禮司儀兼證婚人，可用廣東話、普通話及英語。Instagram：@promchollie。小紅書帳號：promchollie。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.multilingualmchollie.com/",
+      "instagram": "@promchollie",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5f2d7804000000000101da88?xsec_token=ABt4zmT57sSQ6_HGXOwySb0vEWAH_egY4TGtlv_F6Sb84=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "MC Hollie Events & Weddings (MC Hollie)",
+      "summaryHans": "多伦多及大多伦多粤语婚礼主持人兼证婚人，可用粤语、普通话及英语。Instagram：@promchollie。小红书账号：promchollie。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "roy-pro-officiant-roy-pro-mc-roy-wong",
+      "name": "Roy Pro Officiant / Roy Pro MC (Roy Wong)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "DJ"
+      ],
+      "city": "Toronto / Markham (GTA)",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "$$",
+      "startingPriceNote": "EventSource: officiant services from $300; most popular $500. WeddingWire: MC/entertainment from $850",
+      "startingPriceNoteZh": "證婚服務由 $300 起，最受歡迎 $500。司儀／娛樂由 $850 起",
+      "highlights": [
+        "Licensed Ontario officiant",
+        "Most popular package: full legal ceremony + wedding MC"
+      ],
+      "summaryEn": "Licensed Ontario officiant and MC. Listed officiant services from $300; MC/entertainment listed from $850.",
+      "summaryZh": "安省持牌證婚人兼司儀。公開資料列證婚服務 $300 起；司儀／娛樂 $850 起。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.eventsource.ca/roy-pro-officiant",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.eventsource.ca/roy-pro-officiant",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Roy Pro Officiant / Roy Pro MC (Roy Wong)",
+      "summaryHans": "安大略省持牌证婚人兼主持人。公开资料列证婚服务 $300 起；主持人／娱乐 $850 起。",
+      "startingPriceNoteHans": "证婚服务由 $300 起，最受欢迎 $500。主持人／娱乐由 $850 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "toronto-event-hub-weddings-andrea-lo",
+      "name": "Toronto Event Hub Weddings (Andrea Lo)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Wedding Planners & Coordinators (婚禮統籌)"
+      ],
+      "city": "Toronto (serves GTA)",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Custom quote",
+      "startingPriceNoteZh": "按需要報價",
+      "highlights": [
+        "Licensed Ontario officiant, emcee and planner",
+        "Vendor recommendation network"
+      ],
+      "summaryEn": "Licensed Ontario officiant, emcee and planner serving the GTA, in English and Cantonese.",
+      "summaryZh": "安省持牌證婚人、司儀兼統籌，服務大多倫多，可用英語及廣東話。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.torontoeventhub.com/weddings",
+      "instagram": "@torontoweddinghub",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=andrea-lotoronto-ontario",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Toronto Event Hub Weddings (Andrea Lo)",
+      "summaryHans": "安大略省持牌证婚人、主持人兼统筹，服务大多伦多，可用英语及粤语。",
+      "startingPriceNoteHans": "按需要报价",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "denise",
+      "name": "Denise (莎菲寶)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Dai Kam Jie & Tea Ceremony (大妗姐 / 敬茶)"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Dai Kam Jie, Cantonese MC, and officiant",
+        "Cantonese, Mandarin, and English",
+        "Contact: Denise.Officiant@gmail.com",
+        "RedNote ID: denisetvradio"
+      ],
+      "summaryEn": "Toronto and GTA Dai Kam Jie, Cantonese wedding MC, and officiant working in Cantonese, Mandarin, and English. Public contact: Denise.Officiant@gmail.com. RedNote ID: denisetvradio.",
+      "summaryZh": "多倫多及大多倫多大妗姐、廣東話婚禮司儀兼證婚人，可用廣東話、普通話及英語。公開聯絡：Denise.Officiant@gmail.com。小紅書帳號：denisetvradio。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.rednote.com/user/profile/5deac0330000000001000c70?xsec_token=AB0RUKNhQiZwgyOE8yJhfMWTHGS69Bp5XJA44HB9_q-_w=",
+      "instagram": "@denisetvradio",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5deac0330000000001000c70?xsec_token=AB0RUKNhQiZwgyOE8yJhfMWTHGS69Bp5XJA44HB9_q-_w=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Denise (莎菲宝)",
+      "summaryHans": "多伦多及大多伦多大妗姐、粤语婚礼主持人兼证婚人，可用粤语、普通话及英语。公开联系：Denise.Officiant@gmail.com。小红书账号：denisetvradio。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "weddings-mc-anthony-choi",
+      "name": "Weddings MC (Anthony Choi)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Photobooth",
+        "DJ"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "English",
+        "Mandarin",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "MC, wedding officiant, photobooth, DJ/sound",
+        "2026 schedule lists GTA venues incl. Casa Deluz, Shangri-La",
+        "Cantonese stated in a partner post, not on own site"
+      ],
+      "summaryEn": "MC, wedding officiant, photobooth and DJ. 2026 schedule lists GTA venues including Casa Deluz. Cantonese is stated in a partner post, not on the vendor's own site.",
+      "summaryZh": "司儀、證婚人、即影即有及音樂主持。2026 檔期列有士嘉堡豪門宴等場地。廣東話見於合作帖文，並非其官方網站。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://weddingsmc.ca/",
+      "instagram": "@weddingsmc",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://weddingsmc.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Weddings MC (Anthony Choi)",
+      "summaryHans": "主持人、证婚人、拍立得及音乐主持。2026 档期列有士嘉堡豪门宴等场地。粤语见于合作帖文，并非其官方网站。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ken-cheung-my-wedding-officiant",
+      "name": "Ken Cheung (My Wedding Officiant)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Wedding Planners & Coordinators (婚禮統籌)"
+      ],
+      "city": "GTA (company address Pickering)",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Trilingual officiant; MC and wedding planner in the Chinese community",
+        "Company WeddingWire profile updated July 2026 with 2026 reviews"
+      ],
+      "summaryEn": "Trilingual officiant, MC and wedding planner working with the Chinese community. Company profile updated July 2026.",
+      "summaryZh": "三語證婚人、司儀兼婚禮統籌，服務華人社群。公司資料於 2026 年 7 月更新。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://myweddingofficiant.ca/ken-cheung-2/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.weddingwire.ca/wedding-officiants/my-wedding-officiant--e19023",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Ken Cheung (My Wedding Officiant)",
+      "summaryHans": "三语证婚人、主持人兼婚礼统筹，服务华人社群。公司资料于 2026 年 7 月更新。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "victor-hung-officiant-emcee-callie-pak-weddings-events",
+      "name": "Victor Hung (Officiant & Emcee, Callie Pak Weddings & Events)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)"
+      ],
+      "city": "GTA",
+      "languages": [
+        "English",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Officiant & emcee on the Callie Pak team",
+        "Officiating and hosting since 2024"
+      ],
+      "summaryEn": "Officiant and emcee on the Callie Pak team, in English and Cantonese, officiating and hosting since 2024.",
+      "summaryZh": "Callie Pak 團隊的證婚人兼司儀，可用英語及廣東話，自 2024 年起證婚及主持。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://calliepak.com",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://calliepak.com",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Victor Hung (Officiant & Emcee, Callie Pak Weddings & Events)",
+      "summaryHans": "Callie Pak 团队的证婚人兼主持人，可用英语及粤语，自 2024 年起证婚及主持。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "anto-chan-pure-mc-s",
+      "name": "Anto Chan Pure MC's",
+      "category": "Bilingual MCs / Emcees (廣東話司儀/主持)",
+      "subcategories": [
+        "Wedding MC"
+      ],
+      "city": "Toronto",
+      "languages": [
+        "English",
+        "French",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Trilingual MC, interactive games, itinerary building, speech coaching",
+        "WeddingWire 5.0; 2026 reviews mention English + Cantonese weddings"
+      ],
+      "summaryEn": "Trilingual wedding MC (English, French, Cantonese) offering games, itinerary building and speech coaching. 2026 reviews mention English and Cantonese weddings.",
+      "summaryZh": "三語婚禮司儀（英語、法語、廣東話），提供遊戲、流程編排及演辭指導。2026 年評價提及英語及廣東話婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.weddingwire.ca/wedding-entertainer/anto-chan-pure-mcs--e14785",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.weddingwire.ca/wedding-entertainer/anto-chan-pure-mcs--e14785",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Anto Chan Pure MC's",
+      "summaryHans": "三语婚礼主持人（英语、法语、粤语），提供游戏、流程编排及演辞指导。2026 年评价提及英语及粤语婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "callie-pak-weddings-events",
+      "name": "Callie Pak Weddings & Events",
+      "category": "Dai Kam Jie & Tea Ceremony (大妗姐 / 敬茶)",
+      "subcategories": [
+        "Wedding Planners & Coordinators (婚禮統籌)",
+        "Bridal chaperone"
+      ],
+      "city": "Milton (serves GTA)",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Founder fluent in Cantonese and English",
+        "Bridal Chaperone (Dai Kam Jie / 大妗姐) and tea ceremony planning",
+        "Officiant & emcee options via team"
+      ],
+      "summaryEn": "Cantonese and English bridal chaperone (Dai Kam Jie) and tea ceremony planning, with officiant and emcee options through the team.",
+      "summaryZh": "廣東話及英語新娘大妗姐服務及敬茶安排，團隊亦可提供證婚人及司儀。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://calliepak.com",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://calliepak.com",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Callie Pak Weddings & Events",
+      "summaryHans": "粤语及英语新娘大妗姐服务及敬茶安排，团队亦可提供证婚人及主持人。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "karin-wu-co",
+      "name": "Karin Wu & Co.",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Day/month-of coordination",
+        "Planning coach"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin (conversational)"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Best for Bride: $500 CAD non-refundable retainer for day-of/month-of",
+      "startingPriceNoteZh": "當日／當月統籌 $500 加元不退還訂金",
+      "highlights": [
+        "Founder born in Hong Kong; fluent in English and Cantonese",
+        "Day/month-of coordination for Toronto/GTA couples"
+      ],
+      "summaryEn": "Day and month-of coordination for Toronto/GTA couples. Founder was born in Hong Kong and is fluent in English and Cantonese.",
+      "summaryZh": "為大多倫多新人提供婚禮當日及婚禮前一個月統籌。創辦人在香港出生，精通英語及廣東話。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://karinwuandco.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://karinwuandco.com/about",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Karin Wu & Co.",
+      "summaryHans": "为大多伦多新人提供婚礼当日及婚礼前一个月统筹。创办人在香港出生，精通英语及粤语。",
+      "startingPriceNoteHans": "当日／当月统筹 $500 加元不退还订金",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "devoted-to-you-inc-carmen",
+      "name": "Devoted To You Inc. (Carmen)",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Full / partial planning",
+        "Day-of coordination"
+      ],
+      "city": "Toronto",
+      "languages": [
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "$$$",
+      "startingPriceNote": "EventSource: day-of from $1,700; partial $3,500; full $6,000",
+      "startingPriceNoteZh": "當日統籌由 $1,700 起；部分籌備 $3,500；全程 $6,000",
+      "highlights": [
+        "EventSource describes team as fluent in Cantonese and Mandarin",
+        "Largest tea ceremony facilitated: 70 guests (EventSource article)"
+      ],
+      "summaryEn": "Planning team described as fluent in Cantonese and Mandarin, with experience of Chinese traditions including a tea ceremony for 70 guests. Listed from $1,700 for day-of.",
+      "summaryZh": "統籌團隊獲介紹為精通廣東話及普通話，熟悉中式傳統，曾統籌 70 位賓客的敬茶。公開資料列當日統籌 $1,700 起。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.devotedtoyou.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.eventsource.ca/devoted-to-you",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Devoted To You Inc. (Carmen)",
+      "summaryHans": "统筹团队获介绍为精通粤语及普通话，熟悉中式传统，曾统筹 70 位宾客的敬茶。公开资料列当日统筹 $1,700 起。",
+      "startingPriceNoteHans": "当日统筹由 $1,700 起；部分筹备 $3,500；全程 $6,000",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "rainbow-chan-weddings-and-events",
+      "name": "Rainbow Chan Weddings and Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)"
+      ],
+      "city": "Toronto",
+      "languages": [
+        "English",
+        "Chinese (dialect not specified)"
+      ],
+      "estimatedBudgetTier": "$$",
+      "startingPriceNote": "Month-of planning from $2,100 (EventSource article)",
+      "startingPriceNoteZh": "當月統籌由 $2,100 起",
+      "highlights": [
+        "Certified Wedding Planner (WPIC) & bilingual wedding emcee",
+        "Month-of coordination to full planning"
+      ],
+      "summaryEn": "Certified wedding planner and bilingual wedding emcee, from month-of coordination to full planning. Month-of planning listed from $2,100.",
+      "summaryZh": "認可婚禮統籌師兼雙語婚禮司儀，提供婚禮前一個月統籌至全程策劃。公開資料列婚禮前一個月統籌 $2,100 起。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.rainbowchan.com",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rainbowchan.com",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Rainbow Chan Weddings and Events",
+      "summaryHans": "认可婚礼统筹师兼双语婚礼主持人，提供婚礼前一个月统筹至全程策划。公开资料列婚礼前一个月统筹 $2,100 起。",
+      "startingPriceNoteHans": "当月统筹由 $2,100 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "destiny-weddings",
+      "name": "Destiny Weddings 多倫多婚禮策劃",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Wedding planning & design"
+      ],
+      "city": "Richmond Hill",
+      "languages": [
+        "Chinese site title; dialect not stated"
+      ],
+      "estimatedBudgetTier": "$$",
+      "startingPriceNote": "Coordination from $1,800 (EventSource article)",
+      "startingPriceNoteZh": "統籌由 $1,800 起",
+      "highlights": [
+        "Blends Western and Eastern wedding traditions",
+        "Est. 2018; EventSource profile updated Oct 2026"
+      ],
+      "summaryEn": "Richmond Hill planner that blends Western and Eastern wedding traditions. Coordination listed from $1,800.",
+      "summaryZh": "列治文山婚禮統籌，融合中西婚禮傳統。公開資料列統籌服務 $1,800 起。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.destinyweddings.ca/index.html",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.eventsource.ca/destiny-weddings",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Destiny Weddings 多伦多婚礼策划",
+      "summaryHans": "列治文山婚礼统筹，融合中西婚礼传统。公开资料列统筹服务 $1,800 起。",
+      "startingPriceNoteHans": "统筹由 $1,800 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "orchid-photo-orchid-photography",
+      "name": "Orchid Photo 蘭花攝影 (Orchid Photography)",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Chinese wedding photography"
+      ],
+      "city": "Toronto",
+      "languages": [
+        "Mandarin",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Customized by package",
+      "startingPriceNoteZh": "按套餐訂定",
+      "highlights": [
+        "Team communicates in Mandarin and Cantonese",
+        "Tea ceremony, door games and banquet coverage",
+        "Serving Toronto since 2011 (CN411)"
+      ],
+      "summaryEn": "Chinese wedding photography team that communicates in Mandarin and Cantonese, covering tea ceremonies, door games and banquets.",
+      "summaryZh": "中式婚禮攝影團隊，可用普通話及廣東話溝通，拍攝敬茶、玩門及婚宴。",
+      "styleTags": [
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統婚宴"
+      ],
+      "website": "https://orchidphoto.com/chinese-wedding-photographer-toronto",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://orchidphoto.com/chinese-wedding-photographer-toronto",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Orchid Photo 兰花摄影 (Orchid Photography)",
+      "summaryHans": "中式婚礼摄影团队，可用普通话及粤语沟通，拍摄敬茶、玩门及婚宴。",
+      "startingPriceNoteHans": "按套餐订定",
+      "styleTagsHans": [
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "sunny-tam-wedding-photography",
+      "name": "Sunny Tam Wedding Photography",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Chinese / Asian wedding photography"
+      ],
+      "city": "Toronto / Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Site title: Toronto, Markham, Chinese, Asian wedding photography",
+        "© 2026; latest blog post ~8 years old"
+      ],
+      "summaryEn": "Toronto / Markham wedding photographer whose site title names Chinese and Asian wedding photography. Site shows © 2026.",
+      "summaryZh": "多倫多／萬錦婚禮攝影師，網站標題列明中式及亞裔婚禮攝影。網站顯示 © 2026。",
+      "styleTags": [
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統婚宴"
+      ],
+      "website": "https://www.sunnytam.com/",
+      "instagram": "@sunnytamphotography",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.sunnytam.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Sunny Tam Wedding Photography",
+      "summaryHans": "多伦多／万锦婚礼摄影师，网站标题列明中式及亚裔婚礼摄影。网站显示 © 2026。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "cedarwood-photography",
+      "name": "Cedarwood Photography",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Candid wedding photography",
+        "Chinese weddings"
+      ],
+      "city": "Toronto & Southern Ontario",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Published Chinese wedding galleries (Richmond Hill tea ceremony; Vaughan)"
+      ],
+      "summaryEn": "Candid wedding photography with published Chinese wedding galleries, including a Richmond Hill tea ceremony.",
+      "summaryZh": "自然紀實婚禮攝影，公開作品包括列治文山敬茶等中式婚禮。",
+      "styleTags": [
+        "Editorial / Documentary",
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "雜誌感／紀實",
+        "傳統婚宴"
+      ],
+      "website": "https://www.cedarwoodphotography.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.cedarwoodphotography.ca/galleries/chinese-wedding-photography-in-richmond-hill-at-kings-riding-golf-club/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Cedarwood Photography",
+      "summaryHans": "自然纪实婚礼摄影，公开作品包括列治文山敬茶等中式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "杂志感／纪实",
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ray-kwok-films",
+      "name": "Ray Kwok Films",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding videography"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Packages and price list sent on enquiry",
+      "startingPriceNoteZh": "查詢後提供套餐及價目",
+      "highlights": [
+        "Two shooters; same-day edits",
+        "Booking 2027 weddings"
+      ],
+      "summaryEn": "Wedding videography with two shooters and same-day edits. Booking 2027 weddings. Price list sent on enquiry.",
+      "summaryZh": "婚禮影片，兩位攝影師，提供即日剪輯。正接受 2027 年婚禮預約，價目表需查詢。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.raykwok.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.raykwok.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Ray Kwok Films",
+      "summaryHans": "婚礼摄录，两位摄影师，提供即日剪辑。正接受 2027 年婚礼预约，价目表需查询。",
+      "startingPriceNoteHans": "查询后提供套餐及价目",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "satine-studio",
+      "name": "Satine Studio 新娘化妝髮型",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal hair",
+        "Bridal makeup",
+        "Accessories"
+      ],
+      "city": "Markham (CF Markville area, 9390 Woodbine Ave)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Paid trials; pricing on request",
+      "startingPriceNoteZh": "試妝收費；價錢請查詢",
+      "highlights": [
+        "Asian and Western bridal styles incl. Chinese wedding looks",
+        "Travels across GTA"
+      ],
+      "summaryEn": "Markham bridal hair and makeup studio offering Asian and Western bridal styles, including Chinese wedding looks. Paid trials.",
+      "summaryZh": "萬錦新娘化妝髮型工作室，提供亞裔及歐美新娘造型，包括中式婚禮造型。試妝需付費。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa",
+        "Western Soft Glam"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝",
+        "西式輕華麗妝"
+      ],
+      "website": "",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=satine-studio",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Satine Studio 新娘跟妆",
+      "summaryHans": "万锦新娘跟妆工作室，提供亚裔及欧美新娘造型，包括中式婚礼造型。试妆需付费。",
+      "startingPriceNoteHans": "试妆收费；价格请查询",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆",
+        "西式轻华丽妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "sabrina-lo-makeup-studio",
+      "name": "Sabrina Lo Makeup Studio",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup"
+      ],
+      "city": "Toronto",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Wedding makeup artist; Chinese-language page 婚禮化妝師多倫多",
+        "WeddingWire 5.0 (24 reviews), reviews dated 2026",
+        "Cantonese fluency seen only in a search snippet – confirm"
+      ],
+      "summaryEn": "Toronto wedding makeup artist with a Chinese-language wedding page. Her public bio describes the look as pretty natural glam. Wedding reviews dated 2026.",
+      "summaryZh": "多倫多婚禮化妝師，設有中文婚禮化妝頁。公開簡介形容造型自然、帶光澤。婚禮評價日期為 2026 年。",
+      "styleTags": [
+        "Western Soft Glam"
+      ],
+      "styleTagsZh": [
+        "西式輕華麗妝"
+      ],
+      "website": "https://sabrinalomakeup.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.weddingwire.ca/wedding-makeup/sabrina-lo-makeup--e70475",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Sabrina Lo Makeup Studio",
+      "summaryHans": "多伦多婚礼化妆师，设有中文婚礼化妆页。公开简介形容造型自然、带光泽。婚礼评价日期为 2026 年。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "西式轻华丽妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "jellia-procedo-makeup",
+      "name": "Jellia Procedo Makeup (多倫多化妝師 Jellia)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Asian bridal makeup"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Bio: Toronto Hong Kong makeup artist, 14+ years Asian bridal makeup"
+      ],
+      "summaryEn": "Toronto bridal hair and makeup artist. Public bio describes glowy, natural, soft-glam Asian bridal work. This listing uses the founder-checked style tags Korean/Japanese Natural and Light Thai Soft Glam. Instagram @jellia.procedomakeup. RedNote ID: 277537394.",
+      "summaryZh": "多倫多新娘化妝師。公開簡介形容妝容透亮、自然、輕柔華麗。此頁採用已查核的風格標籤：韓系／日系自然妝、輕泰式柔霧妝。Instagram：@jellia.procedomakeup。小紅書帳號：277537394。",
+      "styleTags": [
+        "Korean/Japanese Natural",
+        "Light Thai Soft Glam"
+      ],
+      "styleTagsZh": [
+        "韓系／日系自然妝",
+        "輕泰式柔霧妝"
+      ],
+      "website": "https://linktr.ee/procedomakeup",
+      "instagram": "@jellia.procedomakeup",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5a8255a8e8ac2b47c4c99e1c?xsec_token=ABTUw_tYiZKfq74JDv9qx-rkcpIv73RAzcwChYo0gJ1Fc=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Jellia Procedo Makeup (多伦多化妆师 Jellia)",
+      "summaryHans": "多伦多新娘跟妆师。公开简介形容妆容透亮、自然、轻柔华丽。此页采用已查核的风格标签：韩系／日系自然妆、轻泰式柔雾妆。Instagram：@jellia.procedomakeup。小红书账号：277537394。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "韩系／日系自然妆",
+        "轻泰式柔雾妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "wing-suen-makeup",
+      "name": "Wing Suen Makeup (多倫多香港化妝師)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Asian bridal makeup"
+      ],
+      "city": "Toronto",
+      "languages": [
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Bio: Hong Kong MUA in Toronto; professional Asian bridal makeup"
+      ],
+      "summaryEn": "Hong Kong makeup artist in Toronto. Public bio (Nov 2026): professional Asian bridal makeup artist.",
+      "summaryZh": "多倫多香港化妝師。2026 年 11 月公開簡介：專業亞裔新娘化妝。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "website": "",
+      "instagram": "@wingsuenmakeup",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.threads.com/@wingsuenmakeup",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Wing Suen Makeup (多伦多香港化妆师)",
+      "summaryHans": "多伦多香港化妆师。2026 年 11 月公开简介：专业亚裔新娘跟妆。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "leeyonge-bespoke-tailor-alterations",
+      "name": "LeeYonge Bespoke Tailor & Alterations",
+      "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+      "subcategories": [
+        "Custom qipao / cheongsam",
+        "Suits & tuxedos"
+      ],
+      "city": "Markham (Pacific Mall)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Custom cheongsam (qipao) and tangzhuang",
+        "Authorized operator of Shanghai Maoshenglong Qipao in Canada"
+      ],
+      "summaryEn": "Pacific Mall tailor making custom cheongsam (qipao) and tangzhuang, and the authorized Canadian operator of Shanghai Maoshenglong Qipao.",
+      "summaryZh": "太古廣場裁縫店，訂製旗袍及唐裝，並為上海茂盛隆旗袍加拿大授權經營者。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.leeyongebespoke.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.leeyongebespoke.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "LeeYonge Bespoke Tailor & Alterations",
+      "summaryHans": "太古广场裁缝店，订造旗袍及唐装，并为上海茂盛隆旗袍加拿大授权经营者。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "decor-rental-6ix",
+      "name": "Decor Rental 6ix",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "過大禮 & Chinese Wedding Essentials (過大禮 / 喜帖 / 傳統禮品)",
+        "Tea ceremony decor rental",
+        "過大禮 decor rental"
+      ],
+      "city": "Toronto (delivers York Region, Scarborough, Don Valley North)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Boutique Chinese wedding tea ceremony and betrothal (Guo Da Li) decor rentals",
+        "Delivery and setup"
+      ],
+      "summaryEn": "Boutique Toronto rental store for Chinese wedding tea ceremony and betrothal (Guo Da Li) decor, with delivery to York Region, Scarborough and nearby areas.",
+      "summaryZh": "多倫多中式婚禮敬茶及過大禮佈置租借店，送貨至約克區、士嘉堡及鄰近地區。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://decorrental6ix.wordpress.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://decorrental6ix.wordpress.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Decor Rental 6ix",
+      "summaryHans": "多伦多中式婚礼敬茶及过大礼布置租借店，送货至约克区、士嘉堡及邻近地区。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "vintagebash-double-happiness-wedding-collection",
+      "name": "VintageBASH – Double Happiness Wedding Collection",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Chinese wedding floral & decor rentals"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "$",
+      "startingPriceNote": "Rentals from $75 (silk centrepiece); backdrop piece $250",
+      "startingPriceNoteZh": "租借由 $75 起（絲花枱花）；背景一件 $250",
+      "highlights": [
+        "Collection designed specifically for Chinese weddings",
+        "Silk florals, cherry blossoms, backdrops"
+      ],
+      "summaryEn": "Rental collection designed for Chinese weddings: silk florals, cherry blossoms and backdrops. Silk centrepieces from $75; a backdrop piece listed at $250.",
+      "summaryZh": "專為中式婚禮而設的租借系列：絲花花藝、櫻花及背景板。絲花枱花 $75 起；背景板列價 $250。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.vintagebash.ca/c/wedding-collections/double-happiness-wedding-collection/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.vintagebash.ca/c/wedding-collections/double-happiness-wedding-collection/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "VintageBASH – Double Happiness Wedding Collection",
+      "summaryHans": "专为中式婚礼而设的租借系列：丝花花艺、樱花及背景板。丝花枱花 $75 起；背景板列价 $250。",
+      "startingPriceNoteHans": "租借由 $75 起（丝花枱花）；背景一件 $250",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "bon-cake",
+      "name": "Bon Cake",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong-style bakery",
+        "Custom cakes"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "$",
+      "startingPriceNote": "Signature cakes from $78",
+      "startingPriceNoteZh": "招牌蛋糕由 $78 起",
+      "highlights": [
+        "Described as Toronto Hong Kong-style bakery",
+        "Custom cakes & desserts"
+      ],
+      "summaryEn": "Hong Kong-style bakery in Markham with a wedding cake collection. Signature cakes from $78; Pearl Bloom wedding cake listed at $500.",
+      "summaryZh": "萬錦港式餅店，設結婚蛋糕系列。招牌蛋糕 $78 起；一款結婚蛋糕列價 $500。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.boncake.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.boncake.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Bon Cake",
+      "summaryHans": "万锦港式饼店，设结婚蛋糕系列。招牌蛋糕 $78 起；一款结婚蛋糕列价 $500。",
+      "startingPriceNoteHans": "招牌蛋糕由 $78 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "saint-germain-bakery",
+      "name": "Saint Germain Bakery",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Asian-inspired bakery",
+        "Marriage pie (嫁囍餅)"
+      ],
+      "city": "Markham (CF Markville, 5000 Hwy 7 E)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Menu lists 'Egg Tarts and Marriage Pie'",
+        "Asian-inspired pastries and custom cakes"
+      ],
+      "summaryEn": "Asian-inspired bakery chain with Ontario stores including CF Markville, Markham. The Markham menu lists egg tarts and marriage pie . Markham reviews dated November 2026.",
+      "summaryZh": "亞洲風餅店，安省分店包括萬錦廣場。萬錦餐單列有蛋撻及嫁囍餅。萬錦店評價日期為 2026 年 11 月。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.saintgermainbakery.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.restaurantji.com/on/markham/saint-germain-bakery-/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Saint Germain Bakery",
+      "summaryHans": "亚洲风饼店，安大略省分店包括万锦广场。万锦餐单列有蛋挞及嫁囍饼。万锦店评价日期为 2026 年 11 月。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "baketu-cakery",
+      "name": "BakeTu Cakery 焙可兔",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Custom cakes"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "$",
+      "startingPriceNote": "Everyday cakes from $26",
+      "startingPriceNoteZh": "日常蛋糕由 $26 起",
+      "highlights": [
+        "Bilingual English/Chinese cake names",
+        "Fresh cream & custom cakes"
+      ],
+      "summaryEn": "Fresh cream and custom cakes, born in Scarborough and now in Markham, with bilingual English/Chinese cake names. Everyday cakes from $26.",
+      "summaryZh": "鮮忌廉及訂製蛋糕店，2017 年創於士嘉堡，現於萬錦，蛋糕名稱中英並列。日常蛋糕 $26 起。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://baketucakery.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://baketucakery.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "BakeTu Cakery 焙可兔",
+      "summaryHans": "鲜奶油及订制蛋糕店，2017 年创于士嘉堡，现于万锦，蛋糕名称中英并列。日常蛋糕 $26 起。",
+      "startingPriceNoteHans": "日常蛋糕由 $26 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "bakes-cakes",
+      "name": "Bakes & Cakes",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Asian-inspired cakes",
+        "Wedding cakes"
+      ],
+      "city": "North York (Keele & Finch)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Asian-inspired designer cakes",
+        "Offers wedding cakes"
+      ],
+      "summaryEn": "North York bakery offering Asian-inspired designer cakes and wedding cakes.",
+      "summaryZh": "北約克餅店，提供亞洲風設計蛋糕及結婚蛋糕。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://bakesandcakes.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://bakesandcakes.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Bakes & Cakes",
+      "summaryHans": "北约克饼店，提供亚洲风设计蛋糕及结婚蛋糕。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "guerdoo-cakes",
+      "name": "Guerdoo Cakes",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Custom wedding cakes",
+        "Pastries"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Tastings by appointment",
+      "startingPriceNoteZh": "試味需預約",
+      "highlights": [
+        "Custom wedding cakes, confections and sweet tables"
+      ],
+      "summaryEn": "Markham bakery for custom wedding cakes, confections and sweet tables. Tastings by appointment.",
+      "summaryZh": "萬錦餅店，提供訂製結婚蛋糕、甜點及甜品枱。試食需預約。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=guerdoo-cakes",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Guerdoo Cakes",
+      "summaryHans": "万锦饼店，提供订制结婚蛋糕、甜点及甜品枱。试食需预约。",
+      "startingPriceNoteHans": "试味需预约",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "after-the-beep-studio",
+      "name": "After the Beep Studio",
+      "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+      "subcategories": [
+        "Video message guestbook",
+        "Retro phone"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Vintage-phone video messages for weddings and celebrations",
+        "Setup and personalization; packages can include on-site help, editing, and delivery",
+        "Toronto and the GTA, in Cantonese and English"
+      ],
+      "highlightsZh": [
+        "復古電話錄影留言，適合婚禮及慶祝活動",
+        "負責佈置及個人化；套餐可包括現場協助、剪接及交付",
+        "服務多倫多及大多倫多，可用廣東話及英語"
+      ],
+      "highlightsHans": [
+        "复古电话录像留言，适合婚礼及庆祝活动",
+        "负责布置及个性化；套餐可包括现场协助、剪辑及交付",
+        "服务多伦多及大多伦多，可用粤语及英语"
+      ],
+      "summaryEn": "Retro-phone audio and video guestbook and event keepsakes for weddings across Toronto and the GTA. Works in Cantonese and English. This is the live example of a claimed profile. The owner lists the studio as pet-friendly for the guestbook setup; confirm the venue’s own pet rules separately. Response time is not published.",
+      "summaryZh": "復古電話錄音及錄影留言，並製作活動紀念，服務多倫多及大多倫多婚禮。可用廣東話及英語。這是已認領商戶頁的示範。負責人表示留言佈置可以寵物友善；場地本身的寵物規則要另行確認。未公開回覆時間。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://afterthebeepstudio.ca",
+      "instagram": "@afterthebeepstudio.ca",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://afterthebeepstudio.ca/",
+      "disclosure": "Operated by the directory's owner",
+      "lastChecked": "2026-12-23",
+      "nameHans": "After the Beep Studio",
+      "summaryHans": "复古电话录音及录像留言，并制作活动纪念，服务多伦多及大多伦多婚礼。可用粤语及英语。这是已认领商家页的示范。负责人表示留言布置可以宠物友好；场地本身的宠物规则要另行确认。未公开回复时间。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": "friendly",
+      "petNoteEn": "The owner lists this studio as pet-friendly for the guestbook setup. Confirm the venue’s own pet rules separately.",
+      "petNoteZh": "負責人表示此工作室的留言佈置可以寵物友善。場地本身的寵物規則要另行確認。",
+      "petNoteHans": "负责人表示此工作室的留言布置可以宠物友好。场地本身的宠物规则要另行确认。",
+      "claimedByOwner": true,
+      "featured": true
+    },
+    {
+      "id": "3-owls-entertainment",
+      "name": "3 Owls Entertainment",
+      "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Wedding DJ"
+      ],
+      "city": "Richmond Hill (serves GTA)",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "DJ + interactive multilingual MC, sound & lighting"
+      ],
+      "summaryEn": "Richmond Hill DJ with an interactive multilingual MC in English, Cantonese and Mandarin, plus sound and lighting.",
+      "summaryZh": "列治文山音樂主持，提供英語、廣東話及普通話互動司儀，以及音響燈光。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.weddingwin.ca/wedding-dj/richmond-hill/3-owls-entertainment",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.weddingwin.ca/wedding-dj/richmond-hill/3-owls-entertainment",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "3 Owls Entertainment",
+      "summaryHans": "列治文山音乐主持，提供英语、粤语及普通话互动主持人，以及音响灯光。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "roger-feng-entertainment",
+      "name": "Roger Feng Entertainment",
+      "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Wedding DJ"
+      ],
+      "city": "Markham",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Listing says no overtime fee",
+      "startingPriceNoteZh": "資料指不收超時費",
+      "highlights": [
+        "DJ agency, bilingual MC, karaoke, mirror photo booth option"
+      ],
+      "summaryEn": "Markham DJ agency with bilingual MC, karaoke and a mirror photo booth option. Listing says no overtime fee.",
+      "summaryZh": "萬錦音樂主持團隊，提供雙語司儀、卡拉 OK 及鏡面即影即有選擇。資料列明不收超時費。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://weddinghero.ca/wedding-band-dj/markham/roger-feng-entertainment",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://weddinghero.ca/wedding-band-dj/markham/roger-feng-entertainment",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Roger Feng Entertainment",
+      "summaryHans": "万锦音乐主持团队，提供双语主持人、卡拉 OK 及镜面拍立得选择。资料列明不收超时费。",
+      "startingPriceNoteHans": "资料指不收超时费",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "selfiebooth-toronto-phone-guestbooks",
+      "name": "SelfieBooth Toronto – Phone Guestbooks",
+      "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+      "subcategories": [
+        "Audio guestbook",
+        "Video guestbook"
+      ],
+      "city": "Toronto",
+      "languages": [],
+      "estimatedBudgetTier": "$",
+      "startingPriceNote": "Audio guestbook from $275 + HST; video guestbook from $375 + HST",
+      "startingPriceNoteZh": "電話留言由 $275 起另加銷售稅；影片留言由 $375 起另加銷售稅",
+      "highlights": [
+        "Vintage phone guestbook rentals"
+      ],
+      "summaryEn": "Vintage phone guestbook rentals. Audio guestbook from $275 + HST; video guestbook from $375 + HST.",
+      "summaryZh": "復古電話留言簿租借。錄音留言簿 $275 起，另加銷售稅；錄影留言簿 $375 起，另加銷售稅。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.selfieboothtoronto.ca/phone-guestbook",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.selfieboothtoronto.ca/phone-guestbook",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "SelfieBooth Toronto – Phone Guestbooks",
+      "summaryHans": "复古电话留言簿租借。录音留言簿 $275 起，另加销售税；录影留言簿 $375 起，另加销售税。",
+      "startingPriceNoteHans": "电话留言由 $275 起另加销售税；录像留言由 $375 起另加销售税",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "the-love-line-audio-guestbook-rental-service",
+      "name": "The Love Line | Audio Guestbook Rental Service",
+      "category": "Entertainment, DJ & Guestbooks (DJ / 音樂 / Photo & Video Guestbook)",
+      "subcategories": [
+        "Audio guestbook"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Retro audio guestbook and phone booth rentals",
+        "WeddingWire 5.0 (12 reviews)"
+      ],
+      "summaryEn": "Retro audio guestbook and phone booth rentals in Toronto/GTA.",
+      "summaryZh": "大多倫多復古錄音留言簿及電話亭租借。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.weddingwire.ca/event-rentals/the-love-line-audio-guestbook-rental-service--e70435",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.weddingwire.ca/event-rentals/the-love-line-audio-guestbook-rental-service--e70435",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "The Love Line | Audio Guestbook Rental Service",
+      "summaryHans": "大多伦多复古录音留言簿及电话亭租借。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "lingsmart",
+      "name": "玲姐海味 LingSmart",
+      "category": "過大禮 & Chinese Wedding Essentials (過大禮 / 喜帖 / 傳統禮品)",
+      "subcategories": [
+        "Dried seafood 海味",
+        "過大禮 gifts"
+      ],
+      "city": "Toronto (online, ships across Canada)",
+      "languages": [
+        "Chinese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "Online dried seafood shop",
+        "Lists 過大禮 and gift giving among uses"
+      ],
+      "summaryEn": "Online dried seafood shop that lists and gift giving among uses. Ships across Canada.",
+      "summaryZh": "網上海味店，列明貨品可用於過大禮及送禮，並送貨至加拿大各地。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://lingsmarttoronto.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://lingsmarttoronto.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "玲姐海味 LingSmart",
+      "summaryHans": "网上海味店，列明货品可用于过大礼及送礼，并送货至加拿大各地。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "bridal-beauty-anita",
+      "name": "Bridal Beauty (Anita)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal hair",
+        "Bridal makeup",
+        "Mobile"
+      ],
+      "city": "Vaughan studio; mobile across Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Mobile bridal hair and makeup. The site says its signature style blends soft, natural makeup with low updos inspired by traditional Chinese wedding hair. A Markham page refers to an Asian or Chinese makeup artist.",
+      "summaryZh": "上門新娘化妝及髮型。網站表示招牌風格結合柔和自然妝容，以及參考傳統中式新娘髮型的低髮髻。萬錦頁面提到亞裔或華人化妝師。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "website": "https://bridalbeauty.ca/",
+      "instagram": "@bridalbeauty.ca",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://bridalbeauty.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Bridal Beauty (Anita)",
+      "summaryHans": "上门新娘跟妆及发型。网站表示招牌风格结合柔和自然妆容，以及参考传统中式新娘发型的低发髻。万锦页面提到亚裔或华人化妆师。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "jada-heartistry",
+      "name": "Jada Heartistry",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Asian bridal hair",
+        "Asian bridal makeup"
+      ],
+      "city": "Pickering / Ajax, serving GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Site lists a package at $435 for 2.5 hours and a trial at $420.",
+      "startingPriceNoteZh": "網站列有 2.5 小時套餐 $435，試妝 $420",
+      "highlights": [],
+      "summaryEn": "Asian bridal hair and makeup artist based in Pickering/Ajax and serving the GTA. The site title describes the service as Asian bridal hair and makeup.",
+      "summaryZh": "駐皮克靈／亞積士的亞裔新娘化妝髮型師，服務大多倫多。網站標題列明亞裔新娘化妝及髮型。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "website": "http://www.jadaheartistry.com/",
+      "instagram": "@jadaheartistry",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "http://www.jadaheartistry.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Jada Heartistry",
+      "summaryHans": "驻皮克林／阿贾克斯的亚裔新娘跟妆师，服务大多伦多。网站标题列明亚裔新娘跟妆及发型。",
+      "startingPriceNoteHans": "网站列有 2.5 小时套餐 $435，试妆 $420",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "molly-makeup-studio",
+      "name": "Molly Makeup Studio",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Asian bridal makeup",
+        "Bridal hair",
+        "Editorial"
+      ],
+      "city": "Toronto, mobile across GTA incl. Scarborough, Markham, Richmond Hill",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Professional Asian bridal makeup artist. The About page offers editorial makeup and hair. A November 2026 Instagram post presents a soft Korean bridal look, and the site says the team works with Asian facial features such as mono-lids.",
+      "summaryZh": "專業亞裔新娘化妝師。簡介頁提供雜誌感化妝及髮型。2026 年 11 月社交專頁帖文展示柔和韓式新娘妝，網站亦提到團隊熟悉單眼皮等亞洲面部特徵。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa",
+        "Korean/Japanese Natural",
+        "Western Soft Glam"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝",
+        "韓系／日系自然妝",
+        "西式輕華麗妝"
+      ],
+      "website": "https://www.mollymakeup.ca/",
+      "instagram": "@mollymakeupstudio",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.mollymakeup.ca/about",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Molly Makeup Studio",
+      "summaryHans": "专业亚裔新娘跟妆师。简介页提供杂志感化妆及发型。2026 年 11 月社交专页帖文展示柔和韩式新娘妆，网站亦提到团队熟悉单眼皮等亚洲面部特征。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆",
+        "韩系／日系自然妆",
+        "西式轻华丽妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "serena-park-beauty",
+      "name": "Serena Park Beauty",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Korean-style bridal makeup"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "2026 rates seen on the site: bridal makeup for the bride $270; attendants $170.",
+      "startingPriceNoteZh": "2026 年新娘化妝 $270；親友 $170",
+      "highlights": [],
+      "summaryEn": "Korean wedding makeup artist in Toronto. The site presents Korean-style makeup services and shows © 2026.",
+      "summaryZh": "多倫多韓式婚禮化妝師。網站提供韓式化妝服務，並顯示 © 2026。",
+      "styleTags": [
+        "Korean/Japanese Natural"
+      ],
+      "styleTagsZh": [
+        "韓系／日系自然妝"
+      ],
+      "website": "https://sparkbeauty.ca/",
+      "instagram": "@serenaparkbeauty",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://sparkbeauty.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Serena Park Beauty",
+      "summaryHans": "多伦多韩式婚礼化妆师。网站提供韩式化妆服务，并显示 © 2026。",
+      "startingPriceNoteHans": "2026 年新娘跟妆 $270；亲友 $170",
+      "styleTagsHans": [
+        "韩系／日系自然妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "myu-makeup-michelle-yu",
+      "name": "MYU Makeup (Michelle Yu)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Bridal hair",
+        "Makeup lessons"
+      ],
+      "city": "Markham studio (15 Heritage Road), mobile across GTA",
+      "languages": [
+        "Chinese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto bridal makeup artist and hair stylist with a Markham studio, travelling within the GTA. The site lists WeChat contact. No standardized makeup style is stated, so no style tag is assigned.",
+      "summaryZh": "多倫多新娘化妝髮型師，萬錦設有工作室，可到大多倫多各地服務。網站列有微信聯絡。網站沒有說明固定妝容風格，因此未加上風格標籤。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.myumakeup.com/",
+      "instagram": "@michelle_yu_myumakeup",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.myumakeup.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "MYU Makeup (Michelle Yu)",
+      "summaryHans": "多伦多新娘跟妆师，万锦设有工作室，可到大多伦多各地服务。网站列有微信联络。网站没有说明固定妆容风格，因此未加上风格标签。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "bridal-secretary-studio",
+      "name": "Bridal Secretary Makeup & Hair Design Studio",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Bridal hair",
+        "Airbrush makeup",
+        "Accessories"
+      ],
+      "city": "Markham (15 Cathedral High St)",
+      "languages": [
+        "English",
+        "Mandarin",
+        "Taiwanese",
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Markham wedding makeup and hair studio. Directory listing notes English, Mandarin, Taiwanese and Cantonese. Airbrush makeup is offered. No standardized style is stated, so no style tag is assigned.",
+      "summaryZh": "萬錦婚禮化妝髮型工作室。目錄資料列英語、普通話、台灣話及廣東話。提供噴槍化妝。沒有說明固定妝容風格，因此未加上風格標籤。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "http://www.bridalsecretary.com/",
+      "instagram": "@bridal.secretary",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "http://www.bridalsecretary.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Bridal Secretary Makeup & Hair Design Studio",
+      "summaryHans": "万锦婚礼跟妆工作室。目录资料列英语、普通话、台湾话及粤语。提供喷枪化妆。没有说明固定妆容风格，因此未加上风格标签。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "chloe-cheung-makeup",
+      "name": "Chloe Cheung Makeup",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Wedding makeup",
+        "Bridal makeup course"
+      ],
+      "city": "Toronto and Hong Kong",
+      "languages": [
+        "Cantonese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Makeup artist based in Toronto and Hong Kong for weddings, events and shoots, with personal and bridal makeup courses. Posts are in Cantonese. No standardized bridal style is stated on the profile, so no style tag is assigned.",
+      "summaryZh": "駐多倫多及香港的化妝師，提供婚禮、活動及拍攝化妝，以及個人及新娘化妝班。帖文以廣東話書寫。簡介沒有說明固定新娘妝風格，因此未加上風格標籤。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.threads.com/@misschloemakeup",
+      "instagram": "@misschloemakeup",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.threads.com/@misschloemakeup",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Chloe Cheung Makeup",
+      "summaryHans": "驻多伦多及香港的化妆师，提供婚礼、活动及拍摄化妆，以及个人及新娘跟妆班。帖文以粤语书写。简介没有说明固定新娘妆风格，因此未加上风格标签。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "lucullus-bakery",
+      "name": "Lucullus Bakery 龍島",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong bakery",
+        "Buns and pastries"
+      ],
+      "city": "Markham and Richmond Hill (328 Hwy 7), plus other GTA stores",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Traditional Hong Kong buns and pastries since 1991, with Markham and Richmond Hill locations. No wedding pastry menu was confirmed, so treat this as a local Hong Kong bakery to ask about pastry boxes.",
+      "summaryZh": "自 1991 年起售賣傳統港式麵包及酥餅，萬錦及列治文山均有分店。未確認有嫁喜禮餅餐單，宜視為本地港式餅店，可再查詢禮餅。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.lucullusbakery.ca/",
+      "instagram": "@lucullusbakery",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.restaurantji.com/on/markham/lucullus-bakery-/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Lucullus Bakery 龙岛",
+      "summaryHans": "自 1991 年起售卖传统港式面包及酥饼，万锦及列治文山均有分店。未确认有嫁喜礼饼餐单，宜视为本地港式饼店，可再查询礼饼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "aroma-bakery-hang-heung",
+      "name": "Aroma Bakery 行香老婆餅舖",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Wife cakes 老婆餅",
+        "Chinese pastries"
+      ],
+      "city": "Scarborough",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Scarborough bakery known for wife cakes , almond cookies and egg tarts. Reviews dated mid-2026. Wedding pastry boxes are not confirmed on the listing.",
+      "summaryZh": "士嘉堡餅店，以老婆餅、杏仁餅及蛋撻見稱。評價日期為 2026 年年中。資料未確認嫁喜禮餅禮盒。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.restaurantji.com/on/scarborough/aroma-bakery-/",
+      "instagram": "@aromabakeryofficial",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.restaurantji.com/on/scarborough/aroma-bakery-/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Aroma Bakery 行香老婆饼铺",
+      "summaryHans": "士嘉堡饼店，以老婆饼、杏仁饼及蛋挞见称。评价日期为 2026 年年中。资料未确认嫁喜礼饼礼盒。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "caketalk-toronto",
+      "name": "CakeTalk Toronto",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong egg tarts",
+        "Custom cakes"
+      ],
+      "city": "Scarborough (2900 Warden Ave #202b)",
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Scarborough bakery offering signature Hong Kong egg tarts, French pastries and custom cakes ordered by WhatsApp or WeChat. The about page shows © 2026. Not confirmed as a specialist.",
+      "summaryZh": "士嘉堡餅店，招牌港式蛋撻、法式甜點，並可經即時通訊或微信訂製蛋糕。簡介頁顯示 2026。未確認為嫁喜禮餅專門店。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://caketalk.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://caketalk.ca/pages/about-us",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "CakeTalk Toronto",
+      "summaryHans": "士嘉堡饼店，招牌港式蛋挞、法式甜点，并可经即时通讯或微信订制蛋糕。简介页显示 2026。未确认为嫁喜礼饼专门店。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "cakeview-bakery-cafe",
+      "name": "Cakeview Bakery & Cafe 楓林餅屋",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Chinese bakery",
+        "Cakes"
+      ],
+      "city": "Scarborough (4188 Finch Ave E)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Chinese bakery and cafe in Scarborough, established 1996, with handmade cakes and egg tarts. Not confirmed as a wedding-pastry specialist.",
+      "summaryZh": "士嘉堡中式餅店及咖啡店，1996 年開業，售賣手作蛋糕及蛋撻。未確認為嫁喜禮餅專門店。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://cakeviewbakery.webflow.io/",
+      "instagram": "@cakeviewbakerycafe",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://cakeviewbakery.webflow.io/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Cakeview Bakery & Cafe 枫林饼屋",
+      "summaryHans": "士嘉堡中式饼店及咖啡店，1996 年开业，售卖手作蛋糕及蛋挞。未确认为嫁喜礼饼专门店。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "patisserie-gateau",
+      "name": "Patisserie Gateau 喜焙軒",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Chinese and French bakery",
+        "Custom celebration cakes"
+      ],
+      "city": "Markham (First Markham Place), Richmond Hill, North York",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Bakery combining traditional Chinese and French baking, with breads in the style of older Hong Kong bakeries and custom cakes for celebrations. Stores in Markham, Richmond Hill and North York. Wedding pastry boxes are not confirmed.",
+      "summaryZh": "結合傳統中式及法式烘焙的餅店，麵包帶有舊式香港餅店風格，並提供慶祝用訂製蛋糕。萬錦、列治文山及北約克有分店。未確認嫁喜禮餅禮盒。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "http://patisseriegateau.com/",
+      "instagram": "@patisseriegateautoronto",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.yelp.ca/biz/patisserie-gateau-richmond-hill",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Patisserie Gateau 喜焙轩",
+      "summaryHans": "结合传统中式及法式烘焙的饼店，面包带有旧式香港饼店风格，并提供庆祝用订制蛋糕。万锦、列治文山及北约克有分店。未确认嫁喜礼饼礼盒。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "panash-bakery",
+      "name": "Panash Bakery",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong-style bakery",
+        "Custom cakes"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Markham bakery with custom cakes, including mango cakes mentioned by customers. No own website was confirmed; the public listing is current to December 2026. Not confirmed as a specialist.",
+      "summaryZh": "萬錦餅店，提供訂製蛋糕，客人提及芒果蛋糕。未確認官方網站；公開資料更新至 2026 年 12 月。未確認為嫁喜禮餅專門店。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.yelp.ca/biz/panash-bakery-markham-2",
+      "instagram": "@panashbakery_to",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.yelp.ca/biz/panash-bakery-markham-2",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Panash Bakery",
+      "summaryHans": "万锦饼店，提供订制蛋糕，客人提及芒果蛋糕。未确认官方网站；公开资料更新至 2026 年 12 月。未确认为嫁喜礼饼专门店。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "red-house-bakery",
+      "name": "Red House Bakery",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Chinese bakery",
+        "Buns and egg tarts"
+      ],
+      "city": "Scarborough (11 Glen Watford Dr)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Scarborough Chinese bakery for buns and egg tarts. Listing current to December 2026. Not confirmed as a wedding-pastry specialist.",
+      "summaryZh": "士嘉堡中式餅店，售賣麵包及蛋撻。資料更新至 2026 年 12 月。未確認為嫁喜禮餅專門店。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.yelp.ca/biz/red-house-bakery-scarborough",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.yelp.ca/biz/red-house-bakery-scarborough",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Red House Bakery",
+      "summaryHans": "士嘉堡中式饼店，售卖面包及蛋挞。资料更新至 2026 年 12 月。未确认为嫁喜礼饼专门店。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "papa-johns-bakery",
+      "name": "Papa John's Bakery 庭坊餅店",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong bakery",
+        "Pastries and cakes"
+      ],
+      "city": "Mississauga (Chinese Centre, 223 Ceremonial Dr)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Hong Kong bakery cafe in Mississauga's Chinese Centre, with traditional Chinese buns, pastries, cakes and Hong Kong milk tea. Not confirmed as a specialist.",
+      "summaryZh": "密西沙加華埠港式餅店咖啡店，售賣傳統中式麵包、酥餅、蛋糕及港式奶茶。未確認為嫁喜禮餅專門店。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.facebook.com/PapaJohnsBakery/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.corner.inc/place/pLjHkuEWDDon",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Papa John's Bakery 庭坊饼店",
+      "summaryHans": "密西沙加华埠港式饼店咖啡店，售卖传统中式面包、酥饼、蛋糕及港式奶茶。未确认为嫁喜礼饼专门店。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "new-bakery-lung-fung",
+      "name": "New Bakery 龍鳳閣餅家",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Hong Kong family bakery"
+      ],
+      "city": "Toronto East Chinatown (613 Gerrard St E)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Family Hong Kong bakery on Gerrard Street East, described as about 27 years old. Active food-rescue listings in November and December 2026. No own website found, and wedding pastries are not confirmed.",
+      "summaryZh": "芝蘭東街家庭式港式餅店，資料形容已經營約 27 年。2026 年 11 月及 12 月仍有食品救援上架紀錄。未找到官方網站，亦未確認嫁喜禮餅。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.toogoodtogo.com/en-ca/find/toronto/newbakery-gerrardbakedgoodssurprisebag/bakedgoods/bakedgoodssurprisebag-99738598213456161",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.toogoodtogo.com/en-ca/find/toronto/newbakery-gerrardbakedgoodssurprisebag/bakedgoods/bakedgoodssurprisebag-99738598213456161",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "New Bakery 龙凤阁饼家",
+      "summaryHans": "芝兰东街家庭式港式饼店，资料形容已经营约 27 年。2026 年 11 月及 12 月仍有食品救援上架纪录。未找到官方网站，亦未确认嫁喜礼饼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "designed-dream-events",
+      "name": "Designed Dream Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Chinese wedding planning",
+        "Full / partial / month-of"
+      ],
+      "city": "Vaughan (9131 Keele St)",
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "estimatedBudgetTier": "$$$",
+      "startingPriceNote": "EventSource article (updated Jan 2025): full planning from $8,000; full-day + month-of $3,000.",
+      "startingPriceNoteZh": "全程策劃由 $8,000 起；全日連當月 $3,000",
+      "highlights": [],
+      "summaryEn": "Vaughan planning company with a dedicated Chinese wedding planning service, covering vendor booking, design, timeline and a 12-hour wedding-day team. WeChat and Rednote contacts are listed.",
+      "summaryZh": "旺市婚禮策劃公司，設有華人婚禮策劃服務，涵蓋預訂婚禮團隊、設計、時間表，以及婚禮當日 12 小時統籌團隊。列有微信及小紅書聯絡。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://designeddream.com/services/chinese-weddings/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://designeddream.com/services/chinese-weddings/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Designed Dream Events",
+      "summaryHans": "旺市婚礼策划公司，设有华人婚礼策划服务，涵盖预订婚礼团队、设计、时间表，以及婚礼当日 12 小时统筹团队。列有微信及小红书联络。",
+      "startingPriceNoteHans": "全程策划由 $8,000 起；全日连当月 $3,000",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "rebecca-chan-events",
+      "name": "Rebecca Chan Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Luxury wedding planning",
+        "Event design"
+      ],
+      "city": "Toronto",
+      "languages": [],
+      "estimatedBudgetTier": "$$$",
+      "startingPriceNote": "EventSource article: day-of coordination from $3,000; partial and full planning by custom quote.",
+      "startingPriceNoteZh": "當日統籌由 $3,000 起；部分及全程按需要報價",
+      "highlights": [],
+      "summaryEn": "Toronto luxury wedding and event planner. EventSource includes the team in its Chinese wedding planner list and describes a romantic, classical style. The planner's own homepage does not claim a Chinese specialty.",
+      "summaryZh": "多倫多豪華婚禮及活動策劃。公開婚禮名錄將其列入中式婚禮策劃名單，並形容風格浪漫典雅。其官網首頁沒有自稱中式專門。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://rebeccachan.ca/",
+      "instagram": "@rebeccachanevents",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://rebeccachan.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Rebecca Chan Events",
+      "summaryHans": "多伦多豪华婚礼及活动策划。公开婚礼目录将其列入中式婚礼策划名单，并形容风格浪漫典雅。其官网首页没有自称中式专门。",
+      "startingPriceNoteHans": "当日统筹由 $3,000 起；部分及全程按需要报价",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "lovever-weddings-events",
+      "name": "Lovever Weddings & Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Full wedding planning",
+        "Micro and destination weddings"
+      ],
+      "city": "Markham (401 Alden Rd)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "EventSource article: pricing starts at $1,280.",
+      "startingPriceNoteZh": "起步價 $1,280",
+      "highlights": [],
+      "summaryEn": "Markham wedding planner for full, destination and micro weddings, operating since 2013 according to EventSource. Included in EventSource's Chinese wedding planner list.",
+      "summaryZh": "萬錦婚禮統籌，提供全程、海外及輕婚禮策劃。公開資料指其自 2013 年營運，並列入中式婚禮策劃名單。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.lovever.ca/",
+      "instagram": "@loveverweddings",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.lovever.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Lovever Weddings & Events",
+      "summaryHans": "万锦婚礼统筹，提供全程、海外及轻婚礼策划。公开资料指其自 2013 年营运，并列入中式婚礼策划名单。",
+      "startingPriceNoteHans": "起步价 $1,280",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "fleur-weddings",
+      "name": "Fleur Weddings",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Wedding planning and design"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Investments page lists full planning at $7,800 + taxes.",
+      "startingPriceNoteZh": "全程策劃 $7,800，另加稅項",
+      "highlights": [],
+      "summaryEn": "Toronto wedding planning and design company. The site says it blends Western aesthetics with Eastern traditions, and offers WeChat contact.",
+      "summaryZh": "多倫多婚禮策劃及設計公司。網站表示融合西方美學與東方傳統，並提供微信聯絡。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.fleurweddings.ca/",
+      "instagram": "@fleurweddingstoronto",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.fleurweddings.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Fleur Weddings",
+      "summaryHans": "多伦多婚礼策划及设计公司。网站表示融合西方美学与东方传统，并提供微信联络。",
+      "startingPriceNoteHans": "全程策划 $7,800，另加税项",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "wu-la-la-weddings",
+      "name": "Wu La La Weddings & Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Wedding planning",
+        "Month-of coordination"
+      ],
+      "city": "Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Markham wedding planner and month-of coordinator. Chinese-wedding specialization is not stated on the pages checked.",
+      "summaryZh": "萬錦婚禮統籌及婚禮前一個月統籌。已查閱的頁面沒有說明專門處理中式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://wulalaweddings.com/",
+      "instagram": "@wulalaweddings",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://wulalaweddings.com/about/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Wu La La Weddings & Events",
+      "summaryHans": "万锦婚礼统筹及婚礼前一个月统筹。已查阅的页面没有说明专门处理中式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "too-perfect-events",
+      "name": "Too Perfect Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Wedding planning",
+        "Day-of coordination"
+      ],
+      "city": "North York (1230 Sheppard Ave W)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "North York wedding planner and day-of coordinator, described on its site as a luxury planner. A Mandarin-speaking planning mention appears in a third-party guide, not confirmed on the homepage.",
+      "summaryZh": "北約克婚禮統籌及當日統籌，網站形容為豪華婚禮策劃。第三方指南提及普通話策劃服務，首頁未確認。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.tooperfectevents.com/",
+      "instagram": "@tooperfectevents",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.tooperfectevents.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Too Perfect Events",
+      "summaryHans": "北约克婚礼统筹及当日统筹，网站形容为豪华婚礼策划。第三方指南提及普通话策划服务，首页未确认。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "wonder-chic-events",
+      "name": "Wonder Chic Events",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Boutique wedding planning"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "EventSource article: custom pricing, from $3,200 for smaller guest counts.",
+      "startingPriceNoteZh": "按需要報價，較少賓客由 $3,200 起",
+      "highlights": [],
+      "summaryEn": "Boutique GTA event planner. EventSource includes it among Chinese wedding planners; the planner's own site does not state a Chinese specialty.",
+      "summaryZh": "大多倫多精品活動策劃。公開婚禮名錄將其列入中式婚禮策劃名單；其網站沒有自稱中式專門。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://wonderchicevents.com/",
+      "instagram": "@wonderchicevents",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://wonderchicevents.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Wonder Chic Events",
+      "summaryHans": "大多伦多精品活动策划。公开婚礼目录将其列入中式婚礼策划名单；其网站没有自称中式专门。",
+      "startingPriceNoteHans": "按需要报价，较少宾客由 $3,200 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "luminous-weddings",
+      "name": "Luminous Weddings",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Chinese wedding photography",
+        "Albums"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Wedding photographer with a Chinese weddings page covering traditional rituals, banquets and the tea ceremony, plus albums.",
+      "summaryZh": "婚禮攝影師，設有中式婚禮頁面，拍攝傳統儀式、婚宴及敬茶，並提供相簿。",
+      "styleTags": [
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統婚宴"
+      ],
+      "website": "https://luminousweddings.ca/chinese-weddings",
+      "instagram": "@luminous_weddings",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://luminousweddings.ca/chinese-weddings",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Luminous Weddings",
+      "summaryHans": "婚礼摄影师，设有中式婚礼页面，拍摄传统仪式、婚宴及敬茶，并提供相簿。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "focus-photography",
+      "name": "Focus Photography",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Cultural wedding photography",
+        "Tea ceremony coverage"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Cultural wedding photographer. The site says the team has photographed Chinese weddings and tea ceremonies, and describes its look as bright and airy, with richer tones when the light calls for it.",
+      "summaryZh": "多元文化婚禮攝影師。網站表示曾拍攝中式婚禮及敬茶，並形容風格明亮通透，亦可按光線拍出較濃郁的色調。",
+      "styleTags": [
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統婚宴"
+      ],
+      "website": "https://www.focusphotography.ca/cultural-wedding-photography-toronto",
+      "instagram": "@focuswedding",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.focusphotography.ca/cultural-wedding-photography-toronto",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Focus Photography",
+      "summaryHans": "多元文化婚礼摄影师。网站表示曾拍摄中式婚礼及敬茶，并形容风格明亮通透，亦可按光线拍出较浓郁的色调。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ilo-studio",
+      "name": "ILO Studio",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Super 8 film",
+        "Tea ceremony coverage"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto wedding photographer offering Super 8 film. An April 2026 blog post covers a Chinese tea ceremony and forest wedding.",
+      "summaryZh": "多倫多婚禮攝影師，提供八米厘菲林拍攝。2026 年 4 月網誌記錄一場中式敬茶及森林婚禮。",
+      "styleTags": [
+        "Cinematic Film",
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "電影感影片",
+        "傳統婚宴"
+      ],
+      "website": "https://www.ilostudio.ca/",
+      "instagram": "@ilostudiocanada",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.ilostudio.ca/blog/razi-estate-tea-ceremony-twilight-wedding-toronto/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "ILO Studio",
+      "summaryHans": "多伦多婚礼摄影师，提供八米厘胶片拍摄。2026 年 4 月网志记录一场中式敬茶及森林婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "电影感影片",
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "christopher-luk-photography",
+      "name": "Christopher Luk Photography",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Chinese tea ceremony"
+      ],
+      "city": "Toronto / Markham",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto wedding photographer who describes a hands-on documentary style. Has a Chinese tea ceremony photography page and published Markham Chinese church wedding coverage.",
+      "summaryZh": "多倫多婚禮攝影師，形容自己的風格為貼身紀實。設有中式敬茶攝影頁面，並公開萬錦中文教會婚禮作品。",
+      "styleTags": [
+        "Editorial / Documentary",
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "雜誌感／紀實",
+        "傳統婚宴"
+      ],
+      "website": "https://chrisluk.com/",
+      "instagram": "@chrislukphoto",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://chrisluk.com/chinese-tea-ceremony-toronto-wedding-photographer/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Christopher Luk Photography",
+      "summaryHans": "多伦多婚礼摄影师，形容自己的风格为贴身纪实。设有中式敬茶摄影页面，并公开万锦中文教会婚礼作品。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "杂志感／纪实",
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "sde-weddings",
+      "name": "SDE Weddings",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding videography",
+        "Photo booth"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto wedding videographer, booking 2026, with a cinematic, candid style. The site features a Chinese wedding filmed at Casa Loma.",
+      "summaryZh": "多倫多婚禮影片，正接受 2026 年預約，風格電影感兼自然。網站展示於卡薩羅馬拍攝的中式婚禮。",
+      "styleTags": [
+        "Cinematic Film",
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "電影感影片",
+        "傳統婚宴"
+      ],
+      "website": "https://sdeweddings.com/",
+      "instagram": "@sdeweddings",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://sdeweddings.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "SDE Weddings",
+      "summaryHans": "多伦多婚礼摄录，正接受 2026 年预约，风格电影感兼自然。网站展示于卡萨罗马拍摄的中式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "电影感影片",
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "tara-weddings",
+      "name": "Tara Weddings",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding videography",
+        "Wedding photography"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto wedding videographer making cinematic, documentary-style films. The studio also covers photography.",
+      "summaryZh": "多倫多婚禮影片，製作電影感、紀實風格影片，亦提供攝影。",
+      "styleTags": [
+        "Cinematic Film",
+        "Editorial / Documentary"
+      ],
+      "styleTagsZh": [
+        "電影感影片",
+        "雜誌感／紀實"
+      ],
+      "website": "https://taraweddings.ca/videography/toronto/",
+      "instagram": "@taraweddings",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://taraweddings.ca/videography/toronto/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Tara Weddings",
+      "summaryHans": "多伦多婚礼摄录，制作电影感、纪实风格影片，亦提供摄影。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "电影感影片",
+        "杂志感／纪实"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "decors4u-rental",
+      "name": "Decors4U",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Decor rentals",
+        "Chinese tea ceremony decor",
+        "Backdrops"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Wedding decor rental studio offering backdrops, flower walls and a Chinese tea ceremony backdrop and decor service.",
+      "summaryZh": "婚禮佈置租借工作室，提供背景板、花牆，以及中式敬茶背景及佈置服務。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://decors4urental.com/",
+      "instagram": "@decors.4u",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://decors4urental.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Decors4U",
+      "summaryHans": "婚礼布置租借工作室，提供背景板、花墙，以及中式敬茶背景及布置服务。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "secrets-floral-collection",
+      "name": "Secrets Floral Collection",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Wedding florals",
+        "Event decor"
+      ],
+      "city": "Markham / Toronto",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto-area floral studio serving weddings for more than 15 years. A Chinese-wedding specialty is not stated.",
+      "summaryZh": "大多倫多花藝工作室，服務婚禮超過 15 年。沒有說明專門處理中式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://secretsfloral.com/",
+      "instagram": "@secretsfloral",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://secretsfloral.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Secrets Floral Collection",
+      "summaryHans": "大多伦多花艺工作室，服务婚礼超过 15 年。没有说明专门处理中式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ethereal-creators",
+      "name": "Ethereal Creators",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Luxury wedding design",
+        "Florals",
+        "Stages and backdrops"
+      ],
+      "city": "Mississauga (215 Meyerside Dr)",
+      "languages": [],
+      "estimatedBudgetTier": "$$$",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Luxury event and floral design studio in Mississauga for weddings, including stages and backdrops. Cultural wedding work mentioned publicly is mainly South Asian, so Chinese specialization is not claimed.",
+      "summaryZh": "密西沙加豪華活動及花藝設計工作室，提供婚禮舞台及背景佈置。公開提及的文化婚禮主要為南亞婚禮，因此不標示為中式專門。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.etherealcreators.com/",
+      "instagram": "@etherealcreators",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.etherealcreators.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Ethereal Creators",
+      "summaryHans": "密西沙加豪华活动及花艺设计工作室，提供婚礼舞台及背景布置。公开提及的文化婚礼主要为南亚婚礼，因此不标示为中式专门。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "weddingdecor-ca",
+      "name": "WeddingDecor.ca",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Wedding decor",
+        "Multicultural decor"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto and GTA wedding decor company since 2000, offering luxury, multicultural and budget-friendly decor. Chinese banquet decor is not specifically confirmed.",
+      "summaryZh": "多倫多及大多倫多婚禮佈置公司，自 2000 年起提供豪華、多元文化及較經濟的佈置。未特別確認中式婚宴佈置。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://weddingdecor.ca/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://weddingdecor.ca/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "WeddingDecor.ca",
+      "summaryHans": "多伦多及大多伦多婚礼布置公司，自 2000 年起提供豪华、多元文化及较经济的布置。未特别确认中式婚宴布置。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "quince-flowers",
+      "name": "Quince Flowers",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Wedding flowers",
+        "Bridal florals"
+      ],
+      "city": "Toronto",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Toronto florist with wedding and bridal flower services. A Chinese-wedding specialty is not stated on the homepage.",
+      "summaryZh": "多倫多花店，提供婚禮及新娘花藝。首頁沒有說明專門處理中式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://quinceflowers.com/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://quinceflowers.com/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Quince Flowers",
+      "summaryHans": "多伦多花店，提供婚礼及新娘花艺。首页没有说明专门处理中式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "lumos-flowers",
+      "name": "Lumos Flowers",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Wedding flowers",
+        "Arch rental"
+      ],
+      "city": "Markham and North York",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Directory checked 1 Dec 2026: selected fresh centrepieces from $188; chair flower design $29.",
+      "startingPriceNoteZh": "部分鮮花枱花由 $188 起；椅花設計 $29",
+      "highlights": [],
+      "summaryEn": "Markham and North York florist with wedding flowers, bouquets and arch rental. A Chinese-wedding specialty is not stated.",
+      "summaryZh": "萬錦及北約克花店，提供婚禮花藝、花球及拱門租借。沒有說明專門處理中式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.lumosflowers.ca/wedding",
+      "instagram": "@lumosflowers",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=lumosflowers",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Lumos Flowers",
+      "summaryHans": "万锦及北约克花店，提供婚礼花艺、花球及拱门租借。没有说明专门处理中式婚礼。",
+      "startingPriceNoteHans": "部分鲜花枱花由 $188 起；椅花设计 $29",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "unfazed-floral",
+      "name": "Unfazed Floral",
+      "category": "Florals & Venue Decor (花藝 / 場地佈置)",
+      "subcategories": [
+        "Wedding floral design",
+        "Event florals"
+      ],
+      "city": "North Markham, serving GTA",
+      "languages": [],
+      "estimatedBudgetTier": "$$$",
+      "startingPriceNote": "Directory checked 2 Dec 2026: full-service florals from $5,000; à la carte from $500.",
+      "startingPriceNoteZh": "全套花藝由 $5,000 起；單項由 $500 起",
+      "highlights": [],
+      "summaryEn": "North Markham wedding floral studio offering full-service design or à la carte flowers. A Chinese-wedding specialty is not stated.",
+      "summaryZh": "北萬錦婚禮花藝工作室，提供全套設計或單項花藝。沒有說明專門處理中式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://unfazedfloral.com/",
+      "instagram": "@unfazedfloral",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bestforbride.com/association/vendors/?vendor=unfazed-floral",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Unfazed Floral",
+      "summaryHans": "北万锦婚礼花艺工作室，提供全套设计或单项花艺。没有说明专门处理中式婚礼。",
+      "startingPriceNoteHans": "全套花艺由 $5,000 起；单项由 $500 起",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "cloth-house-88",
+      "name": "Cloth House 88",
+      "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+      "subcategories": [
+        "Kwa sale and rental 裙褂",
+        "Chinese wedding attire",
+        "Wedding supplies and decor",
+        "過大禮 & Chinese Wedding Essentials (過大禮 / 喜帖 / 傳統禮品)"
+      ],
+      "city": "Markham (Pacific Mall 2/F M19-M20, M11)",
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Pacific Mall shop for Chinese wedding clothing for men and women. The wedding-dress page says kwa is available to buy or rent, and a supplies page offers Chinese wedding decor and wedding items.",
+      "summaryZh": "太古廣場中式婚慶服裝店，提供男女中式婚禮服裝。裙褂頁列明另設出售及租借裙褂服務，婚禮用品頁提供中式婚禮佈置及用品。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://clothhouse88.com/wedding-dress",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://clothhouse88.com/wedding-dress",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Cloth House 88",
+      "summaryHans": "太古广场中式婚庆服装店，提供男女中式婚礼服装。裙褂页列明另设出售及租借裙褂服务，婚礼用品页提供中式婚礼布置及用品。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "siruplum-studio",
+      "name": "Siruplum Studio",
+      "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+      "subcategories": [
+        "Hanfu sale and rental",
+        "Chinese mini wedding package",
+        "Chinese wedding decor"
+      ],
+      "city": "North York (3818 Victoria Park Ave)",
+      "languages": [
+        "Chinese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Chinese mini wedding and signing ceremony package listed at $3,880, including traditional Chinese wedding decor, bridal and groom Hanfu, and an on-site officiant.",
+      "startingPriceNoteZh": "中式輕婚禮及簽署儀式套餐 $3,880，包括傳統中式婚禮佈置、新娘及新郎漢服，以及現場證婚人",
+      "highlights": [],
+      "summaryEn": "North York studio for Hanfu, including wedding garments for sale or rent, and bespoke Chinese weddings. It is a Hanfu and traditional Chinese attire studio, not confirmed as a kwa shop. Mini wedding package listed at $3,880.",
+      "summaryZh": "北約克漢服工作室，提供包括婚禮服飾在內的漢服出售及租借，並籌辦中式婚禮。屬漢服及傳統中式服飾，未確認為裙褂專門店。小型中式婚禮套餐列價 $3,880。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.siruplum.com/",
+      "instagram": "@siruplum_teashop",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.siruplum.com/mini-wedding-signing-ceremony",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Siruplum Studio",
+      "summaryHans": "北约克汉服工作室，提供包括婚礼服饰在内的汉服出售及租借，并筹办中式婚礼。属汉服及传统中式服饰，未确认为裙褂专门店。小型中式婚礼套餐列价 $3,880。",
+      "startingPriceNoteHans": "中式轻婚礼及签署仪式套餐 $3,880，包括传统中式婚礼布置、新娘及新郎汉服，以及现场证婚人",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "stephita-chinese-invitations",
+      "name": "Stephita Inc. Chinese Wedding Invitations",
+      "category": "過大禮 & Chinese Wedding Essentials (過大禮 / 喜帖 / 傳統禮品)",
+      "subcategories": [
+        "Chinese wedding invitations 中式喜帖",
+        "Tea ceremony inserts"
+      ],
+      "city": "Markham (391 Steelcase Road West, Unit 23)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [],
+      "summaryEn": "Markham invitation studio with a Chinese wedding invitation gallery. Tea ceremony details can be added as an insert or printed on the main card.",
+      "summaryZh": "萬錦喜帖工作室，設有中式喜帖作品集。敬茶資料可另加附卡，或印在主卡上。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.stephita.com/chinese-wedding-invitations.php",
+      "instagram": "@stephita.invitations",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.stephita.com/chinese-wedding-invitations.php",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Stephita Inc. Chinese Wedding Invitations",
+      "summaryHans": "万锦喜帖工作室，设有中式喜帖作品集。敬茶资料可另加附卡，或印在主卡上。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "pop-up-chapel-co",
+      "name": "The Pop-Up Chapel Co.",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Micro / simple wedding package",
+        "All-inclusive elopement"
+      ],
+      "city": "Toronto venues (also lists Caledon and other cities)",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "The Mini from $2,999 + tax (up to 20 guests). The Classic from $5,999 + tax. Prices are before tax.",
+      "startingPriceNoteZh": "迷你套餐稅前由 $2,999 起（最多 20 位）；經典套餐稅前由 $5,999 起",
+      "highlights": [],
+      "summaryEn": "Pop-up micro wedding packages in Toronto venues such as Steam Whistle Brewery and The Drake Hotel. The Mini package, from $2,999 before tax, includes coordination, venue, decor, a legal officiant, live ceremony music, a photographer and a toast. Not a Chinese-wedding specialist.",
+      "summaryZh": "在多倫多場地舉行的輕婚禮套餐，例如蒸汽哨子啤酒廠及德雷克酒店。迷你套餐稅前 $2,999 起，包括統籌、場地、佈置、合法證婚人、現場儀式音樂、攝影師及祝酒。並非中式婚禮專門。",
+      "styleTags": [
+        "Dim Sum / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "點心／輕婚禮"
+      ],
+      "website": "https://www.popupchapel.ca/packages",
+      "instagram": "@popupchapel.ca",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.popupchapel.ca/packages",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "The Pop-Up Chapel Co.",
+      "summaryHans": "在多伦多场地举行的轻婚礼套餐，例如蒸汽哨子啤酒厂及德雷克酒店。迷你套餐税前 $2,999 起，包括统筹、场地、布置、合法证婚人、现场仪式音乐、摄影师及祝酒。并非中式婚礼专门。",
+      "startingPriceNoteHans": "迷你套餐税前由 $2,999 起（最多 20 位）；经典套餐税前由 $5,999 起",
+      "styleTagsHans": [
+        "点心／轻婚礼"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "espace-studio-richmond-hill",
+      "name": "Espace Studio",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Micro / simple wedding package",
+        "Tea ceremony",
+        "Micro wedding venue"
+      ],
+      "city": "Richmond Hill (1550 16th Ave)",
+      "languages": [
+        "English",
+        "Chinese"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Its 25 Feb 2026 article lists micro packages at $2,999 (up to 20 guests), $3,999 (up to 32) and $4,999 (up to 45). Homepage says ceremony packages start at $599.",
+      "startingPriceNoteZh": "2026 年 2 月文章列明小型套餐 $2,999（最多 20 位）、$3,999（最多 32 位）及 $4,999（最多 45 位）。主頁指儀式套餐由 $599 起",
+      "highlights": [],
+      "summaryEn": "Richmond Hill studio venue for micro weddings and tea ceremonies, with a Chinese language option. Its February 2026 article lists all-inclusive micro packages from $2,999 to $4,999, including officiant, photography, hair and makeup, florals and a coordinator.",
+      "summaryZh": "列治文山輕婚禮及敬茶場地，設有中文選項。其 2026 年 2 月文章列出全包輕婚禮套餐 $2,999 至 $4,999，包括證婚人、攝影、化妝髮型、花藝及統籌。",
+      "styleTags": [
+        "Dim Sum / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "點心／輕婚禮"
+      ],
+      "website": "https://www.espacestudio.ca/",
+      "instagram": "@espacestudio.toronto",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.espacestudio.ca/micro-wedding-vs-traditional-wedding-cost-gta/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Espace Studio",
+      "summaryHans": "列治文山轻婚礼及敬茶场地，设有中文选项。其 2026 年 2 月文章列出全包轻婚礼套餐 $2,999 至 $4,999，包括证婚人、摄影、跟妆、花艺及统筹。",
+      "startingPriceNoteHans": "2026 年 2 月文章列明小型套餐 $2,999（最多 20 位）、$3,999（最多 32 位）及 $4,999（最多 45 位）。主页指仪式套餐由 $599 起",
+      "styleTagsHans": [
+        "点心／轻婚礼"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "bellamy-loft",
+      "name": "Bellamy Loft",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Micro / simple wedding package",
+        "Chinese tea ceremony venue",
+        "All-inclusive packages"
+      ],
+      "city": "North York",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Micro wedding and all-inclusive packages are offered; price is by quote.",
+      "startingPriceNoteZh": "提供輕婚禮及全包套餐；價錢按報價",
+      "highlights": [],
+      "summaryEn": "North York venue with a Chinese wedding page offering ceremony, Chinese tea wedding ceremony, micro wedding and all-inclusive packages, for up to 100 seated guests. Package prices are not published.",
+      "summaryZh": "北約克場地，設有中式婚禮頁面，提供儀式、中式敬茶、輕婚禮及全包套餐，最多約 100 位坐席賓客。套餐價錢未公開，需報價。",
+      "styleTags": [
+        "Dim Sum / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "點心／輕婚禮"
+      ],
+      "website": "https://www.bellamyloft.com/chinese-wedding-venue/",
+      "instagram": "@bellamyloft",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.bellamyloft.com/chinese-wedding-venue/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Bellamy Loft",
+      "summaryHans": "北约克场地，设有中式婚礼页面，提供仪式、中式敬茶、轻婚礼及全包套餐，最多约 100 位坐席宾客。套餐价格未公开，需报价。",
+      "startingPriceNoteHans": "提供轻婚礼及全包套餐；价格按报价",
+      "styleTagsHans": [
+        "点心／轻婚礼"
+      ],
+      "petPolicy": "ask",
+      "petNoteEn": "Pet rules depend on the event. Ask the venue before you plan to bring a dog.",
+      "petNoteZh": "寵物安排視乎活動而定。計劃帶狗出席前，請先向場地確認。",
+      "petNoteHans": "宠物安排取决于具体活动。计划带狗出席前，请先向场地确认。"
+    },
+    {
+      "id": "monit-toronto-makeup-artist",
+      "name": "Monit – Toronto Makeup Artist (多倫多香港人化妝師)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Asian bridal makeup"
+      ],
+      "city": "North York, Toronto",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "@monitchiwa",
+        "Home-visit bridal trials"
+      ],
+      "summaryEn": "Hong Kong bridal makeup artist in North York offering home-visit trials. Posted Hong Kong travel from December to March, so confirm winter dates directly. Style: Asian bridal and qipao.",
+      "summaryZh": "北約克香港新娘化妝師，提供上門試妝。曾公布十二月至三月回港，冬天檔期請直接確認。造型：亞裔新娘妝及裙褂。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "website": "https://www.threads.com/@monitchiwa",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.threads.com/@monitchiwa",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Monit – Toronto Makeup Artist 多伦多香港人化妆师",
+      "summaryHans": "北约克香港新娘跟妆师，提供上门试妆。曾公布十二月至三月回港，冬天档期请直接确认。造型：亚裔新娘妆及裙褂。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "mandy-li-makeup",
+      "name": "Mandy Li Makeup (多倫多香港化妝師)",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Asian bridal makeup"
+      ],
+      "city": "Toronto / Hong Kong",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "@mandyli_makeup",
+        "26 years of bridal makeup"
+      ],
+      "summaryEn": "Hong Kong bridal makeup artist with 26 years of experience and a Hong Kong bridal makeup award. Shoots Hong Kong-style weddings in Toronto.",
+      "summaryZh": "香港新娘化妝師，有 26 年經驗，並曾獲香港新娘化妝獎項。在多倫多拍攝港式婚禮。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.threads.com/@mandyli_makeup",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.threads.com/@mandyli_makeup",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Mandy Li Makeup 多伦多香港化妆师",
+      "summaryHans": "香港新娘跟妆师，有 26 年经验，并曾获香港新娘化妆奖项。在多伦多拍摄港式婚礼。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ming-yung-photo",
+      "name": "Ming Yung Photo",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Chinese / Asian wedding photography"
+      ],
+      "city": "Toronto / Hong Kong",
+      "languages": [
+        "Cantonese",
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "@mingyungphoto",
+        "Tea ceremony coverage"
+      ],
+      "summaryEn": "Photographs GTA weddings and Chinese tea ceremonies, including work at Angus Glen, Deer Creek, and Tyndale. Serves couples in Toronto and Hong Kong.",
+      "summaryZh": "拍攝大多倫多婚禮和中式敬茶，作品包括安格斯格林、鹿溪和泰恩代爾。服務多倫多及香港新人。",
+      "styleTags": [
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "傳統婚宴"
+      ],
+      "website": "https://mingyungphoto.com/mingyung",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://mingyungphoto.com/mingyung",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "Ming Yung Photo",
+      "summaryHans": "拍摄大多伦多婚礼和中式敬茶，作品包括安格斯格林、鹿溪和泰恩代尔。服务多伦多及香港新人。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [
+        "传统婚宴"
+      ],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "dearwife-floral-cake",
+      "name": "DearWife | Floral Cake",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Custom wedding cakes",
+        "Wedding cakes"
+      ],
+      "city": "Markham / GTA",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "highlights": [
+        "@dearwife.bakery",
+        "GTA delivery and setup"
+      ],
+      "summaryEn": "Custom floral wedding cakes with delivery and setup across the GTA.",
+      "summaryZh": "訂製花藝結婚蛋糕，提供大多倫多送貨及佈置。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "website": "https://www.threads.com/@dearwife.bakery",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.threads.com/@dearwife.bakery",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "nameHans": "DearWife | Floral Cake",
+      "summaryHans": "订制花艺结婚蛋糕，提供大多伦多送货及布置。",
+      "startingPriceNoteHans": "",
+      "styleTagsHans": [],
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "joyce-officiant-mc",
+      "name": "Joyce (安省婚禮證婚人 宴會司儀 Joyce)",
+      "category": "Dai Kam Jie & Tea Ceremony (大妗姐 / 敬茶)",
+      "subcategories": [
+        "Bilingual MCs / Emcees (廣東話司儀/主持)",
+        "Officiants (證婚人)"
+      ],
+      "city": "Toronto / Markham / GTA",
+      "languages": [
+        "Cantonese",
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Dai Kam Jie, Cantonese MC, and officiant",
+        "RedNote ID: Joyce1838"
+      ],
+      "summaryEn": "Toronto, Markham, and GTA Dai Kam Jie, banquet MC, and officiant. Works in Cantonese, Mandarin, and English. RedNote ID: Joyce1838.",
+      "summaryZh": "多倫多、萬錦及大多倫多大妗姐、宴會司儀兼證婚人，可用廣東話、普通話及英語。小紅書帳號：Joyce1838。",
+      "summaryHans": "多伦多、万锦及大多伦多大妗姐、宴会主持人兼证婚人，可用粤语、普通话及英语。小红书账号：Joyce1838。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Joyce (安省婚礼证婚人 宴会主持人 Joyce)",
+      "website": "https://www.rednote.com/user/profile/605156b50000000001000dc2?xsec_token=ABCCvMLeGd1ZB8ct5aMxWVt2zgGj9U2XFMQ-CdS-Ey0cM=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/605156b50000000001000dc2?xsec_token=ABCCvMLeGd1ZB8ct5aMxWVt2zgGj9U2XFMQ-CdS-Ey0cM=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "kit-officiant",
+      "name": "Kit (安省註冊證婚人)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Wedding officiant"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Ontario registered officiant",
+        "RedNote ID: 2154219821"
+      ],
+      "summaryEn": "Toronto and GTA wedding officiant. Works in Cantonese and English. RedNote ID: 2154219821.",
+      "summaryZh": "多倫多及大多倫多婚禮證婚人，可用廣東話及英語。小紅書帳號：2154219821。",
+      "summaryHans": "多伦多及大多伦多婚礼证婚人，可用粤语及英语。小红书账号：2154219821。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Kit (安省注册证婚人)",
+      "website": "https://www.rednote.com/user/profile/61e475640000000010004aec?xsec_token=ABfw1BNQb2ZGVmvH472OEuZK841Tx9NVbCJ1L-Kkoqw6A=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/61e475640000000010004aec?xsec_token=ABfw1BNQb2ZGVmvH472OEuZK841Tx9NVbCJ1L-Kkoqw6A=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "beauty-forever-bridal",
+      "name": "Beauty Forever bridal",
+      "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+      "subcategories": [
+        "Chinese wedding attire",
+        "Kwa sale and rental 裙褂"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Qipao, kwa, and bridal attire",
+        "RedNote ID: 739758920_v"
+      ],
+      "summaryEn": "Toronto and GTA qipao, kwa, and bridal attire. Works in Cantonese, Mandarin, and English. RedNote ID: 739758920_v.",
+      "summaryZh": "多倫多及大多倫多旗袍、裙褂及新娘禮服，可用廣東話、普通話及英語。小紅書帳號：739758920_v。",
+      "summaryHans": "多伦多及大多伦多旗袍、裙褂及新娘礼服，可用粤语、普通话及英语。小红书账号：739758920_v。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Beauty Forever bridal",
+      "website": "https://www.rednote.com/user/profile/5dd05e3d000000000100b64a?xsec_token=ABGcDk7BZUFsJHiip3vVhIMHl_jSr2Vd-x_PcdQcJPKlw=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5dd05e3d000000000100b64a?xsec_token=ABGcDk7BZUFsJHiip3vVhIMHl_jSr2Vd-x_PcdQcJPKlw=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "luvimo-dress-rental",
+      "name": "LUVIMO Dress Rental",
+      "category": "Qipao, Kwa & Bridal Attire (裙褂 / 婚紗禮服)",
+      "subcategories": [
+        "Chinese wedding attire"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Cantonese",
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "A previously published his-and-hers Chinese attire promotion listed $388 CAD. Confirm the current price.",
+      "startingPriceNoteZh": "先前公開的中式情侶禮服優惠列明 $388 加元。請確認現價。",
+      "startingPriceNoteHans": "先前公开的中式情侣礼服优惠列明 $388 加元。请确认现价。",
+      "highlights": [
+        "Qipao, kwa, and bridal attire rental",
+        "RedNote ID: LVMC03"
+      ],
+      "summaryEn": "Toronto and GTA dress rental for qipao, kwa, and bridal attire. A previously published his-and-hers Chinese attire promotion listed $388 CAD; confirm the current price. RedNote ID: LVMC03.",
+      "summaryZh": "多倫多及大多倫多旗袍、裙褂及新娘禮服租借。先前公開的中式情侶禮服優惠列明 $388 加元，請確認現價。小紅書帳號：LVMC03。",
+      "summaryHans": "多伦多及大多伦多旗袍、裙褂及新娘礼服租借。先前公开的中式情侣礼服优惠列明 $388 加元，请确认现价。小红书账号：LVMC03。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "LUVIMO Dress Rental",
+      "website": "https://www.rednote.com/user/profile/633f6db0000000001802db02?xsec_token=AB5dGHsYuk8FrwAJPvrHVU9uUFo_33XWmzeu5fFNWKBFg=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/633f6db0000000001802db02?xsec_token=AB5dGHsYuk8FrwAJPvrHVU9uUFo_33XWmzeu5fFNWKBFg=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "stephen-officiant",
+      "name": "Stephen (安省註冊證婚人)",
+      "category": "Officiants (證婚人)",
+      "subcategories": [
+        "Wedding officiant"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "English",
+        "Cantonese",
+        "Mandarin"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Ontario registered officiant",
+        "Email: steveofficiant@gmail.com",
+        "RedNote ID: steveofficiant"
+      ],
+      "summaryEn": "Toronto and GTA wedding officiant. Works in English, Cantonese, and Mandarin. Email: steveofficiant@gmail.com. RedNote ID: steveofficiant.",
+      "summaryZh": "多倫多及大多倫多婚禮證婚人，可用英語、廣東話及普通話。電郵：steveofficiant@gmail.com。小紅書帳號：steveofficiant。",
+      "summaryHans": "多伦多及大多伦多婚礼证婚人，可用英语、粤语及普通话。邮箱：steveofficiant@gmail.com。小红书账号：steveofficiant。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Stephen (安省注册证婚人)",
+      "website": "https://www.rednote.com/user/profile/69e8edd60000000026002071?xsec_token=ABrP-iiLt48HayCApBkcRkvuavgxdejNwpyK5eI4zK98I=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/69e8edd60000000026002071?xsec_token=ABrP-iiLt48HayCApBkcRkvuavgxdejNwpyK5eI4zK98I=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "by-two-ever",
+      "name": "By Two, Ever (多倫多婚策統籌管家)",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Micro / simple wedding package",
+        "Wedding planning"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Simple and micro-wedding packages",
+        "RedNote ID: bytwoever"
+      ],
+      "summaryEn": "Toronto and GTA planner for simple and micro-wedding packages. Works in Mandarin and English. RedNote ID: bytwoever.",
+      "summaryZh": "多倫多及大多倫多輕婚禮及簡約婚禮統籌，可用普通話及英語。小紅書帳號：bytwoever。",
+      "summaryHans": "多伦多及大多伦多轻婚礼及简约婚礼统筹，可用普通话及英语。小红书账号：bytwoever。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "By Two, Ever (多伦多婚策统筹管家)",
+      "website": "https://www.rednote.com/user/profile/64319a1f000000000d01b42c?xsec_token=ABhlyzCf2TX3O57p049rsLxCm5CUdpnOkIgGLB6HRuhEM=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/64319a1f000000000d01b42c?xsec_token=ABhlyzCf2TX3O57p049rsLxCm5CUdpnOkIgGLB6HRuhEM=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "simpleone-love",
+      "name": "SimpleOne.Love (簡單愛婚禮)",
+      "category": "Wedding Planners & Coordinators (婚禮統籌)",
+      "subcategories": [
+        "Micro / simple wedding package",
+        "Micro wedding venue"
+      ],
+      "city": "Markham / Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Simple and micro-wedding packages",
+        "Markham wedding chapel",
+        "RedNote ID: 95881110686"
+      ],
+      "summaryEn": "Markham, Toronto, and GTA simple and micro-wedding packages, including a Markham wedding chapel. Works in Mandarin and English. RedNote ID: 95881110686.",
+      "summaryZh": "萬錦、多倫多及大多倫多輕婚禮套餐，包括萬錦婚禮禮堂。可用普通話及英語。小紅書帳號：95881110686。",
+      "summaryHans": "万锦、多伦多及大多伦多轻婚礼套餐，包括万锦婚礼礼堂。可用普通话及英语。小红书账号：95881110686。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "SimpleOne.Love (简单爱婚礼)",
+      "website": "https://www.rednote.com/user/profile/5c679ba4000000001103488b?xsec_token=ABIh7bcRs-YhN3oVIDIjGniwInB34nfIgkyuX0qDkjQ_A=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5c679ba4000000001103488b?xsec_token=ABIh7bcRs-YhN3oVIDIjGniwInB34nfIgkyuX0qDkjQ_A=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "hannah-photography",
+      "name": "Hannah (攝影師Hannah)",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Micro / simple wedding package"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Photography and micro-wedding packages",
+        "Instagram: @hannahaaha",
+        "RedNote ID: hannah61"
+      ],
+      "summaryEn": "Toronto and GTA photographer for photography and micro-wedding packages. Works in Mandarin and English. Instagram @hannahaaha. RedNote ID: hannah61.",
+      "summaryZh": "多倫多及大多倫多攝影師，提供攝影及輕婚禮套餐。可用普通話及英語。Instagram：@hannahaaha。小紅書帳號：hannah61。",
+      "summaryHans": "多伦多及大多伦多摄影师，提供摄影及轻婚礼套餐。可用普通话及英语。Instagram：@hannahaaha。小红书账号：hannah61。",
+      "styleTags": [
+        "City Hall / Micro-Wedding",
+        "Editorial / Documentary"
+      ],
+      "styleTagsZh": [
+        "市政府／輕婚禮",
+        "雜誌感／紀實"
+      ],
+      "styleTagsHans": [
+        "市政府／轻婚礼",
+        "杂志感／纪实"
+      ],
+      "nameHans": "Hannah (摄影师Hannah)",
+      "website": "https://www.rednote.com/user/profile/5ff3bc3f000000000100b2a9?xsec_token=ABRQ0S6ZKG4Mdm8eghNtcKVfFb5nt5b6poNtSxkGwhkQM=",
+      "instagram": "@hannahaaha",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5ff3bc3f000000000100b2a9?xsec_token=ABRQ0S6ZKG4Mdm8eghNtcKVfFb5nt5b6poNtSxkGwhkQM=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "katherine-perlume-studio",
+      "name": "Katherine / PerLume Studio",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Bridal hair"
+      ],
+      "city": "Oakville / Hamilton / Niagara / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Bridal hair and makeup",
+        "RedNote ID: 95848192512"
+      ],
+      "summaryEn": "Bridal hair and makeup serving Oakville, Hamilton, Niagara, and the GTA. Works in Mandarin and English. RedNote ID: 95848192512.",
+      "summaryZh": "新娘化妝髮型，服務奧克維爾、咸美頓、尼亞加拉及大多倫多。可用普通話及英語。小紅書帳號：95848192512。",
+      "summaryHans": "新娘跟妆发型，服务奥克维尔、哈密尔顿、尼亚加拉及大多伦多。可用普通话及英语。小红书账号：95848192512。",
+      "styleTags": [
+        "Korean/Japanese Natural",
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "韓系／日系自然妝",
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "styleTagsHans": [
+        "韩系／日系自然妆",
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "nameHans": "Katherine / PerLume Studio",
+      "website": "https://www.rednote.com/user/profile/5be783ed7f58480001e85150?xsec_token=ABJvXafhPEvlNiqdRIsvznKiiVbpZvBapkh2t5fddzkbc=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5be783ed7f58480001e85150?xsec_token=ABJvXafhPEvlNiqdRIsvznKiiVbpZvBapkh2t5fddzkbc=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "christy-chi-makeup",
+      "name": "Christy_chi Makeup",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup"
+      ],
+      "city": "North York / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Bridal hair and makeup",
+        "RedNote ID: chichi_makeup"
+      ],
+      "summaryEn": "North York and GTA bridal hair and makeup. Works in Mandarin and English. RedNote ID: chichi_makeup.",
+      "summaryZh": "北約克及大多倫多新娘化妝髮型，可用普通話及英語。小紅書帳號：chichi_makeup。",
+      "summaryHans": "北约克及大多伦多新娘跟妆发型，可用普通话及英语。小红书账号：chichi_makeup。",
+      "styleTags": [
+        "Korean/Japanese Natural",
+        "Asian Bridal / Qipao & Kwa"
+      ],
+      "styleTagsZh": [
+        "韓系／日系自然妝",
+        "中式新娘／旗袍裙褂妝"
+      ],
+      "styleTagsHans": [
+        "韩系／日系自然妆",
+        "中式新娘／旗袍裙褂妆"
+      ],
+      "nameHans": "Christy_chi Makeup",
+      "website": "https://www.rednote.com/user/profile/60445088000000000101dfce?xsec_token=ABbLBLkho9kYUBWAFi_SoVaHavi2wRPaW9CjaeFLQ7vEM=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/60445088000000000101dfce?xsec_token=ABbLBLkho9kYUBWAFi_SoVaHavi2wRPaW9CjaeFLQ7vEM=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "melody-bridal-makeup",
+      "name": "Melody Bridal Makeup",
+      "category": "Bridal Hair & Makeup (新娘化妝)",
+      "subcategories": [
+        "Bridal makeup",
+        "Asian bridal makeup"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Bridal hair and makeup",
+        "More than 10 years of experience",
+        "RedNote ID: melody846549"
+      ],
+      "summaryEn": "Toronto and GTA bridal hair and makeup, with more than 10 years of experience. Works in Mandarin and English. RedNote ID: melody846549.",
+      "summaryZh": "多倫多及大多倫多新娘化妝髮型，超過十年經驗。可用普通話及英語。小紅書帳號：melody846549。",
+      "summaryHans": "多伦多及大多伦多新娘跟妆发型，超过十年经验。可用普通话及英语。小红书账号：melody846549。",
+      "styleTags": [
+        "Asian Bridal / Qipao & Kwa",
+        "Korean/Japanese Natural"
+      ],
+      "styleTagsZh": [
+        "中式新娘／旗袍裙褂妝",
+        "韓系／日系自然妝"
+      ],
+      "styleTagsHans": [
+        "中式新娘／旗袍裙褂妆",
+        "韩系／日系自然妆"
+      ],
+      "nameHans": "Melody Bridal Makeup",
+      "website": "https://www.rednote.com/user/profile/587d893e82ec39695653c235?xsec_token=ABwolM6O_3BqpgYVAmLNqf_Z_dki3YVwvN6s0jO6tWZ_U=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/587d893e82ec39695653c235?xsec_token=ABwolM6O_3BqpgYVAmLNqf_Z_dki3YVwvN6s0jO6tWZ_U=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ichimoo-studio",
+      "name": "ICHIMOO STUDIO (一枝木)",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Wedding videography"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "A 2026 thread referenced about $1,880 CAD. Confirm the current quote.",
+      "startingPriceNoteZh": "2026 年帖文曾提及約 $1,880 加元。請確認最新報價。",
+      "startingPriceNoteHans": "2026 年帖文曾提及约 $1,880 加元。请确认最新报价。",
+      "highlights": [
+        "Photography and videography",
+        "RedNote ID: 49393740683"
+      ],
+      "summaryEn": "Toronto and GTA photography and videography. A 2026 thread referenced a starter figure of about $1,880 CAD; that figure is not treated as a confirmed published price. RedNote ID: 49393740683.",
+      "summaryZh": "多倫多及大多倫多攝影及攝錄。2026 年帖文曾提及起步價約 $1,880 加元；此數字不當成已確認的公開價錢。小紅書帳號：49393740683。",
+      "summaryHans": "多伦多及大多伦多摄影及摄录。2026 年帖文曾提及起步价约 $1,880 加元；此数字不当成已确认的公开价格。小红书账号：49393740683。",
+      "styleTags": [
+        "Cinematic Film",
+        "Traditional Banquet",
+        "City Hall / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "電影感影片",
+        "傳統婚宴",
+        "市政府／輕婚禮"
+      ],
+      "styleTagsHans": [
+        "电影感影片",
+        "传统婚宴",
+        "市政府／轻婚礼"
+      ],
+      "nameHans": "ICHIMOO STUDIO (一枝木)",
+      "website": "https://www.rednote.com/user/profile/65d8c02c0000000005030689?xsec_token=ABX7WurZOQ6OaFRBbzUxPXH41Bsq-swtEWrnUPEo8LLwY=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/65d8c02c0000000005030689?xsec_token=ABX7WurZOQ6OaFRBbzUxPXH41Bsq-swtEWrnUPEo8LLwY=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "will-wang-photography",
+      "name": "Will (多倫多攝影師Will)",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Photography and videography",
+        "RedNote ID: ByWillWang"
+      ],
+      "summaryEn": "Toronto and GTA wedding photographer. Works in Mandarin and English. RedNote ID: ByWillWang.",
+      "summaryZh": "多倫多及大多倫多婚禮攝影師，可用普通話及英語。小紅書帳號：ByWillWang。",
+      "summaryHans": "多伦多及大多伦多婚礼摄影师，可用普通话及英语。小红书账号：ByWillWang。",
+      "styleTags": [
+        "Editorial / Documentary",
+        "City Hall / Micro-Wedding"
+      ],
+      "styleTagsZh": [
+        "雜誌感／紀實",
+        "市政府／輕婚禮"
+      ],
+      "styleTagsHans": [
+        "杂志感／纪实",
+        "市政府／轻婚礼"
+      ],
+      "nameHans": "Will (多伦多摄影师Will)",
+      "website": "https://www.rednote.com/user/profile/5ee4f92a0000000001002a00?xsec_token=AB9g8yy1Dpn4OIV4Vub5KbfT9KgdtQfKbS542Ya5bNf-w=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5ee4f92a0000000001002a00?xsec_token=AB9g8yy1Dpn4OIV4Vub5KbfT9KgdtQfKbS542Ya5bNf-w=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "ng-studio",
+      "name": "NG Studio",
+      "category": "Photography & Videography (婚禮攝影 / 攝錄)",
+      "subcategories": [
+        "Wedding photography",
+        "Wedding videography"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Photography and videography",
+        "RedNote ID: 9334289238"
+      ],
+      "summaryEn": "Toronto and GTA photography and videography. Works in Mandarin and English. Website: https://ngstudio.ca. RedNote ID: 9334289238.",
+      "summaryZh": "多倫多及大多倫多攝影及攝錄，可用普通話及英語。網站：https://ngstudio.ca。小紅書帳號：9334289238。",
+      "summaryHans": "多伦多及大多伦多摄影及摄录，可用普通话及英语。网站：https://ngstudio.ca。小红书账号：9334289238。",
+      "styleTags": [
+        "City Hall / Micro-Wedding",
+        "Traditional Banquet"
+      ],
+      "styleTagsZh": [
+        "市政府／輕婚禮",
+        "傳統婚宴"
+      ],
+      "styleTagsHans": [
+        "市政府／轻婚礼",
+        "传统婚宴"
+      ],
+      "nameHans": "NG Studio",
+      "website": "https://ngstudio.ca",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/650e0cc100000000120041f7?xsec_token=ABRNGINtXyT1gi_9LKRC1BZsmWW740lDNF0AMPSAII__o=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "masion-qing-bakery",
+      "name": "Masion Qing (酥餅夫人 / 夫人的酥餅屋)",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Chinese wedding pastries",
+        "Chinese bakery"
+      ],
+      "city": "Markham / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Chinese wedding bakery and cakes",
+        "RedNote ID: 9611128423"
+      ],
+      "summaryEn": "Markham and GTA Chinese wedding bakery and cakes. Works in Mandarin and English. RedNote ID: 9611128423.",
+      "summaryZh": "萬錦及大多倫多中式嫁喜餅店及蛋糕，可用普通話及英語。小紅書帳號：9611128423。",
+      "summaryHans": "万锦及大多伦多中式喜饼店及蛋糕，可用普通话及英语。小红书账号：9611128423。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Masion Qing (酥饼夫人 / 夫人的酥饼屋)",
+      "website": "https://www.rednote.com/user/profile/645d4854000000000f005029?xsec_token=ABtBkoF47ZywydyCibB3d8BEzHAF-xf0uFInZewI19xt8=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/645d4854000000000f005029?xsec_token=ABtBkoF47ZywydyCibB3d8BEzHAF-xf0uFInZewI19xt8=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "breezybites",
+      "name": "Breezybites",
+      "category": "Cakes & Chinese Wedding Pastries (結婚蛋糕 / 嫁喜禮餅)",
+      "subcategories": [
+        "Chinese wedding pastries",
+        "Cakes"
+      ],
+      "city": "Toronto / GTA",
+      "languages": [
+        "Mandarin",
+        "English"
+      ],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Chinese wedding bakery and cakes",
+        "RedNote ID: breezybites"
+      ],
+      "summaryEn": "Toronto and GTA Chinese wedding bakery and cakes. Works in Mandarin and English. RedNote ID: breezybites.",
+      "summaryZh": "多倫多及大多倫多中式嫁喜餅店及蛋糕，可用普通話及英語。小紅書帳號：breezybites。",
+      "summaryHans": "多伦多及大多伦多中式喜饼店及蛋糕，可用普通话及英语。小红书账号：breezybites。",
+      "styleTags": [],
+      "styleTagsZh": [],
+      "styleTagsHans": [],
+      "nameHans": "Breezybites",
+      "website": "https://www.rednote.com/user/profile/5ee751a8000000000101cb2a?xsec_token=ABH28pbbPHIFPRCkFnS2gnAc0rQVBuzB0tpeNealhRcZg=",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://www.rednote.com/user/profile/5ee751a8000000000101cb2a?xsec_token=ABH28pbbPHIFPRCkFnS2gnAc0rQVBuzB0tpeNealhRcZg=",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": null,
+      "petNoteEn": "",
+      "petNoteZh": "",
+      "petNoteHans": ""
+    },
+    {
+      "id": "kortright-centre",
+      "name": "Kortright Centre for Conservation",
+      "category": "Venues & Chinese Banquets (中式酒席 / 婚宴場地)",
+      "subcategories": [
+        "Wedding & event venue"
+      ],
+      "city": "Woodbridge / Vaughan",
+      "languages": [],
+      "estimatedBudgetTier": "Unknown",
+      "startingPriceNote": "Not published",
+      "startingPriceNoteZh": "",
+      "startingPriceNoteHans": "",
+      "highlights": [
+        "Woodland wedding venue in Vaughan",
+        "Public visit page welcomes leashed pets outdoors",
+        "Pets are not allowed in the Visitor Centre"
+      ],
+      "summaryEn": "Woodland wedding venue at 9550 Pine Valley Drive, Woodbridge. The public visit page welcomes leashed pets outdoors and says pets are not allowed in the Visitor Centre. Wedding-day pet rules should be confirmed with the venue. Wedding inquiries: weddings@trca.ca.",
+      "summaryZh": "旺市活橋松谷徑 9550 號的林地婚禮場地。公開參觀頁表示戶外可帶牽繩寵物，訪客中心不准寵物進入。婚禮當日的寵物安排要向場地確認。婚禮查詢：weddings@trca.ca。",
+      "summaryHans": "旺市活桥松谷径 9550 号的林地婚礼场地。公开参观页表示户外可带牵绳宠物，访客中心不准宠物进入。婚礼当天的宠物安排要向场地确认。婚礼查询：weddings@trca.ca。",
+      "styleTags": [
+        "Heritage / Estate Western"
+      ],
+      "styleTagsZh": [
+        "古蹟／莊園西式場地"
+      ],
+      "styleTagsHans": [
+        "古迹／庄园西式场地"
+      ],
+      "nameHans": "Kortright Centre for Conservation",
+      "website": "https://kortright.org/wedding/",
+      "instagram": "",
+      "verifiedStatus": "Checked Dec 2026",
+      "sourceUrl": "https://kortright.org/plan-your-visit/",
+      "disclosure": null,
+      "lastChecked": "2026-12-23",
+      "petPolicy": "ask",
+      "petNoteEn": "The public visit page welcomes leashed pets outdoors and does not allow pets in the Visitor Centre. Confirm wedding-day rules with the venue.",
+      "petNoteZh": "公開參觀頁表示戶外可帶牽繩寵物，訪客中心不准寵物進入。婚禮當日安排請向場地確認。",
+      "petNoteHans": "公开参观页表示户外可带牵绳宠物，访客中心不准宠物进入。婚礼当天安排请向场地确认。"
+    }
+  ]
+}
