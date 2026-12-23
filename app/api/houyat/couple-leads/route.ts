@@ -3,7 +3,14 @@ import { hasDatabase, sql } from "@/lib/db";
 import { htmlRows, sendStudioEmail, submissionAcceptedWithoutMail } from "@/lib/resend";
 import { GTA_AREAS } from "@houyat/lib/catalog";
 import { newIntroCode, sessionCookie, signLead } from "@houyat/lib/session";
-import { cleanEmail, cleanText, isHoneypotFilled } from "@houyat/lib/validate";
+import {
+  cleanEmail,
+  cleanInstagram,
+  cleanPhone,
+  cleanText,
+  contactOrMissing,
+  isHoneypotFilled,
+} from "@houyat/lib/validate";
 
 export const runtime = "nodejs";
 
@@ -23,6 +30,8 @@ export async function POST(request: Request) {
 
   const name = cleanText(body.name, 120);
   const email = cleanEmail(body.email);
+  const phone = cleanPhone(body.phone);
+  const instagram = cleanInstagram(body.instagram);
   const weddingWhen = cleanText(body.weddingWhen, 80);
   const guestCount = Number(body.guestCount);
   const gtaArea = cleanText(body.gtaArea, 40);
@@ -48,8 +57,10 @@ export async function POST(request: Request) {
     html: `
       <h2>New Hou Yat couple profile</h2>
       ${htmlRows([
-        ["Name", name],
+        ["Full name", name],
         ["Email", email],
+        ["Phone / WhatsApp", contactOrMissing(phone)],
+        ["Instagram", contactOrMissing(instagram)],
         ["Wedding timing", weddingWhen],
         ["Guest count", guestCount],
         ["GTA area", gtaArea],
@@ -62,14 +73,27 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false }, { status: 502 });
   }
 
+  const lead = {
+    name,
+    email,
+    phone,
+    instagram,
+    weddingWhen,
+    guestCount,
+    gtaArea,
+    introCode,
+  };
+
   if (hasDatabase()) {
     try {
       await sql(
         `insert into couple_leads
-          (name, email, wedding_when, guest_count, gta_area, consent, session_token, intro_code)
-         values ($1,$2,$3,$4,$5,$6,$7,$8)
+          (name, email, phone, instagram, wedding_when, guest_count, gta_area, consent, session_token, intro_code)
+         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)
          on conflict (email) do update set
            name = excluded.name,
+           phone = excluded.phone,
+           instagram = excluded.instagram,
            wedding_when = excluded.wedding_when,
            guest_count = excluded.guest_count,
            gta_area = excluded.gta_area,
@@ -77,14 +101,18 @@ export async function POST(request: Request) {
            session_token = excluded.session_token,
            intro_code = coalesce(couple_leads.intro_code, excluded.intro_code),
            updated_at = now()`,
-        [name, email, weddingWhen, guestCount, gtaArea, consent, signLead({
+        [
           name,
           email,
+          phone || null,
+          instagram || null,
           weddingWhen,
           guestCount,
           gtaArea,
+          consent,
+          signLead(lead),
           introCode,
-        }), introCode],
+        ],
       );
     } catch (error) {
       console.error("Couple lead database save failed:", error);
@@ -96,17 +124,6 @@ export async function POST(request: Request) {
   }
 
   const response = NextResponse.json({ ok: true, name });
-  response.cookies.set(
-    sessionCookie(
-      signLead({
-        name,
-        email,
-        weddingWhen,
-        guestCount,
-        gtaArea,
-        introCode,
-      }),
-    ),
-  );
+  response.cookies.set(sessionCookie(signLead(lead)));
   return response;
 }

@@ -53,6 +53,7 @@ export function VendorRequestForm({
           contactName: data.get("contactName"),
           email: data.get("email"),
           phone: data.get("phone"),
+          instagram: data.get("instagram"),
           vendorId: data.get("vendorId"),
           city: data.get("city"),
           category: data.get("category"),
@@ -131,15 +132,37 @@ export function VendorRequestForm({
         </div>
         <div className="field">
           <label htmlFor="contactName">{t("contactName")}</label>
-          <input id="contactName" name="contactName" required maxLength={120} />
+          <input id="contactName" name="contactName" required maxLength={120} autoComplete="name" />
         </div>
         <div className="field">
           <label htmlFor="email">{t("email")}</label>
-          <input id="email" name="email" type="email" required />
+          <input id="email" name="email" type="email" required autoComplete="email" />
         </div>
         <div className="field">
-          <label htmlFor="phone">{t("phone")}</label>
-          <input id="phone" name="phone" maxLength={40} />
+          <label htmlFor="phone">
+            {t("phone")} {t("optionalMark")}
+          </label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            inputMode="tel"
+            maxLength={40}
+            autoComplete="tel"
+            placeholder={t("phonePlaceholder")}
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="instagram">
+            {t("instagramHandle")} {t("optionalMark")}
+          </label>
+          <input
+            id="instagram"
+            name="instagram"
+            maxLength={80}
+            autoComplete="username"
+            placeholder={t("instagramPlaceholder")}
+          />
         </div>
       </div>
       <div className="form-grid">

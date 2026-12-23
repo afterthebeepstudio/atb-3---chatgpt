@@ -5,7 +5,7 @@ import { isAlmanacDate } from "@houyat/lib/almanac";
 import { LIVE_VENDORS, vendorById } from "@houyat/lib/catalog";
 import { introCodeForLead } from "@houyat/lib/introCode";
 import { leadFromSession, sessionCookie, signLead } from "@houyat/lib/session";
-import { isHoneypotFilled } from "@houyat/lib/validate";
+import { contactOrMissing, isHoneypotFilled } from "@houyat/lib/validate";
 
 export const runtime = "nodejs";
 
@@ -47,8 +47,10 @@ export async function POST(request: Request) {
         <h2>New Hou Yat quote request</h2>
         ${htmlRows([
           ["Intro code", introCode],
-          ["Name", lead.name],
+          ["Full name", lead.name],
           ["Email", lead.email],
+          ["Phone / WhatsApp", contactOrMissing(lead.phone)],
+          ["Instagram", contactOrMissing(lead.instagram)],
           ["Wedding timing", weddingWhen],
           ["Guest count", lead.guestCount],
           ["GTA area", lead.gtaArea],

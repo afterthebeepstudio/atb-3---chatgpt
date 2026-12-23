@@ -8,6 +8,8 @@ export type CoupleLead = {
   id: number;
   name: string;
   email: string;
+  phone: string;
+  instagram: string;
   weddingWhen: string;
   guestCount: number;
   gtaArea: string;
@@ -39,6 +41,8 @@ export function signLead(lead: Omit<CoupleLead, "id"> & { id?: number }): string
     JSON.stringify({
       name: lead.name,
       email: lead.email,
+      phone: lead.phone,
+      instagram: lead.instagram,
       weddingWhen: lead.weddingWhen,
       guestCount: lead.guestCount,
       gtaArea: lead.gtaArea,
@@ -71,6 +75,8 @@ export function readSignedLead(token: string): CoupleLead | null {
       id: 0,
       name: String(data.name),
       email: String(data.email),
+      phone: typeof data.phone === "string" ? data.phone : "",
+      instagram: typeof data.instagram === "string" ? data.instagram : "",
       weddingWhen: String(data.weddingWhen),
       guestCount: Number(data.guestCount),
       gtaArea: String(data.gtaArea),
@@ -95,12 +101,14 @@ export async function leadFromSession(): Promise<CoupleLead | null> {
       id: number;
       name: string;
       email: string;
+      phone: string | null;
+      instagram: string | null;
       wedding_when: string;
       guest_count: number;
       gta_area: string;
       intro_code: string | null;
     }>(
-      `select id, name, email, wedding_when, guest_count, gta_area, intro_code
+      `select id, name, email, phone, instagram, wedding_when, guest_count, gta_area, intro_code
        from couple_leads
        where session_token = $1
        limit 1`,
@@ -112,6 +120,8 @@ export async function leadFromSession(): Promise<CoupleLead | null> {
       id: Number(row.id),
       name: row.name,
       email: row.email,
+      phone: row.phone ?? "",
+      instagram: row.instagram ?? "",
       weddingWhen: row.wedding_when,
       guestCount: Number(row.guest_count),
       gtaArea: row.gta_area,

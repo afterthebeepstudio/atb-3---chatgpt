@@ -37,6 +37,7 @@ export function ClaimListingButton({ vendor }: { vendor: Vendor }) {
           contactName: data.get("contactName"),
           email: data.get("email"),
           phone: data.get("phone"),
+          instagram: data.get("instagram"),
           vendorId: vendor.id,
           city: vendor.city,
           category: vendor.category,
@@ -82,15 +83,43 @@ export function ClaimListingButton({ vendor }: { vendor: Vendor }) {
                 <div className="form-grid" style={{ marginTop: 16 }}>
                   <div className="field">
                     <label htmlFor={`claim-contact-${vendor.id}`}>{t("contactName")}</label>
-                    <input id={`claim-contact-${vendor.id}`} name="contactName" required maxLength={120} />
+                    <input
+                      id={`claim-contact-${vendor.id}`}
+                      name="contactName"
+                      required
+                      maxLength={120}
+                      autoComplete="name"
+                    />
                   </div>
                   <div className="field">
                     <label htmlFor={`claim-email-${vendor.id}`}>{t("email")}</label>
-                    <input id={`claim-email-${vendor.id}`} name="email" type="email" required />
+                    <input id={`claim-email-${vendor.id}`} name="email" type="email" required autoComplete="email" />
                   </div>
                   <div className="field">
-                    <label htmlFor={`claim-phone-${vendor.id}`}>{t("phone")}</label>
-                    <input id={`claim-phone-${vendor.id}`} name="phone" maxLength={40} />
+                    <label htmlFor={`claim-phone-${vendor.id}`}>
+                      {t("phone")} {t("optionalMark")}
+                    </label>
+                    <input
+                      id={`claim-phone-${vendor.id}`}
+                      name="phone"
+                      type="tel"
+                      inputMode="tel"
+                      maxLength={40}
+                      autoComplete="tel"
+                      placeholder={t("phonePlaceholder")}
+                    />
+                  </div>
+                  <div className="field">
+                    <label htmlFor={`claim-instagram-${vendor.id}`}>
+                      {t("instagramHandle")} {t("optionalMark")}
+                    </label>
+                    <input
+                      id={`claim-instagram-${vendor.id}`}
+                      name="instagram"
+                      maxLength={80}
+                      autoComplete="username"
+                      placeholder={t("instagramPlaceholder")}
+                    />
                   </div>
                   <div className="field">
                     <label htmlFor={`claim-web-${vendor.id}`}>{t("websiteOrIg")}</label>

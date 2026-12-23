@@ -3,7 +3,7 @@ import { hasDatabase, sql } from "@/lib/db";
 import { htmlRows, sendStudioEmail, submissionAcceptedWithoutMail } from "@/lib/resend";
 import { vendorById } from "@houyat/lib/catalog";
 import { leadFromSession } from "@houyat/lib/session";
-import { cleanText, isHoneypotFilled } from "@houyat/lib/validate";
+import { cleanText, contactOrMissing, isHoneypotFilled } from "@houyat/lib/validate";
 
 export const runtime = "nodejs";
 
@@ -53,8 +53,13 @@ export async function POST(request: Request) {
         <h2>New Hou Yat booking report</h2>
         ${htmlRows([
           ["Intro code", introCode],
-          ["Name", lead.name],
+          ["Full name", lead.name],
           ["Email", lead.email],
+          ["Phone / WhatsApp", contactOrMissing(lead.phone)],
+          ["Instagram", contactOrMissing(lead.instagram)],
+          ["Wedding timing", lead.weddingWhen],
+          ["Guest count", lead.guestCount],
+          ["GTA area", lead.gtaArea],
           ["Vendor", vendor?.name ?? vendorId],
           ["Note", note || "None"],
         ])}
