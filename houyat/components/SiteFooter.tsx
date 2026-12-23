@@ -18,13 +18,11 @@ export function SiteFooter() {
         </p>
         <p>{t("footerDisclosure")}</p>
         <div className="footer-links">
-          <Link className="btn-ghost btn-small studio-back" href="/">
-            {t("backToStudio")}
-          </Link>
           <Link href="/houyat/directory">{t("navDirectory")}</Link>
           <Link href="/houyat/budget">{t("navBudget")}</Link>
           <Link href="/houyat/guides">{t("navGuides")}</Link>
           <Link href="/houyat/for-vendors">{t("footerClaim")}</Link>
+          <Link href="/">{t("footerStudio")}</Link>
         </div>
       </div>
     </footer>
