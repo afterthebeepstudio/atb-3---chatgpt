@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { hasDatabase, sql } from "@/lib/db";
 import { htmlRows, sendStudioEmail, submissionAcceptedWithoutMail } from "@/lib/resend";
-import { cleanEmail, cleanText, isHoneypotFilled } from "@houyat/lib/validate";
+import { cleanEmail, cleanText, contactOrMissing, isHoneypotFilled } from "@houyat/lib/validate";
 
 export const runtime = "nodejs";
 
@@ -17,6 +17,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
+  const name = cleanText(body.name, 120);
   const email = cleanEmail(body.email);
   const languagePref = cleanText(body.languagePref, 16) || "both";
   const consent = body.consent === true;
@@ -28,11 +29,12 @@ export async function POST(request: Request) {
   }
 
   const mailed = await sendStudioEmail({
-    subject: `Hou Yat newsletter signup: ${email}`,
+    subject: `Hou Yat newsletter signup: ${name || email}`,
     replyTo: email,
     html: `
       <h2>New Hou Yat newsletter signup</h2>
       ${htmlRows([
+        ["Name", contactOrMissing(name)],
         ["Email", email],
         ["Language preference", languagePref],
       ])}
@@ -46,10 +48,13 @@ export async function POST(request: Request) {
   if (hasDatabase()) {
     try {
       await sql(
-        `insert into newsletter_signups (email, language_pref, consent)
-         values ($1, $2, $3)
-         on conflict (email) do update set language_pref = excluded.language_pref, consent = excluded.consent`,
-        [email, languagePref, consent],
+        `insert into newsletter_signups (name, email, language_pref, consent)
+         values ($1, $2, $3, $4)
+         on conflict (email) do update set
+           name = coalesce(excluded.name, newsletter_signups.name),
+           language_pref = excluded.language_pref,
+           consent = excluded.consent`,
+        [name || null, email, languagePref, consent],
       );
     } catch (error) {
       console.error("Newsletter database save failed:", error);

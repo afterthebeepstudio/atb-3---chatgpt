@@ -2,7 +2,14 @@ import { NextResponse } from "next/server";
 import { hasDatabase, sql } from "@/lib/db";
 import { htmlRows, sendStudioEmail, submissionAcceptedWithoutMail } from "@/lib/resend";
 import { vendorById } from "@houyat/lib/catalog";
-import { cleanEmail, cleanText, isHoneypotFilled } from "@houyat/lib/validate";
+import {
+  cleanEmail,
+  cleanInstagram,
+  cleanPhone,
+  cleanText,
+  contactOrMissing,
+  isHoneypotFilled,
+} from "@houyat/lib/validate";
 
 export const runtime = "nodejs";
 
@@ -24,7 +31,8 @@ export async function POST(request: Request) {
   const businessName = cleanText(body.businessName, 160);
   const contactName = cleanText(body.contactName, 120);
   const email = cleanEmail(body.email);
-  const phone = cleanText(body.phone, 40);
+  const phone = cleanPhone(body.phone);
+  const instagram = cleanInstagram(body.instagram);
   const vendorId = cleanText(body.vendorId, 80);
   const city = cleanText(body.city, 80);
   const category = cleanText(body.category, 160);
@@ -60,9 +68,10 @@ export async function POST(request: Request) {
       ${htmlRows([
         ["Request type", requestType],
         ["Business", businessName],
-        ["Contact", contactName],
+        ["Full name", contactName],
         ["Email", email],
-        ["Phone", phone || "Not provided"],
+        ["Phone / WhatsApp", contactOrMissing(phone)],
+        ["Instagram", contactOrMissing(instagram)],
         ["Vendor ID", vendorId || "Not provided"],
         ["City", city || "Not provided"],
         ["Category", category || "Not provided"],
@@ -81,14 +90,15 @@ export async function POST(request: Request) {
     try {
       await sql(
         `insert into vendor_requests
-          (request_type, business_name, contact_name, email, phone, vendor_id, city, category, website, message, consent, preferred_tier)
-         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12)`,
+          (request_type, business_name, contact_name, email, phone, instagram, vendor_id, city, category, website, message, consent, preferred_tier)
+         values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)`,
         [
           requestType,
           businessName,
           contactName,
           email,
           phone || null,
+          instagram || null,
           vendorId || null,
           city || null,
           category || null,

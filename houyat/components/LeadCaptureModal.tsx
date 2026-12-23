@@ -31,6 +31,8 @@ export function LeadCaptureModal({
         body: JSON.stringify({
           name: data.get("name"),
           email: data.get("email"),
+          phone: data.get("phone"),
+          instagram: data.get("instagram"),
           weddingWhen: data.get("weddingWhen"),
           guestCount: Number(data.get("guestCount")),
           gtaArea: data.get("gtaArea"),
@@ -71,6 +73,32 @@ export function LeadCaptureModal({
             <div className="field">
               <label htmlFor="couple-email">{t("email")}</label>
               <input id="couple-email" name="email" type="email" required autoComplete="email" />
+            </div>
+            <div className="field">
+              <label htmlFor="couple-phone">
+                {t("phone")} {t("optionalMark")}
+              </label>
+              <input
+                id="couple-phone"
+                name="phone"
+                type="tel"
+                inputMode="tel"
+                maxLength={40}
+                autoComplete="tel"
+                placeholder={t("phonePlaceholder")}
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="couple-instagram">
+                {t("instagramHandle")} {t("optionalMark")}
+              </label>
+              <input
+                id="couple-instagram"
+                name="instagram"
+                maxLength={80}
+                autoComplete="username"
+                placeholder={t("instagramPlaceholder")}
+              />
             </div>
             <div className="field">
               <label htmlFor="couple-when">{t("weddingWhen")}</label>

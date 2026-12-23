@@ -19,6 +19,7 @@ export function NewsletterForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          name: data.get("name"),
           email: data.get("email"),
           languagePref: data.get("languagePref"),
           consent: data.get("consent") === "on",
@@ -46,15 +47,17 @@ export function NewsletterForm() {
   return (
     <form onSubmit={onSubmit} className="panel">
       <div className="field">
+        <label htmlFor="newsletter-name">{t("newsletterName")}</label>
+        <input id="newsletter-name" name="name" maxLength={120} autoComplete="name" />
+      </div>
+      <div className="field" style={{ marginTop: 12 }}>
         <label htmlFor="newsletter-email">{t("newsletterEmail")}</label>
         <input id="newsletter-email" name="email" type="email" required autoComplete="email" />
       </div>
       <div className="field" style={{ marginTop: 12 }}>
         <label htmlFor="newsletter-lang">{t("preferredLanguage")}</label>
         <select id="newsletter-lang" name="languagePref" defaultValue="both">
-          <option value="both">
-            {t("langEnglish")} + {t("langChinese")} + {t("langSimplified")}
-          </option>
+          <option value="both">{t("langAll")}</option>
           <option value="en">{t("langEnglish")}</option>
           <option value="zh">{t("langChinese")}</option>
           <option value="zh-Hans">{t("langSimplified")}</option>
