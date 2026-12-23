@@ -292,6 +292,7 @@ h3 {
   margin: 18px 0 16px;
   letter-spacing: -0.035em;
   line-height: 1.08;
+  text-wrap: pretty;
 }
 
 .hero-kicker {
@@ -930,8 +931,6 @@ footer img {
 
 .footer-houyat {
   margin-top: 10px;
-  opacity: 0.62;
-  font-size: 13px;
 }
 
 @media (max-width: 900px) {

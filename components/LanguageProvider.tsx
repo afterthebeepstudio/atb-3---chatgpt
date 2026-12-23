@@ -75,6 +75,7 @@ export function LanguageProvider({
     applyLang(next);
     try {
       window.localStorage.setItem(LANG_STORAGE_KEY, next);
+      window.localStorage.setItem("houyat.lang.v1", next);
     } catch {
       // Ignore private-mode storage failures; the in-memory choice still applies.
     }

@@ -67,14 +67,17 @@ export const metadata: Metadata = {
   },
 };
 
+const LANG_BOOT = `(function(){try{var h=localStorage.getItem("houyat.lang.v1");var s=localStorage.getItem("atb-lang");var l=h==="en"||h==="zh"||h==="zh-Hans"?h:(s==="zh"?"zh":"en");document.documentElement.lang=l==="zh"?"zh-Hant":l==="zh-Hans"?"zh-Hans":"en";document.documentElement.dataset.lang=l;}catch(e){}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: LANG_BOOT }} />
         <meta property="og:title" content="Hou Yat" />
         <meta
           property="og:description"
