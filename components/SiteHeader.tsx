@@ -15,12 +15,13 @@ export function SiteHeader() {
     { href: "#brands", label: copy.nav.brands },
     { href: "#weddings", label: copy.nav.weddings },
     { href: "#faq", label: copy.nav.faq },
+    { href: "/houyat", label: copy.nav.houyat },
   ];
 
   return (
     <header className="nav">
       <a className="brand" href="#top" onClick={() => setOpen(false)}>
-        <img src="/logo-wordmark.png" alt="After the Beep Studio" />
+        <img src="/logo-wordmark.png" alt={copy.logoAlt} />
       </a>
       <nav className={open ? "open" : ""} aria-label={copy.navLabel}>
         {links.map((link) => (

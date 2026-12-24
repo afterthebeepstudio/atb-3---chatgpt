@@ -22,6 +22,7 @@ export type SiteCopy = {
   packageTrack: string;
   navLabel: string;
   honeypot: string;
+  logoAlt: string;
   metaTitle: string;
   metaDescription: string;
   nav: {
@@ -32,12 +33,14 @@ export type SiteCopy = {
     brands: string;
     weddings: string;
     faq: string;
+    houyat: string;
     cta: string;
   };
   hero: {
     eyebrow: string;
     titleLead: string;
     titleEm: string;
+    kicker: string;
     body: string;
     exclusivity: string;
     primaryCta: string;
@@ -114,6 +117,14 @@ export type SiteCopy = {
     cardTitle: string;
     cardBody: string;
   };
+  houyatBanner: {
+    eyebrow: string;
+    titleLead: string;
+    titleEm: string;
+    body: string;
+    directoryCta: string;
+    datesCta: string;
+  };
   inquire: {
     eyebrow: string;
     titleLead: string;
@@ -164,6 +175,7 @@ export type SiteCopy = {
     inquire: string;
     instagram: string;
     houyat: string;
+    houyatDates: string;
   };
   events: { value: EventType; label: string }[];
   packageOptions: {
@@ -181,6 +193,7 @@ const en: SiteCopy = {
   packageTrack: "Package track",
   navLabel: "Primary",
   honeypot: "Company website",
+  logoAlt: "After the Beep Studio",
   metaTitle: "After the Beep Studio | One White Retro Video Phone in Toronto & the GTA",
   metaDescription:
     "One bespoke white retro video phone for weddings, brand activations, and celebrations across Toronto and the GTA. Only one event booked per date. Starting from $280 CAD.",
@@ -192,20 +205,22 @@ const en: SiteCopy = {
     brands: "Brands",
     weddings: "Weddings",
     faq: "FAQ",
+    houyat: "GTA Wedding Guide",
     cta: "Check Date & Pricing",
   },
   hero: {
     eyebrow: "TORONTO / GTA · ONE WHITE RETRO VIDEO PHONE",
-    titleLead: "Some calls are",
-    titleEm: "worth keeping.",
+    titleLead: "The words parents and elders",
+    titleEm: "might never say to your face.",
+    kicker: "Some calls are worth keeping.",
     body: "One bespoke white retro video phone turns a room full of people into a collection of voices, stories, laughs, and little things you’ll want to hear again.",
     exclusivity:
       "One bespoke white retro video phone · Only one event booked per date across Toronto & the GTA.",
     primaryCta: "Check Date & Pricing",
     secondaryCta: "Book a Call",
     photoAlt:
-      "After the Beep Studio’s white retro video phone on a natural-wood stand, with a mint-green prompt board and a Four steps card.",
-    photoCaption: "The real white retro video phone, with its built-in screen, camera, and coiled handset.",
+      "Two guests laughing at a banquet table as one leaves a message on After the Beep Studio’s white retro video phone.",
+    photoCaption: "Guests pick up the white retro video phone, wait for the beep, and leave the words they might never say out loud.",
   },
   meet: {
     eyebrow: "THE PHONE",
@@ -213,7 +228,7 @@ const en: SiteCopy = {
     titleEm: "one-of-a-kind video phone.",
     body: "This is the only phone After the Beep Studio brings to an event: a bespoke white retro video phone with a built-in screen, a small camera, and a coiled handset. Guests pick it up, speak after the beep, and leave a message you can keep.",
     photoAlt:
-      "Close-up of the white retro video phone and the card that reads Four steps. One little beep.",
+      "A guest holding the white retro video phone handset beside a brick wall, leaving a message after the beep.",
     stepsLine: "Pick up · Speak · Hang up · Keep forever",
     steps: [
       { n: "01", title: "Pick up", body: "Lift the coiled handset. Guests hear your voice, not a camera cue." },
@@ -290,7 +305,7 @@ const en: SiteCopy = {
         detail:
           "Includes our one white retro video phone, custom recorded greeting, setup instructions, and digital delivery of all raw guest video messages. Add Setup & On-Site Assist for $120–$150 CAD.",
         image: "/images/packages/self-service.jpg",
-        imageAlt: "White retro video phone on a linen table with a Leave Your Message card for Self-Service Drop-Off.",
+        imageAlt: "White retro video phone on a banquet welcome table with florals, candles, and a blank sign for Self-Service Drop-Off.",
       },
       {
         name: "Tabletop Experience",
@@ -300,7 +315,7 @@ const en: SiteCopy = {
         detail:
           "Includes tabletop styling for our one white retro video phone, custom greeting and signage, delivery, setup, and pickup across the GTA, and edited highlight delivery.",
         image: "/images/packages/tabletop.jpg",
-        imageAlt: "White retro video phone styled on a candlelit wedding table with florals for the Tabletop Experience.",
+        imageAlt: "A guest leaving a message on the white retro video phone at a rustic table for the Tabletop Experience.",
       },
       {
         name: "Backdrop Experience",
@@ -310,7 +325,7 @@ const en: SiteCopy = {
         detail:
           "Includes our one white retro video phone with a curated editorial backdrop and lighting, custom welcome signage, GTA delivery and teardown, and both full individual clips and an edited highlight reel.",
         image: "/images/packages/backdrop.jpg",
-        imageAlt: "White retro video phone on a pedestal in front of a floral wedding arch for the Backdrop Experience.",
+        imageAlt: "Guests laughing as one records a message on the white retro video phone in front of a cream backdrop.",
       },
       {
         name: "Immersive Phone Booth",
@@ -320,7 +335,7 @@ const en: SiteCopy = {
         detail:
           "Includes a phone-booth installation built around our one white retro video phone, a dedicated on-site attendant to guide guests and keep the queue moving, custom lighting and audio capture, a full clip gallery, and a social-ready highlight edit.",
         image: "/images/packages/phone-booth.jpg",
-        imageAlt: "White retro video phone inside a cream phone booth with floral garland for the Phone Booth package.",
+        imageAlt: "A guest laughing inside a white phone booth while using the white retro video phone.",
       },
       {
         name: "Flexible Hourly Rental",
@@ -330,7 +345,7 @@ const en: SiteCopy = {
         detail:
           "Our one white retro video phone for 2 hours: $390 CAD · 3 hours: $400+ CAD · 4 hours: $500+ CAD. Optional Setup & On-Site Assist add-on: $120–$150 CAD.",
         image: "/images/packages/self-service.jpg",
-        imageAlt: "White retro video phone ready for a short hourly rental.",
+        imageAlt: "White retro video phone set on a welcome table, ready for a short hourly rental.",
       },
     ],
     brand: [
@@ -342,7 +357,7 @@ const en: SiteCopy = {
         detail:
           "Includes our one white retro video phone with custom-branded booth or backdrop signage, a tailored brand prompt, live-event capture, and 48-hour turnaround on vertical social edits.",
         image: "/images/packages/brand-activation.jpg",
-        imageAlt: "White retro video phone on a stone counter with After the Beep Studio signage for a brand activation.",
+        imageAlt: "Guests using the white retro video phone at a brand-event counter during a launch.",
       },
       {
         name: "Full Staffed Booth",
@@ -352,7 +367,7 @@ const en: SiteCopy = {
         detail:
           "Includes our one white retro video phone inside a custom-branded booth, a tailored prompt, a dedicated on-site attendant, live-event capture, and 48-hour social cutdowns.",
         image: "/images/packages/phone-booth.jpg",
-        imageAlt: "White retro video phone inside a staffed phone booth for a brand activation.",
+        imageAlt: "A guest using the white retro video phone inside a staffed phone booth for a brand activation.",
       },
     ],
   },
@@ -399,6 +414,14 @@ const en: SiteCopy = {
     cardTitle: "Pick up the phone. Wait for the beep. Leave your blessing.",
     cardBody:
       "Bilingual table signs, Cantonese greeting prompts, and a warm welcome for parents and grandparents.",
+  },
+  houyatBanner: {
+    eyebrow: "STILL PLANNING YOUR GTA WEDDING?",
+    titleLead: "Browse 108 checked vendors,",
+    titleEm: "free, on our wedding guide.",
+    body: "If you are still choosing a hall, photographer, or tea-ceremony team, Hou Yat lists 108 checked Greater Toronto Area wedding vendors at no cost. You can also look up auspicious wedding dates before you lock the day.",
+    directoryCta: "Browse the GTA Wedding Guide →",
+    datesCta: "Check auspicious wedding dates →",
   },
   inquire: {
     eyebrow: "INSTANT QUOTE",
@@ -500,7 +523,8 @@ const en: SiteCopy = {
     weddings: "Weddings",
     inquire: "Check your date",
     instagram: "Instagram",
-    houyat: "Hou Yat wedding guide",
+    houyat: "GTA Wedding Guide",
+    houyatDates: "Auspicious wedding dates",
   },
   events: [
     { value: "wedding", label: "Wedding" },
@@ -536,9 +560,10 @@ const zh: SiteCopy = {
   packageTrack: "收費方案類別",
   navLabel: "主要導覽",
   honeypot: "公司網站",
-  metaTitle: "After the Beep Studio｜多倫多及 GTA 一部白色復古錄影電話",
+  logoAlt: "After the Beep Studio",
+  metaTitle: "After the Beep Studio｜多倫多及大多倫多一部白色復古錄影電話",
   metaDescription:
-    "多倫多及 GTA 全場唯一一部白色復古錄影電話，適合婚禮、品牌快閃同慶祝聚會。每日只接一場。由 $280 CAD 起。",
+    "多倫多及大多倫多全場唯一一部白色復古錄影電話，適合婚禮、品牌快閃同慶祝聚會。每日只接一場。由 $280 加元起。",
   nav: {
     phone: "部電話",
     how: "點樣進行",
@@ -547,26 +572,28 @@ const zh: SiteCopy = {
     brands: "品牌活動",
     weddings: "婚禮",
     faq: "常見問題",
+    houyat: "好日婚禮目錄",
     cta: "查詢檔期",
   },
   hero: {
-    eyebrow: "多倫多 · GTA · 一部白色復古錄影電話",
-    titleLead: "有啲來電，",
-    titleEm: "值得留低。",
+    eyebrow: "多倫多 · 大多倫多 · 一部白色復古錄影電話",
+    titleLead: "「父母同長輩未必會",
+    titleEm: "對住你講出口嘅說話。」",
+    kicker: "有啲來電，值得留低。",
     body: "一部專屬白色復古錄影電話，將成場賓客嘅聲音、故事同笑聲，變成你之後會想再睇一次嘅片段。",
     exclusivity: "全場唯一專屬白色復古錄影電話 · 每日只接一場，檔期先訂先得。",
     primaryCta: "查詢檔期",
     secondaryCta: "預約傾偈",
     photoAlt:
-      "After the Beep Studio 嘅白色復古錄影電話，放喺原木架上，旁邊有薄荷綠提示板同四步指示卡。",
-    photoCaption: "真實嘅白色復古錄影電話，有內置屏幕、鏡頭同捲線聽筒。",
+      "兩位賓客喺婚宴枱邊笑住，其中一位用白色復古錄影電話留低說話。",
+    photoCaption: "賓客拎起白色復古錄影電話，等「嗶」一聲，留低平時未必講出口嘅說話。",
   },
   meet: {
     eyebrow: "我哋部電話",
     titleLead: "認識我哋",
     titleEm: "獨一無二嘅白色復古錄影電話",
-    body: "呢部係 After the Beep Studio 唯一一部白色復古錄影電話：內置屏幕、鏡頭，同捲線聽筒。賓客拎起聽筒，喺「嗶」一聲之後留低祝福。成個 GTA，每日只接一場。",
-    photoAlt: "白色復古錄影電話特寫，旁邊係四步指示卡。",
+    body: "呢部係 After the Beep Studio 唯一一部白色復古錄影電話：內置屏幕、鏡頭，同捲線聽筒。賓客拎起聽筒，喺「嗶」一聲之後留低祝福。成個大多倫多，每日只接一場。",
+    photoAlt: "一位賓客喺磚牆旁邊，拎住白色復古錄影電話聽筒留低說話。",
     stepsLine: "拎起聽筒 · 留低說話 · 收線 · 永遠留低",
     steps: [
       { n: "01", title: "拎起聽筒", body: "拎起捲線聽筒。賓客聽到嘅係你把聲，唔使對住鏡頭。" },
@@ -637,75 +664,75 @@ const zh: SiteCopy = {
     wedding: [
       {
         name: "自助送到",
-        price: "由 $280 CAD 起",
-        range: "視乎租用時段，約 $280–$380 CAD",
+        price: "由 $280 加元起",
+        range: "視乎租用時段，約 $280–$380 加元",
         blurb: "適合小型晚宴、新娘派對、生日，同想自己安排嘅主人家。",
         detail:
-          "包括呢一部白色復古錄影電話、預錄招呼語、擺設說明，同所有賓客原始影片嘅網上交片。可另加現場協助，費用 $120–$150 CAD。",
+          "包括呢一部白色復古錄影電話、預錄招呼語、擺設說明，同所有賓客原始影片嘅網上交片。可另加現場協助，費用 $120–$150 加元。",
         image: "/images/packages/self-service.jpg",
-        imageAlt: "白色復古錄影電話放喺亞麻枱上，旁邊有留言卡，屬自助送到方案。",
+        imageAlt: "白色復古錄影電話放喺婚宴迎賓枱上，旁邊有鮮花、蠟燭同空白指示牌，屬自助送到方案。",
       },
       {
         name: "枱面體驗",
-        price: "由 $550 CAD 起",
-        range: "約 $550–$650 CAD",
+        price: "由 $550 加元起",
+        range: "約 $550–$650 加元",
         blurb: "簡潔、有質感，適合酒會同婚宴。",
         detail:
-          "包括呢一部白色復古錄影電話嘅枱面佈置、專屬招呼語同枱卡、GTA 運送、擺設同收回，以及精華剪接。",
+          "包括呢一部白色復古錄影電話嘅枱面佈置、專屬招呼語同枱卡、大多倫多運送、擺設同收回，以及精華剪接。",
         image: "/images/packages/tabletop.jpg",
-        imageAlt: "白色復古錄影電話擺喺燭光婚宴枱面，配鮮花，屬枱面體驗。",
+        imageAlt: "一位賓客喺磚牆旁邊嘅木枱，用白色復古錄影電話留低說話，屬枱面體驗。",
       },
       {
         name: "背景板體驗",
-        price: "由 $800 CAD 起",
-        range: "約 $800–$950 CAD",
+        price: "由 $800 加元起",
+        range: "約 $800–$950 加元",
         blurb: "賓客成晚都會自然行過去嘅角落。",
         detail:
-          "包括呢一部白色復古錄影電話、背景板同燈光、迎賓指示牌、GTA 運送同拆卸，以及每段完整影片同精華短片。",
+          "包括呢一部白色復古錄影電話、背景板同燈光、迎賓指示牌、大多倫多運送同拆卸，以及每段完整影片同精華短片。",
         image: "/images/packages/backdrop.jpg",
-        imageAlt: "白色復古錄影電話放喺花拱前嘅座枱上，屬背景板體驗。",
+        imageAlt: "賓客喺米白色背景板前笑住，其中一位用白色復古錄影電話留低說話，屬背景板體驗。",
       },
       {
         name: "電話亭體驗",
-        price: "由 $1,200 CAD 起",
-        range: "專人駐場四至六小時 · 約 $1,200–$1,600 CAD",
+        price: "由 $1,200 加元起",
+        range: "專人駐場四至六小時 · 約 $1,200–$1,600 加元",
         blurb: "大型婚禮同重要晚宴嘅招牌體驗。",
         detail:
           "包括圍繞呢一部白色復古錄影電話嘅電話亭佈置、專人駐場引導賓客同維持隊伍、燈光同收音、完整影片，以及適合社交平台嘅精華剪接。",
         image: "/images/packages/phone-booth.jpg",
-        imageAlt: "白色復古錄影電話放喺奶油色電話亭入面，屬電話亭體驗。",
+        imageAlt: "一位賓客喺白色電話亭入面，笑住用白色復古錄影電話留低說話，屬電話亭體驗。",
       },
       {
         name: "鐘點租用",
-        price: "由 $390 CAD 起",
+        price: "由 $390 加元起",
         range: "兩小時 · 三小時 $400+ · 四小時 $500+",
         blurb: "適合迎嬰派對、酒會同小型聚會，短而完整。",
         detail:
-          "呢一部白色復古錄影電話：兩小時 $390 CAD · 三小時 $400+ CAD · 四小時 $500+ CAD。可另加現場協助：$120–$150 CAD。",
+          "呢一部白色復古錄影電話：兩小時 $390 加元 · 三小時 $400+ 加元 · 四小時 $500+ 加元。可另加現場協助：$120–$150 加元。",
         image: "/images/packages/self-service.jpg",
-        imageAlt: "白色復古錄影電話準備好作短時間鐘點租用。",
+        imageAlt: "白色復古錄影電話放喺迎賓枱上，準備好作短時間鐘點租用。",
       },
     ],
     brand: [
       {
         name: "半日品牌快閃",
-        price: "由 $800 CAD 起",
+        price: "由 $800 加元起",
         range: "適合品牌快閃、預覽會同發佈",
         blurb: "將路過人流，變成未經排練、值得信任嘅影片。",
         detail:
           "包括呢一部白色復古錄影電話、品牌電話亭或背景板、度身訂造提示語、現場錄影，以及四十八小時內交直式短片。",
         image: "/images/packages/brand-activation.jpg",
-        imageAlt: "白色復古錄影電話放喺石枱上，旁邊有品牌指示牌，屬品牌活動。",
+        imageAlt: "賓客喺品牌活動櫃枱，用白色復古錄影電話留低說話。",
       },
       {
         name: "全日專人電話亭",
-        price: "由 $1,200+ CAD 起",
+        price: "由 $1,200+ 加元起",
         range: "整個活動時段都有專人駐場",
         blurb: "為代理公司同消費品牌而設，成個活動都有人睇住。",
         detail:
           "包括呢一部白色復古錄影電話、品牌設計、度身訂造提示語、專人駐場、現場錄影，以及四十八小時社交平台剪接。",
         image: "/images/packages/phone-booth.jpg",
-        imageAlt: "白色復古錄影電話放喺專人電話亭入面，屬品牌活動。",
+        imageAlt: "一位賓客喺專人電話亭入面，用白色復古錄影電話留低說話，屬品牌活動。",
       },
     ],
   },
@@ -734,26 +761,34 @@ const zh: SiteCopy = {
     cta: "查詢代理價目及檔期 →",
     cardEyebrow: "四十八小時交片",
     cardTitle: "品牌設計、值得回答嘅提示語，同準備好上社交平台嘅直式短片。",
-    cardBody: "半日品牌快閃由 $800 CAD 起。全日專人電話亭由 $1,200 CAD 起。",
+    cardBody: "半日品牌快閃由 $800 加元起。全日專人電話亭由 $1,200 加元起。",
   },
   weddings: {
     eyebrow: "雙語婚禮",
     titleLead: "父母同長輩唔會",
     titleEm: "對住咪高峰講出口嘅說話。",
     sub: "唔使對住鏡頭尷尬。拎起聽筒，喺「嗶」一聲之後留低祝福。",
-    body: "喺 GTA 嘅香港同華人婚禮，最打動人嘅時刻，往往來自怕鏡頭嘅父母、祖父母同童年好友。拎起呢一部白色復古錄影電話會自然好多。我哋團隊講英文同廣東話，服務萬錦、列治文山同 GTA，會溫柔引導長輩、準備雙語枱卡，幫你留低家人會珍藏好多年嘅聲音同故事。",
+    body: "喺大多倫多嘅香港同華人婚禮，最打動人嘅時刻，往往來自怕鏡頭嘅父母、祖父母同童年好友。拎起呢一部白色復古錄影電話會自然好多。我哋團隊講英文同廣東話，服務萬錦、列治文山同大多倫多，會溫柔引導長輩、準備雙語枱卡，幫你留低家人會珍藏好多年嘅聲音同故事。",
     perfect: "適合上頭當日早上、萬錦同列治文山酒樓嘅酒會，同埋多倫多市中心嘅現代婚宴。",
-    places: ["萬錦", "列治文山", "多倫多", "GTA"],
+    places: ["萬錦", "列治文山", "多倫多", "大多倫多"],
     cta: "查詢婚禮檔期 →",
     cardEyebrow: "英文同廣東話服務",
     cardTitle: "拎起聽筒・等「嗶」一聲・留低祝福",
     cardBody: "雙語枱卡、廣東話招呼提示，長輩同好友都會覺得自在。",
   },
+  houyatBanner: {
+    eyebrow: "仲籌緊大多倫多婚禮？",
+    titleLead: "免費睇一百零八間",
+    titleEm: "已查核嘅婚禮商戶。",
+    body: "如果仲未揀好酒樓、攝影師或者上頭團隊，可以去好日婚禮目錄，免費睇一百零八間已查核嘅大多倫多婚禮商戶，再揀個好日子。",
+    directoryCta: "睇好日婚禮目錄 →",
+    datesCta: "擇婚禮好日子 →",
+  },
   inquire: {
     eyebrow: "查詢檔期",
     titleLead: "查詢檔期，",
     titleEm: "即時睇收費。",
-    body: "話我哋知日子、地點同你想要嘅感覺。你會即時見到 CAD 估算範圍。呢個係查詢，唔係確認預約，我哋會再跟進呢一部白色復古錄影電話嗰日有冇檔。",
+    body: "話我哋知日子、地點同你想要嘅感覺。你會即時見到加元估算範圍。呢個係查詢，唔係確認預約，我哋會再跟進呢一部白色復古錄影電話嗰日有冇檔。",
     notes: [
       "全場唯一專屬白色復古錄影電話 · 每日只接一場，檔期先訂先得。",
       "確認之後，三成訂金就可以留起檔期。",
@@ -767,7 +802,7 @@ const zh: SiteCopy = {
     guestsPlaceholder: "例如 120",
     eventType: "活動類型",
     packageInterest: "心儀方案",
-    venue: "活動地點（GTA）",
+    venue: "活動地點（大多倫多）",
     venuePlaceholder: "宴會場地、萬錦酒樓、市中心品牌快閃…",
     bilingual: "需要英文同廣東話支援",
     notesLabel: "講多啲你嘅活動構思",
@@ -788,11 +823,11 @@ const zh: SiteCopy = {
     items: [
       {
         q: "你哋有冇多過一部電話？同一日可唔可以接兩場？",
-        a: "冇。After the Beep Studio 得一部專屬白色復古錄影電話。多倫多同 GTA，每日只接一場，檔期先訂先得。",
+        a: "冇。After the Beep Studio 得一部專屬白色復古錄影電話。多倫多同大多倫多，每日只接一場，檔期先訂先得。",
       },
       {
         q: "After the Beep Studio 同一般錄音留言電話，或者傳統影相亭，有咩分別？",
-        a: "GTA 大部分復古電話留言只錄聲。我哋呢一部白色復古錄影電話，同時收錄影片同聲音。你會得到講電話時嘅輕鬆同真實，亦留低表情、眼淚同笑聲，之後想再睇、想分享都得。",
+        a: "大多倫多大部分復古電話留言只錄聲。我哋呢一部白色復古錄影電話，同時收錄影片同聲音。你會得到講電話時嘅輕鬆同真實，亦留低表情、眼淚同笑聲，之後想再睇、想分享都得。",
       },
       {
         q: "賓客會唔會怕鏡頭？",
@@ -800,7 +835,7 @@ const zh: SiteCopy = {
       },
       {
         q: "服務範圍包括邊度？",
-        a: "我哋以多倫多為基地，服務整個 GTA，包括多倫多市中心、北約克、萬錦、列治文山、旺市、士嘉堡、密西沙加、奧克維爾、賓頓同皮克靈。GTA 以外嘅活動，可以另外報交通安排。",
+        a: "我哋以多倫多為基地，服務整個大多倫多，包括多倫多市中心、北約克、萬錦、列治文山、旺市、士嘉堡、密西沙加、奧克維爾、賓頓同皮克靈。大多倫多以外嘅活動，可以另外報交通安排。",
       },
       {
         q: "專屬招呼語點樣準備？",
@@ -841,7 +876,7 @@ const zh: SiteCopy = {
   footer: {
     line1: "有啲來電，值得留低。",
     line2: "一部白色復古錄影電話。每日只接一場。",
-    place: "多倫多 · GTA",
+    place: "多倫多 · 大多倫多",
     phone: "部電話",
     how: "點樣進行",
     packages: "收費方案",
@@ -849,7 +884,8 @@ const zh: SiteCopy = {
     weddings: "婚禮",
     inquire: "查詢檔期",
     instagram: "社交專頁",
-    houyat: "好日婚禮指南",
+    houyat: "好日婚禮目錄",
+    houyatDates: "擇婚禮好日子",
   },
   events: [
     { value: "wedding", label: "婚禮" },
@@ -861,17 +897,17 @@ const zh: SiteCopy = {
   packageOptions: {
     wedding: [
       { value: "unsure", label: "未決定" },
-      { value: "self-service", label: "自助送到 · 由 $280 起" },
-      { value: "tabletop", label: "枱面體驗 · 由 $550 起" },
-      { value: "backdrop", label: "背景板 · 由 $800 起" },
-      { value: "booth", label: "電話亭 · 由 $1,200 起" },
-      { value: "hourly", label: "鐘點租用 · 由 $390 起" },
+      { value: "self-service", label: "自助送到 · 由 $280 加元起" },
+      { value: "tabletop", label: "枱面體驗 · 由 $550 加元起" },
+      { value: "backdrop", label: "背景板 · 由 $800 加元起" },
+      { value: "booth", label: "電話亭 · 由 $1,200 加元起" },
+      { value: "hourly", label: "鐘點租用 · 由 $390 加元起" },
     ],
     brand: [
       { value: "unsure", label: "未決定" },
-      { value: "brand-half", label: "半日品牌快閃 · 由 $800 起" },
-      { value: "brand-full", label: "專人電話亭 · 由 $1,200 起" },
-      { value: "backdrop", label: "品牌背景板 · 由 $800 起" },
+      { value: "brand-half", label: "半日品牌快閃 · 由 $800 加元起" },
+      { value: "brand-full", label: "專人電話亭 · 由 $1,200 加元起" },
+      { value: "backdrop", label: "品牌背景板 · 由 $800 加元起" },
     ],
   },
 };

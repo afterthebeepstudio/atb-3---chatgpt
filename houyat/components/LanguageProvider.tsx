@@ -29,7 +29,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useLayoutEffect(() => {
     const stored = localStorage.getItem(LANG_STORAGE_KEY);
-    const next = isLang(stored) ? stored : "en";
+    const studio = localStorage.getItem("atb-lang");
+    const next = isLang(stored) ? stored : studio === "zh" ? "zh" : "en";
     setLangState(next);
     applyLang(next);
   }, []);
@@ -37,6 +38,9 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const setLang = useCallback((next: Lang) => {
     setLangState(next);
     localStorage.setItem(LANG_STORAGE_KEY, next);
+    if (next === "en" || next === "zh") {
+      localStorage.setItem("atb-lang", next);
+    }
     applyLang(next);
   }, []);
 

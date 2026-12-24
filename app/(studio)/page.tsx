@@ -24,6 +24,7 @@ export default function HomePage() {
               <br />
               <em>{copy.hero.titleEm}</em>
             </h1>
+            <p className="hero-kicker">{copy.hero.kicker}</p>
             <p className="hero-copy">{copy.hero.body}</p>
             <p className="exclusivity">{copy.hero.exclusivity}</p>
             <div className="actions">
@@ -39,8 +40,8 @@ export default function HomePage() {
             <img
               src="/images/after-the-beep-machine.jpg"
               alt={copy.hero.photoAlt}
-              width={640}
-              height={1136}
+              width={1152}
+              height={864}
             />
             <figcaption>{copy.hero.photoCaption}</figcaption>
           </figure>
@@ -49,10 +50,10 @@ export default function HomePage() {
         <section className="meet" id="phone">
           <figure className="meet-photo">
             <img
-              src="/images/after-the-beep-phone-closeup.jpg"
+              src="/images/packages/tabletop.jpg"
               alt={copy.meet.photoAlt}
-              width={640}
-              height={424}
+              width={1152}
+              height={864}
             />
           </figure>
           <div className="meet-copy">
@@ -134,6 +135,26 @@ export default function HomePage() {
 
         <Packages />
 
+        <section className="houyat-banner" id="wedding-guide">
+          <div className="houyat-banner-copy">
+            <p className="eyebrow">{copy.houyatBanner.eyebrow}</p>
+            <h2>
+              {copy.houyatBanner.titleLead}
+              <br />
+              <em>{copy.houyatBanner.titleEm}</em>
+            </h2>
+            <p className="lede">{copy.houyatBanner.body}</p>
+            <div className="actions">
+              <a className="btn dark" href="/houyat">
+                {copy.houyatBanner.directoryCta}
+              </a>
+              <a className="btn ghost" href="/houyat/dates">
+                {copy.houyatBanner.datesCta}
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section className="brands" id="brands">
           <div className="split-copy">
             <p className="eyebrow">{copy.brands.eyebrow}</p>
@@ -210,7 +231,7 @@ export default function HomePage() {
 
       <footer>
         <div>
-          <img src="/logo-footer-wordmark.png" alt="After the Beep Studio" />
+          <img src="/logo-footer-wordmark.png" alt={copy.logoAlt} />
         </div>
         <div>
           <p>
@@ -229,6 +250,9 @@ export default function HomePage() {
           <a href="#inquire">{copy.footer.inquire}</a>
           <a className="footer-houyat" href="/houyat">
             {copy.footer.houyat}
+          </a>
+          <a className="footer-houyat" href="/houyat/dates">
+            {copy.footer.houyatDates}
           </a>
         </div>
         <div>

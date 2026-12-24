@@ -122,7 +122,7 @@ const weddingPackages: Record<
       low: 550,
       high: 650,
       label: "枱面體驗",
-      summary: "呢一部白色復古錄影電話嘅枱面佈置、專屬招呼語同枱卡、GTA 運送、擺設、收回，以及精華剪接。",
+      summary: "呢一部白色復古錄影電話嘅枱面佈置、專屬招呼語同枱卡、大多倫多運送、擺設、收回，以及精華剪接。",
       includes: ["一部白色復古錄影電話", "專屬招呼語同枱卡", "運送、擺設同收回", "精華剪接"],
     },
     backdrop: {
@@ -143,25 +143,22 @@ const weddingPackages: Record<
       low: 390,
       high: 500,
       label: "鐘點租用",
-      summary: "呢一部白色復古錄影電話，適合派對、酒會同小型聚會。兩小時由 $390 CAD 起；四小時由 $500 CAD 起。",
+      summary: "呢一部白色復古錄影電話，適合派對、酒會同小型聚會。兩小時由 $390 加元起；四小時由 $500 加元起。",
       includes: [
         "一部白色復古錄影電話",
-        "兩小時由 $390 CAD 起",
-        "三小時由 $400 CAD 起",
-        "四小時由 $500 CAD 起",
-        "可另加現場協助，$120–$150 CAD",
+        "兩小時由 $390 加元起",
+        "三小時由 $400 加元起",
+        "四小時由 $500 加元起",
+        "可另加現場協助，$120–$150 加元",
       ],
     },
   },
 };
 
 function formatCad(low: number, high: number, lang: Lang) {
-  if (lang === "zh") {
-    if (low === high) return `$${low.toLocaleString("en-CA")} CAD`;
-    return `$${low.toLocaleString("en-CA")}–$${high.toLocaleString("en-CA")} CAD`;
-  }
-  if (low === high) return `$${low.toLocaleString("en-CA")} CAD`;
-  return `$${low.toLocaleString("en-CA")}–$${high.toLocaleString("en-CA")} CAD`;
+  const unit = lang === "zh" ? "加元" : "CAD";
+  if (low === high) return `$${low.toLocaleString("en-CA")} ${unit}`;
+  return `$${low.toLocaleString("en-CA")}–$${high.toLocaleString("en-CA")} ${unit}`;
 }
 
 function recommendWedding(guestCount: number): PackageInterest {
@@ -233,7 +230,7 @@ export function estimateQuote(input: QuoteInput): QuoteResult {
             low: 1200,
             high: 1800,
             label: "全日專人品牌電話亭",
-            rangeLabel: "由 $1,200 CAD 起",
+            rangeLabel: "由 $1,200 加元起",
             summary: "為發佈、品牌快閃同企業活動而設，圍繞呢一部白色復古錄影電話嘅專人品牌電話亭，包括度身訂造提示語同快速社交剪接。",
             includes: ["一部白色復古錄影電話", "專人駐場", "現場錄影", "四十八小時社交平台剪接"],
           }
