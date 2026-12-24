@@ -417,30 +417,6 @@ textarea {
   gap: 8px;
 }
 
-.studio-return-bar {
-  border-bottom: 1px solid var(--line);
-  background: rgba(255, 253, 249, 0.96);
-}
-
-.studio-return-bar .wrap {
-  display: flex;
-  justify-content: flex-end;
-  padding: 8px 0;
-}
-
-.studio-back {
-  white-space: nowrap;
-}
-
-.menu-panel .studio-back {
-  justify-content: center;
-  margin-bottom: 4px;
-}
-
-.footer-links .studio-back {
-  margin-right: 4px;
-}
-
 .lang-switch {
   display: inline-flex;
   border: 1px solid var(--line);
@@ -1461,14 +1437,6 @@ html[data-lang="zh-Hans"] .accordion-trigger {
 
   .header-share {
     display: none;
-  }
-
-  .studio-return-bar .wrap {
-    justify-content: stretch;
-  }
-
-  .studio-return-bar .studio-back {
-    width: 100%;
   }
 
   .share-bar {

@@ -37,13 +37,6 @@ export function SiteHeader() {
 
   return (
     <header className="site-header">
-      <div className="studio-return-bar">
-        <div className="wrap">
-          <Link className="btn-ghost btn-small studio-back" href="/">
-            {t("backToStudio")}
-          </Link>
-        </div>
-      </div>
       <div className="wrap header-row">
         <Link href="/houyat" className="brand" onClick={() => setOpen(false)}>
           <span className="seal" aria-hidden="true">
@@ -133,9 +126,6 @@ export function SiteHeader() {
             简体中文
           </button>
         </div>
-        <Link className="btn-ghost btn-small studio-back" href="/" onClick={() => setOpen(false)}>
-          {t("backToStudio")}
-        </Link>
         {links.map((link) => (
           <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>
             {link.label}

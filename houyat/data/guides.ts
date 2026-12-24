@@ -409,9 +409,9 @@ export const GUIDES: Guide[] = [
     summaryEn:
       "A Cantonese wedding day often starts at home and ends at the banquet. Coverage that stops at the ceremony will miss the tea and the door games.",
     summaryZh:
-      "廣東婚禮很多時由家中開始，在酒席結束。如果只拍攝證婚，會錯過敬茶和玩門。",
+      "中式婚禮很多時由家中開始，在酒席結束。如果只拍攝證婚，會錯過敬茶和玩門。",
     summaryHans:
-      "广东婚礼很多时由家中开始，在酒席结束。如果只拍摄证婚，会错过敬茶和玩门。",
+      "中式婚礼很多时由家中开始，在酒席结束。如果只拍摄证婚，会错过敬茶和玩门。",
     points: [
       {
         en: "List every location: getting ready, Guo Da Li if it falls near the wedding, tea ceremony, portraits, and banquet.",
