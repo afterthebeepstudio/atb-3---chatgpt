@@ -12,7 +12,7 @@ npm install
 env -u DATABASE_URL npm run dev
 ```
 
-`DATABASE_URL` is optional. Inquiry, quote, claim, booking-report, and newsletter submissions send through Resend when `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, and `CONTACT_FROM_EMAIL` are set. Couple sessions use a signed httpOnly cookie when Postgres is absent.
+`DATABASE_URL` is optional. Inquiry, quote, claim, booking-report, and newsletter submissions send through Resend when `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, and `CONTACT_FROM_EMAIL` are set. Couple sessions use a signed httpOnly cookie when Postgres is absent. Vendor outbound clicks go through `/go/<vendor-slug>` (also `/houyat/go/<vendor-slug>`). When Postgres is configured, clicks are stored in `vendor_clicks`; otherwise each click is written to the server log and the 7-day attribution cookie is still set.
 
 ## Production
 
