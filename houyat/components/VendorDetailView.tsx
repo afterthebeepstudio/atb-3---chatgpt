@@ -26,6 +26,7 @@ export function VendorDetailView({ vendor }: { vendor: Vendor }) {
   const website = safeHttpUrl(vendor.website);
   const instagram = instagramUrl(vendor.instagram);
   const source = safeHttpUrl(vendor.sourceUrl);
+  const profilePath = `/houyat/vendors/${vendor.id}`;
   const price = vendorPrice(vendor, lang);
   const tier = budgetTier(vendor);
   const styles = vendorStyleTags(vendor, lang);
@@ -124,17 +125,17 @@ export function VendorDetailView({ vendor }: { vendor: Vendor }) {
             </dl>
             <div className="card-actions">
               {website ? (
-                <a className="btn" href={vendorGoHref(vendor, "website")} target="_blank" rel="noopener noreferrer">
+                <a className="btn" href={vendorGoHref(vendor, "website", profilePath)} target="_blank" rel="noopener noreferrer">
                   {t("officialWebsite")}
                 </a>
               ) : null}
               {instagram ? (
-                <a className="btn-ghost" href={vendorGoHref(vendor, "instagram")} target="_blank" rel="noopener noreferrer">
+                <a className="btn-ghost" href={vendorGoHref(vendor, "instagram", profilePath)} target="_blank" rel="noopener noreferrer">
                   {vendor.instagram || t("instagram")}
                 </a>
               ) : null}
               {!website && source ? (
-                <a className="btn-ghost" href={vendorGoHref(vendor, "source")} target="_blank" rel="noopener noreferrer">
+                <a className="btn-ghost" href={vendorGoHref(vendor, "source", profilePath)} target="_blank" rel="noopener noreferrer">
                   {t("publicSource")}
                 </a>
               ) : null}

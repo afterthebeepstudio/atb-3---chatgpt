@@ -55,8 +55,15 @@ export function resolveVendorDestination(
   return null;
 }
 
-export function vendorGoHref(vendor: Vendor, kind: VendorDestinationKind): string {
+export function vendorGoHref(
+  vendor: Vendor,
+  kind: VendorDestinationKind,
+  from?: string,
+): string {
   const primary = primaryDestinationKind(vendor);
-  if (!primary || kind === primary) return `/go/${vendor.id}`;
-  return `/go/${vendor.id}?to=${kind}`;
+  const params = new URLSearchParams();
+  if (primary && kind !== primary) params.set("to", kind);
+  if (from) params.set("from", from);
+  const query = params.toString();
+  return query ? `/go/${vendor.id}?${query}` : `/go/${vendor.id}`;
 }
