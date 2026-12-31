@@ -1,20 +1,35 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useCoupleAccount } from "@houyat/components/CoupleAccountProvider";
 import { useLang } from "@houyat/components/LanguageProvider";
 import { usePlan } from "@houyat/components/PlanProvider";
+import { formatSolarDate, isAlmanacDate } from "@houyat/lib/almanac";
 import { calculateBudget, sumEstimates } from "@houyat/lib/budget";
 import { vendorById } from "@houyat/lib/catalog";
+import { isIntroCode } from "@houyat/lib/inquiry";
 import { vendorName } from "@houyat/lib/vendorLocale";
 
 export function QuoteRequestButton() {
   const plan = usePlan();
-  const { requireAccount } = useCoupleAccount();
+  const { signedIn, email, weddingWhen, guestCount, introCode: savedCode, requireAccount, refreshAccount } =
+    useCoupleAccount();
   const { lang, t } = useLang();
   const [status, setStatus] = useState<"idle" | "saving" | "done" | "error">("idle");
   const [introCode, setIntroCode] = useState("");
   const [reportStatus, setReportStatus] = useState<"idle" | "saving" | "done" | "error">("idle");
+
+  useEffect(() => {
+    if (savedCode && isIntroCode(savedCode)) {
+      setIntroCode(savedCode);
+      setStatus("done");
+    }
+  }, [savedCode]);
+
+  const reusedWeddingDate =
+    plan.weddingDate && isAlmanacDate(plan.weddingDate)
+      ? formatSolarDate(plan.weddingDate, lang)
+      : weddingWhen;
 
   async function send() {
     if (plan.ids.length === 0) {
@@ -41,6 +56,7 @@ export function QuoteRequestButton() {
       }
       setIntroCode(payload.introCode);
       setStatus("done");
+      await refreshAccount();
     } catch {
       setStatus("error");
     }
@@ -69,9 +85,34 @@ export function QuoteRequestButton() {
   }
 
   return (
-    <div className="perk-panel">
-      <p className="perk-badge">{t("perkBadge")}</p>
-      <p className="muted">{t("perkBody")}</p>
+    <div className="perk-panel inquiry-panel">
+      <p className="perk-badge">{t("inquiryKicker")}</p>
+      <h2 className="inquiry-title">{t("requestQuotes")}</h2>
+      <p className="muted">{t("inquiryBody")}</p>
+      {signedIn ? (
+        <div className="inquiry-reuse">
+          <p>{t("inquiryReuse")}</p>
+          <ul>
+            {email ? (
+              <li>
+                {t("email")}: {email}
+              </li>
+            ) : null}
+            {reusedWeddingDate ? (
+              <li>
+                {t("weddingWhen")}: {reusedWeddingDate}
+              </li>
+            ) : null}
+            {guestCount ? (
+              <li>
+                {t("guestEstimate")}: {guestCount}
+              </li>
+            ) : null}
+          </ul>
+        </div>
+      ) : (
+        <p className="muted">{t("inquiryNeedProfile")}</p>
+      )}
       <button
         className="btn"
         type="button"
@@ -81,16 +122,17 @@ export function QuoteRequestButton() {
         {status === "saving" ? t("sending") : t("requestQuotes")}
       </button>
       {plan.ids.length === 0 ? <p className="muted">{t("quotesNeedVendors")}</p> : null}
-      {status === "done" ? (
+      {status === "done" && introCode ? (
         <div className="success" style={{ marginTop: 12 }}>
           <p>{t("quotesSent")}</p>
           <p>
             {t("introCodeLabel")}: <strong>{introCode}</strong>
           </p>
+          <p>{t("showCodeToVendor")}</p>
         </div>
       ) : null}
       {status === "error" && plan.ids.length > 0 ? <p className="notice">{t("quotesFailed")}</p> : null}
-      {status === "done" ? (
+      {status === "done" && introCode ? (
         <form onSubmit={report} style={{ marginTop: 16 }}>
           <h3>{t("reportBooking")}</h3>
           <div className="field">

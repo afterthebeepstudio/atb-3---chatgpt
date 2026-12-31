@@ -77,8 +77,8 @@ export async function POST(request: Request) {
            values ($1,$2,$3,$4)`,
           [lead.id, introCode, vendorId, note || null],
         );
-      } catch (error) {
-        console.error("Booking report database save failed:", error);
+      } catch {
+        console.error("Booking report database save failed");
       }
     }
 
@@ -87,8 +87,8 @@ export async function POST(request: Request) {
     }
 
     return NextResponse.json({ ok: true });
-  } catch (error) {
-    console.error("Booking report error:", error);
+  } catch {
+    console.error("Booking report error");
     return NextResponse.json({ ok: false }, { status: 500 });
   }
 }
