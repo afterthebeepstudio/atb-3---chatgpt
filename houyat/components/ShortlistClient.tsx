@@ -25,14 +25,14 @@ export function ShortlistClient() {
             {t("datesChosen")}: {formatSolarDate(plan.weddingDate, lang)}
           </p>
         ) : null}
-        <div className="card-actions">
+        <div style={{ marginTop: 16 }}>
+          <QuoteRequestButton />
+        </div>
+        <div className="card-actions" style={{ marginTop: 16 }}>
           <CopyLinkButton path="/houyat/shortlist" label={t("copyShortlist")} />
           <Link className="btn-ghost" href="/houyat/budget">
             {t("openBudget")}
           </Link>
-        </div>
-        <div style={{ marginTop: 16 }}>
-          <QuoteRequestButton />
         </div>
         {vendors.length === 0 ? (
           <p className="notice" style={{ marginTop: 20 }}>

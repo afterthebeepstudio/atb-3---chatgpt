@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import { hasDatabase, sql } from "@/lib/db";
 import { htmlRows, sendStudioEmail, submissionAcceptedWithoutMail } from "@/lib/resend";
 import { GTA_AREAS } from "@houyat/lib/catalog";
-import { newIntroCode, sessionCookie, signLead } from "@houyat/lib/session";
+import { isIntroCode } from "@houyat/lib/inquiry";
+import { leadFromSession, sessionCookie, signLead } from "@houyat/lib/session";
 import {
   cleanEmail,
   cleanInstagram,
@@ -50,7 +51,9 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false }, { status: 400 });
   }
 
-  const introCode = newIntroCode();
+  const existing = await leadFromSession();
+  const introCode =
+    existing && existing.email === email && isIntroCode(existing.introCode) ? existing.introCode : "";
   const mailed = await sendStudioEmail({
     subject: `Hou Yat couple profile: ${name}`,
     replyTo: email,
@@ -64,7 +67,6 @@ export async function POST(request: Request) {
         ["Wedding timing", weddingWhen],
         ["Guest count", guestCount],
         ["GTA area", gtaArea],
-        ["Intro code", introCode],
       ])}
     `,
   });
@@ -99,7 +101,7 @@ export async function POST(request: Request) {
            gta_area = excluded.gta_area,
            consent = excluded.consent,
            session_token = excluded.session_token,
-           intro_code = coalesce(couple_leads.intro_code, excluded.intro_code),
+           intro_code = couple_leads.intro_code,
            updated_at = now()`,
         [
           name,
@@ -111,11 +113,11 @@ export async function POST(request: Request) {
           gtaArea,
           consent,
           signLead(lead),
-          introCode,
+          null,
         ],
       );
-    } catch (error) {
-      console.error("Couple lead database save failed:", error);
+    } catch {
+      console.error("Couple lead database save failed");
     }
   }
 

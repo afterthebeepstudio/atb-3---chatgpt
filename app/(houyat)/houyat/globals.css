@@ -942,6 +942,29 @@ html[data-lang="zh-Hans"] .accordion-trigger {
   padding: 16px;
 }
 
+.inquiry-panel {
+  border-color: var(--vermilion);
+  box-shadow: 0 0 0 1px rgba(176, 58, 46, 0.08);
+}
+
+.inquiry-title {
+  margin: 0 0 8px;
+  font-size: 1.45rem;
+}
+
+.inquiry-reuse {
+  margin: 12px 0;
+}
+
+.inquiry-reuse ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.inquiry-panel .btn {
+  margin-top: 8px;
+}
+
 .perk-badge {
   display: inline-flex;
   margin: 0 0 8px;

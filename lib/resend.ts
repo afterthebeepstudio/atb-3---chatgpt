@@ -1,4 +1,14 @@
+import { appendFile } from "node:fs/promises";
+
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export function mockEmailEnabled() {
+  return process.env.HOUYAT_MOCK_EMAIL === "1";
+}
+
+function mockEmailPath() {
+  return process.env.HOUYAT_MOCK_EMAIL_PATH?.trim() || "/tmp/houyat-mock-emails.jsonl";
+}
 
 export function escapeHtml(value: string) {
   return value
@@ -40,6 +50,25 @@ export async function sendStudioEmail({
   const toEmail = process.env.CONTACT_TO_EMAIL?.trim() ?? "";
   const fromEmail = process.env.CONTACT_FROM_EMAIL?.trim() ?? "";
 
+  if (mockEmailEnabled()) {
+    try {
+      await appendFile(
+        mockEmailPath(),
+        `${JSON.stringify({
+          mocked: true,
+          subject,
+          html,
+          replyTo: replyTo && EMAIL.test(replyTo) ? replyTo : null,
+          to: "owner-inbox",
+        })}\n`,
+      );
+      return { ok: true, configured: true };
+    } catch {
+      console.error("Mock email write failed");
+      return { ok: false, configured: true };
+    }
+  }
+
   if (!apiKey || !toEmail || !fromEmail) {
     return { ok: false, configured: false };
   }
@@ -65,12 +94,13 @@ export async function sendStudioEmail({
     });
     const result = await response.json().catch(() => ({}));
     if (!response.ok) {
-      console.error("Resend error:", result);
+      const status = typeof result === "object" && result && "statusCode" in result ? result.statusCode : response.status;
+      console.error("Resend error:", status);
       return { ok: false, configured: true };
     }
     return { ok: true, configured: true };
-  } catch (error) {
-    console.error("Contact email error:", error);
+  } catch {
+    console.error("Contact email error");
     return { ok: false, configured: true };
   }
 }

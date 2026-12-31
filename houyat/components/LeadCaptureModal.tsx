@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { useLang } from "@houyat/components/LanguageProvider";
+import { usePlan } from "@houyat/components/PlanProvider";
 import { GTA_AREAS } from "@houyat/lib/catalog";
 import { areaLabel } from "@houyat/lib/vendorLocale";
 
@@ -15,6 +16,7 @@ export function LeadCaptureModal({
   onSaved: (name: string) => void;
 }) {
   const { lang, t } = useLang();
+  const plan = usePlan();
   const [status, setStatus] = useState<"idle" | "saving" | "error">("idle");
 
   if (!open) return null;
@@ -102,11 +104,25 @@ export function LeadCaptureModal({
             </div>
             <div className="field">
               <label htmlFor="couple-when">{t("weddingWhen")}</label>
-              <input id="couple-when" name="weddingWhen" required maxLength={80} />
+              <input
+                id="couple-when"
+                name="weddingWhen"
+                required
+                maxLength={80}
+                defaultValue={plan.weddingDate ?? ""}
+              />
             </div>
             <div className="field">
               <label htmlFor="couple-guests">{t("guestEstimate")}</label>
-              <input id="couple-guests" name="guestCount" type="number" min={1} max={2000} required />
+              <input
+                id="couple-guests"
+                name="guestCount"
+                type="number"
+                min={1}
+                max={2000}
+                required
+                defaultValue={plan.budget.guests}
+              />
             </div>
             <div className="field">
               <label htmlFor="couple-area">{t("gtaArea")}</label>

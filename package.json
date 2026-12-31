@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build && node scripts/migrate.mjs",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test scripts/inquiry.test.ts"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.3.1",
